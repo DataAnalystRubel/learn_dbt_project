@@ -26,8 +26,8 @@ raw\\\_data/\\\*.csv ──upload──> Volume ──01\\\_load\\\_raw\\\_table
 
 ## 2\. Setup (step by step)
 
-1. **Databricks:** run `databricks\\\_setup/00\\\_create\\\_catalog\\\_schema.sql` (catalog, schema, volume `landing`).
-2. **Upload CSVs:** Catalog → `dbt\\\_catalog` → `raw\\\_schema` → `landing` volume → *Upload to this volume* → all 11 files from `raw\\\_data/`.
+1. **Databricks:** run `databricks\\\_setup/00\\\_create\\\_catalog\\\_schema.sql` (catalog, schema, volume `raw_data`).
+2. **Upload CSVs:** Catalog → `dbt\\\_catalog` → `raw\\\_schema` → `raw_data` volume → *Upload to this volume* → all 11 files from `raw\\\_data/`.
 3. **Create raw tables:** run `databricks\\\_setup/01\\\_load\\\_raw\\\_tables.sql` (row counts printed at the end).
 4. **Connect dbt:**
 
