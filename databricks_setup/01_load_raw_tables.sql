@@ -1,81 +1,81 @@
 -- Loads every CSV from the volume into a RAW table with ALL columns as STRING (inferSchema => false).
 -- Raw layer must stay untouched: typing/cleaning happens in dbt staging, not here.
--- Prerequisite: upload the 11 CSVs from raw_data/ into /Volumes/dbt_catalog/raw_schema/landing/
+-- Prerequisite: upload the 11 CSVs from raw_data/ into /Volumes/dbt_catalog/raw_schema/raw_data/
 
 CREATE OR REPLACE TABLE dbt_catalog.raw_schema.ecommerce_customers AS
 SELECT *, current_timestamp() AS _loaded_at
 FROM read_files(
-  '/Volumes/dbt_catalog/raw_schema/landing/ecommerce_customers.csv',
+  '/Volumes/dbt_catalog/raw_schema/raw_data/ecommerce_customers.csv',
   format => 'csv', header => true, inferSchema => false
 );
 
 CREATE OR REPLACE TABLE dbt_catalog.raw_schema.ecommerce_products AS
 SELECT *, current_timestamp() AS _loaded_at
 FROM read_files(
-  '/Volumes/dbt_catalog/raw_schema/landing/ecommerce_products.csv',
+  '/Volumes/dbt_catalog/raw_schema/raw_data/ecommerce_products.csv',
   format => 'csv', header => true, inferSchema => false
 );
 
 CREATE OR REPLACE TABLE dbt_catalog.raw_schema.ecommerce_orders AS
 SELECT *, current_timestamp() AS _loaded_at
 FROM read_files(
-  '/Volumes/dbt_catalog/raw_schema/landing/ecommerce_orders.csv',
+  '/Volumes/dbt_catalog/raw_schema/raw_data/ecommerce_orders.csv',
   format => 'csv', header => true, inferSchema => false
 );
 
 CREATE OR REPLACE TABLE dbt_catalog.raw_schema.ecommerce_order_items AS
 SELECT *, current_timestamp() AS _loaded_at
 FROM read_files(
-  '/Volumes/dbt_catalog/raw_schema/landing/ecommerce_order_items.csv',
+  '/Volumes/dbt_catalog/raw_schema/raw_data/ecommerce_order_items.csv',
   format => 'csv', header => true, inferSchema => false
 );
 
 CREATE OR REPLACE TABLE dbt_catalog.raw_schema.ecommerce_payments AS
 SELECT *, current_timestamp() AS _loaded_at
 FROM read_files(
-  '/Volumes/dbt_catalog/raw_schema/landing/ecommerce_payments.csv',
+  '/Volumes/dbt_catalog/raw_schema/raw_data/ecommerce_payments.csv',
   format => 'csv', header => true, inferSchema => false
 );
 
 CREATE OR REPLACE TABLE dbt_catalog.raw_schema.hr_departments AS
 SELECT *, current_timestamp() AS _loaded_at
 FROM read_files(
-  '/Volumes/dbt_catalog/raw_schema/landing/hr_departments.csv',
+  '/Volumes/dbt_catalog/raw_schema/raw_data/hr_departments.csv',
   format => 'csv', header => true, inferSchema => false
 );
 
 CREATE OR REPLACE TABLE dbt_catalog.raw_schema.hr_employees AS
 SELECT *, current_timestamp() AS _loaded_at
 FROM read_files(
-  '/Volumes/dbt_catalog/raw_schema/landing/hr_employees.csv',
+  '/Volumes/dbt_catalog/raw_schema/raw_data/hr_employees.csv',
   format => 'csv', header => true, inferSchema => false
 );
 
 CREATE OR REPLACE TABLE dbt_catalog.raw_schema.hr_attendance AS
 SELECT *, current_timestamp() AS _loaded_at
 FROM read_files(
-  '/Volumes/dbt_catalog/raw_schema/landing/hr_attendance.csv',
+  '/Volumes/dbt_catalog/raw_schema/raw_data/hr_attendance.csv',
   format => 'csv', header => true, inferSchema => false
 );
 
 CREATE OR REPLACE TABLE dbt_catalog.raw_schema.sales_reps AS
 SELECT *, current_timestamp() AS _loaded_at
 FROM read_files(
-  '/Volumes/dbt_catalog/raw_schema/landing/sales_reps.csv',
+  '/Volumes/dbt_catalog/raw_schema/raw_data/sales_reps.csv',
   format => 'csv', header => true, inferSchema => false
 );
 
 CREATE OR REPLACE TABLE dbt_catalog.raw_schema.sales_transactions AS
 SELECT *, current_timestamp() AS _loaded_at
 FROM read_files(
-  '/Volumes/dbt_catalog/raw_schema/landing/sales_transactions.csv',
+  '/Volumes/dbt_catalog/raw_schema/raw_data/sales_transactions.csv',
   format => 'csv', header => true, inferSchema => false
 );
 
 CREATE OR REPLACE TABLE dbt_catalog.raw_schema.sales_targets AS
 SELECT *, current_timestamp() AS _loaded_at
 FROM read_files(
-  '/Volumes/dbt_catalog/raw_schema/landing/sales_targets.csv',
+  '/Volumes/dbt_catalog/raw_schema/raw_data/sales_targets.csv',
   format => 'csv', header => true, inferSchema => false
 );
 
