@@ -4,5 +4,5 @@
 -- (usually `workspace`) and change vars.raw_catalog in dbt_project.yml + catalog in profiles.yml.
 CREATE CATALOG IF NOT EXISTS dbt_catalog;
 CREATE SCHEMA  IF NOT EXISTS dbt_catalog.raw_schema;
--- Landing zone for the CSV files (upload via Catalog Explorer > raw_schema > landing > "Upload to this volume")
-CREATE VOLUME  IF NOT EXISTS dbt_catalog.raw_schema.landing;
+-- Landing zone for the CSV files (upload via Catalog Explorer > raw_schema > raw_data > "Upload to this volume")
+CREATE VOLUME  IF NOT EXISTS dbt_catalog.raw_schema.raw_data;
