@@ -110,5 +110,5 @@ Prove it with `analyses/raw\\\_data\\\_quality\\\_profile.sql` (`dbt compile`, t
 
 
 
-!\[dbt lineage](docs/lineage.png)"
+!\[dbt lineage](docs/lineage.png)
 
