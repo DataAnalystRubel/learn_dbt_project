@@ -1,0 +1,57 @@
+version: 2
+models:
+  - name: dim_customers
+    description: "Customer dimension with lifetime value and segment."
+    columns:
+      - name: customer_key
+        data_tests: [unique, not_null]
+      - name: customer_segment
+        data_tests:
+          - accepted_values: {values: ['Never Purchased', 'Low Value', 'Mid Value', 'High Value']}
+  - name: dim_products
+    columns:
+      - name: product_key
+        data_tests: [unique, not_null]
+  - name: dim_employees
+    columns:
+      - name: employee_key
+        data_tests: [unique, not_null]
+  - name: dim_sales_reps
+    columns:
+      - name: rep_key
+        data_tests: [unique, not_null]
+  - name: dim_date
+    columns:
+      - name: date_day
+        data_tests: [unique, not_null]
+  - name: fct_orders
+    description: "One row per order. net_amount is recomputed from line items."
+    columns:
+      - name: order_key
+        data_tests: [unique, not_null]
+      - name: customer_key
+        data_tests:
+          - relationships:
+              to: ref('dim_customers')
+              field: customer_key
+              config: {severity: warn}   # '-1' = orphan customer (known raw-data issue)
+  - name: fct_order_items
+    columns:
+      - name: order_item_key
+        data_tests: [unique, not_null]
+  - name: fct_sales_transactions
+    columns:
+      - name: txn_key
+        data_tests: [unique, not_null]
+  - name: fct_attendance
+    columns:
+      - name: attendance_key
+        data_tests: [unique, not_null]
+  - name: agg_daily_revenue
+    columns:
+      - name: order_date
+        data_tests: [unique, not_null]
+  - name: agg_rep_quarterly_performance
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns: [rep_id, target_year, target_quarter]

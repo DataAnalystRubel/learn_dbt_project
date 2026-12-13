@@ -1,0 +1,29 @@
+version: 2
+models:
+  - name: stg_hr__departments
+    columns:
+      - name: department_id
+        data_tests: [unique, not_null]
+  - name: stg_hr__employees
+    columns:
+      - name: employee_id
+        data_tests: [unique, not_null]
+      - name: employment_status
+        data_tests:
+          - accepted_values: {values: ['Active', 'Terminated', 'Resigned', 'On Leave', 'Unknown']}
+      - name: department_id
+        data_tests:
+          - relationships:
+              to: ref('stg_hr__departments')
+              field: department_id
+              config: {severity: warn}
+  - name: stg_hr__attendance
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns: [employee_id, work_date]
+    columns:
+      - name: attendance_id
+        data_tests: [not_null]
+      - name: attendance_status
+        data_tests:
+          - accepted_values: {values: ['Present', 'Absent', 'Leave', 'Remote', 'Unknown']}

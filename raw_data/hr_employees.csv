@@ -1,0 +1,816 @@
+employee_id,first_name,last_name,email,hire_date,department_id,job_title,salary,manager_id,employment_status,termination_date,birth_date,gender
+E0010,Jennifer,Rahman,jennifer.rahman10@acme-corp.com,2020-11-26,D05,hr manager,"80,500.00",,Active,,29/06/1996,NULL
+E0244,David,MARTINEZ,david.martinez244@acme-corp.com,"Mar 24, 2024",D04,Sales Exec.,"$82,500",E0010,Active,,1969-09-21,F
+E0583,robert,JONES,robert.jones583@acme-corp.com,"Nov 12, 2020",D09,DATA ANALYST,137500.00 USD,E0016,active,,1980-11-23,
+E0151,  Michael ,Johnson,michael.johnson151@acme-corp.com,"Jan 10, 2020",D09,HR Manager,"$56,000",E0036,ACTIVE,,1998-05-29,M
+E0622,SUSAN,Rahman,susan.rahman622@acme-corp.com,2017-09-10,D05,HR Manager,"$39,000",E0016,Active ,,1986-05-09,NULL
+E0337,  Richard ,Smith,richard.smith337@acme-corp.com,2015-09-17,D03,sales executive,152000.00 USD,E0010,ACTIVE,,02-06-1992,F
+E0273,Robert,Martinez,robert.martinez273@acme-corp.com,11-06-2021,D02,Human Resources Manager,96500,E0031,Active,,"Oct 21, 2001",
+E0406,James,  Jackson ,NULL,2018-05-19,D09,sales executive,"$119,500",E0027,active,,1983-06-14,Other
+E0246,Arjun,hall,arjun.hall246@acme-corp.com,2024-03-02,D09,junior accountant,68500,E0031,Active ,,1967-12-24,Male
+E0447,Joseph,Rahman,joseph.rahman447@acme-corp.com,"Apr 27, 2018",D11,Operations Manager,"98,500.00",E0006,Resigned,2020-02-04,"Mar 29, 1964",F
+E0140,emma,Davis,emma.davis140@acme-corp.com,2016-11-08,D10,Junior Accountant,"$153,500",E0003,Active ,,"Jul 7, 1979",m
+E0195,Omar,Anderson,omar.anderson195@acme-corp.com,2023-12-17,D04,Data Analyst,"$140,000",E0008,Active,,1973-08-28,f
+E0292,Jessica,  Taylor ,jessica.taylor292@acme-corp.com,2016-02-03,D08,Human Resources Manager,124500,E0007,ACTIVE,,"Jan 6, 1982",
+E0398,Fatima,Young,  fatima.young398@acme-corp.com ,"Sep 13, 2015",D08,Sales Executive,96000,E0036,Active,,1968-09-05,M
+E0678,susan,jackson,susan.jackson678@acme-corp.com,10-03-2015,D11,Software Engineer,77500.00 USD,E0040,ACTIVE,,"Jan 17, 1965",f
+E0277,Priya,Allen,priya.allen277@acme-corp.com,"Oct 11, 2019",D05,Human Resources Manager,76000,E0028,Active,,1991-07-01,female
+E0706,james,Rahman,james.rahman706@acme-corp.com,"Feb 1, 2018",D04,SR DATA ANALYST,"67,500.00",E0010,Active,,1988-11-30,f
+E0782,  Karen ,Ahmed,karen ahmed@gmail.com,2024-05-21,D04,marketing specialist,"$102,000",E0040,resigned,2024-12-31,1977-09-22,NULL
+E0333,robert,Garcia,robert.garcia333@acme-corp.com,10/04/2016,D07,Data Analyst,"$86,500",E0035,Resigned,2018-10-03,1975-05-07,
+E0427,SOFIA,Walker,sofia.walker427@acme-corp.com,2018-07-28,D03,junior accountant,"74,500.00",E0023,resigned,2023-02-23,1967-11-24,m
+E0321,Thomas,Allen,thomas.allen321@acme-corp.com,12-06-2018,D05,DATA ANALYST,139500,E0023,resigned,2020-10-12,1974-10-10,m
+E0076,  Hans ,WILSON,hans.wilson76@acme-corp.com,2016-08-14,D08,software engineer,151500,E0014,Active,,1992-07-09,F
+E0773,William,Smith,william.smith773@acme-corp.com,03-21-2022,D10,Marketing Specialist,0.00,E0018,Active,,11-24-1976,Female
+E0800,  Michael ,Mueller,michael.mueller800@acme-corp.com,"Apr 22, 2017",D09,Marketing Specialist,119000.00 USD,E0002,Terminated,2017-11-07,08-22-1965,Male
+E0055,Priya,Ahmed,priya.ahmed55@acme-corp.com,11-20-2021,D06,software engineer,"79,500.00",E0035,Fired,2024-12-31,1992-09-21,Male
+E0084,Sarah,Martin,sarah.martin84@acme-corp.com,2020-08-03,D11,Human Resources Manager,45000.00 USD,E0008,active,,1998-02-21,
+E0238,Noah,  Miller ,noah.miller238@acme-corp.com,2015-03-17,D09,Junior Accountant,"69,000.00",E0022,ACTIVE,,07/05/1968,F
+E0466,  Hans ,Ahmed,hans.ahmed466@acme-corp.com,2022-01-06,D05,marketing specialist,114500,E0024,terminated,2024-12-31,04-26-1973,Female
+E0643,Olivia,YOUNG,olivia.young643@acme-corp.com,"Aug 10, 2018",D04,marketing specialist,129500.00 USD,E0024,Active ,,1973-07-04,female
+E0067,Michael,Martinez,michael.martinez67@acme-corp.com,2017-06-20,D09,Sales Executive,"$73,500",E0029,Active,,"Apr 4, 1982",F
+E0570,  Sarah ,Singh,sarah.singh570@acme-corp.com,2018-07-17,D09,Operations Manager,"$81,000",E0005,Active,,1998-09-15,female
+E0620,Arjun,LEE,arjun.lee620@acme-corp.com,2021-05-30,D03,senior data analyst,61000.00 USD,E0031,active,,1977-06-02,f
+E0297,Charles,SMITH,CHARLES.SMITH297@ACME-CORP.COM,01-25-2019,D05,ops manager,"$62,000",E0038,active,,02/11/1973,f
+E0259,  Omar ,Anderson,omar.anderson259@acme-corp.com,2023-07-15,D05,Sr. Data Analyst,47500.00 USD,E0021,active,,1984-09-01,
+E0690,Aisha,Moore,aisha.moore690@acme-corp.com,"Feb 8, 2020",D12,HR Manager,"123,000.00",E0023,Resign,05-06-2022,1984-12-13,NULL
+E0381,WILLIAM,Rodriguez,william.rodriguez381@acme-corp.com,04-15-2023,D06,Sales Exec.,42000.00 USD,E0034,Active,,2002-10-22,F
+E0720,Linda,Johnson,linda.johnson720@acme-corp.com,2022-03-16,D02,marketing specialist,"116,500.00",E0029,ACTIVE,,1966-07-03,m
+E0758,WILLIAM,Garcia,william.garcia758@acme-corp.com,2016-06-26,D06,Senior Data Analyst,152000,E0024,active,,1975-10-08,Male
+E0339,Fatima,  Rahman ,fatima.rahman339@acme-corp.com,2020-09-19,D01,ops manager,128000.00 USD,E0016,Resigned,2022-12-21,1988-03-10,f
+E0648,PATRICIA,Hossain,patricia.hossain648@acme-corp.com,2019-03-05,D07,ops manager,65000,E0016,Active ,,1978-10-06,
+E0361,Joseph,Jones,joseph.jones361@acme-corp.com,08/12/2018,D12,data analyst,97000,E0034,active,,1964-01-03,NULL
+E0013,THOMAS,hall,thomas.hall13@acme-corp.com,2022-11-03,D02,Operations Manager,"99,000.00",,Active,,"Nov 8, 1990",Female
+E0153,Michael,Young,michael.young153@acme-corp.com,"Dec 14, 2017",D06,Human Resources Manager,"47,500.00",E0004,Active,,03-16-1981,female
+E0237,Hans,Anderson,hans.anderson237@acme-corp.com,2023-05-07,D03,Junior Accountant,143000.00 USD,E0025,Fired,2024-12-31,1975-11-06,
+E0610,JOHN,RODRIGUEZ,john.rodriguez610@acme-corp.com,15/05/2018,D03,SW Engineer,145500.00 USD,E0026,Active,,1965-07-16,f
+E0779,Joseph,Rahman,joseph.rahman779@acme-corp.com,14/05/2017,D02,HR Manager,44500.00 USD,E0029,Active ,,03-20-1993,m
+E0423,Hans,Rahman,hans.rahman423@acme-corp.com,17/02/2018,D02,DATA ANALYST,"97,000.00",E0002,ACTIVE,,1967-08-03,female
+E0642,Jessica,Johnson,jessica.johnson642@acme-corp.com,08-02-2017,D12,data analyst,44000.00 USD,E0036,ACTIVE,,1983-09-14,male
+E0115,elizabeth,Rodriguez,elizabeth.rodriguez115@acme-corp.com,2022-02-23,D05,Software Engineer,"$111,000",E0038,active,,1978-08-18,NULL
+E0460,William,wilson,william.wilson460@acme-corp.com,2021-07-31,D11,Human Resources Manager,"99,500.00",E0030,terminated,30/07/2022,1975-08-02,
+E0375,RICHARD,Jones,RICHARD.JONES375@ACME-CORP.COM,09-29-2024,D09,hr manager,39000,E0035,active,,05-08-1964,M
+E0624,Mary,Moore,MARY.MOORE624@ACME-CORP.COM,2018-07-06,D01,SR DATA ANALYST,136500,E0027,Active,,1981-08-08,f
+E0247,Charles,Williams,charles.williams247@acme-corp.com,2023-12-09,D11,Data Analyst,94000,E0009,Active ,,1981-10-02,NULL
+E0329,Mary,Miller,mary.miller329@acme-corp.com,2024-06-01,D07,Operations Manager,45000,E0036,Active ,,1982-01-06,Male
+E0698,Elizabeth,Jones,elizabeth.jones698@acme-corp.com,2022-11-05,D04,Operations Manager,134000.00 USD,E0007,Active,,1964-02-28,Female
+E0341,Priya,Wilson,priya.wilson341@acme-corp.com,2018-09-13,D03,senior data analyst,"$53,000",E0039,Active,,"Apr 11, 1967",
+E0241,Jessica,SCHMIDT,jessica.schmidt241@acme-corp.com,2022-10-02,D99,data analyst,"52,000.00",E0036,Active ,,08-20-1979,M
+E0408,Jennifer,  Garcia ,jennifer.garcia408@acme-corp.com,2024-01-02,D08,Sales Exec.,"97,000.00",E0028,active,,1996-04-26,NULL
+E0304,Robert,Hall,robert.hall304@acme-corp.com,2017-01-01,D07,Data Analyst,91000,E0038,ACTIVE,,"Mar 3, 1979",NULL
+E0258,Jennifer,Rodriguez,jennifer.rodriguez258@acme-corp.com,2016-01-01,D04,Junior Accountant,"80,500.00",E0015,Active,,"Jan 25, 1973",Female
+E0499,Jessica,Anderson,jessica.anderson499@acme-corp.com,2024-06-11,D10,data analyst,125500,E0006,Fired,12-31-2024,1978-10-15,Female
+E0051,William,  Jones ,william.jones51@acme-corp.com,10/06/2019,D11,DATA ANALYST,"121,500.00",E0038,ACTIVE,,21/10/1988,NULL
+E0775,Olivia,Khan,olivia.khan775@acme-corp.com,2022-05-03,D06,Senior Data Analyst,151000.00 USD,E0024,Active,,1976-11-29,female
+E0415,James,Garcia,james.garcia415@acme-corp.com,2018-05-26,D04,Operations Manager,88500.00 USD,E0026,Fired,04/03/2020,1983-09-12,F
+E0729,JENNIFER,Young,jennifer.young729@acme-corp.com,01-09-2017,D03,sales executive,"$53,500",E0011,Active,,15/01/1987,Male
+E0462,Hans,Johnson,hans.johnson462@acme-corp.com,2017-09-15,D03,junior accountant,88000,E0040,Active ,,1985-06-06,Male
+E0483,  Liam ,Miller,liam.miller483@acme-corp.com,08/05/2019,D12,DATA ANALYST,"$59,500",E0040,Active,,1988-08-26,f
+E0208,Michael,taylor,MICHAEL.TAYLOR208@ACME-CORP.COM,2015-05-22,D06,OPERATIONS MANAGER,"$127,500",E0010,Active ,,"Nov 18, 1971",m
+E0072,Priya,Schmidt,priya.schmidt72@acme-corp.com,20/04/2017,D04,software engineer,117000,E0003,Active ,,1981-02-12,f
+E0771,HANS,JOHNSON,HANS.JOHNSON771@ACME-CORP.COM,24/05/2018,D12,Marketing Specialist,147000,E0011,Active,,"Feb 9, 1992",Male
+E0257,Robert,Patel,robert.patel257@acme-corp.com,2016-12-18,D06,Marketing Specialist,55000,E0025,Active,,2000-05-05,female
+E0433,Sarah,singh,sarah.singh433@acme-corp.com,01-11-2020,D03,sales executive,135000,E0002,Active,,1972-08-07,Female
+E0320,Mary,SMITH,mary.smith320@acme-corp.com,25/01/2016,D07,Jr. Accountant,"$38,000",E0039,terminated,12-13-2019,2001-07-30,f
+E0046,Aisha,Johnson,aisha.johnson46@acme-corp.com,2021-03-31,D08,Data Analyst,"$105,000",E0026,active,,"Dec 2, 1970",female
+E0132,Patricia,Rahman,patricia.rahman132@acme-corp.com,2023-08-15,D04,Marketing Specialist,"114,000.00",E0001,terminated,2024-12-31,"Jan 14, 1999",f
+E0287,Noah,Hall,noah.hall287@acme-corp.com,26/09/2019,D06,Sales Exec.,35000,E0027,Active,,1965-11-25,male
+E0143,NOAH,Brown,noah.brown143@acme-corp.com,2018-06-01,D11,Data Analyst,110000.00 USD,E0019,Active ,,04-07-2002,Female
+E0725,jessica,Schmidt,jessica.schmidt725@acme-corp.com,05-17-2016,D05,senior data analyst,"151,000.00",E0027,Resigned,16/03/2019,"Feb 28, 1997",f
+E0042,michael,Rahman,michael.rahman42@acme-corp.com,2020-05-30,D01,Sales Executive,64500,E0027,active,,1989-02-20,NULL
+E0652,Arjun,Miller,arjun.miller652@acme-corp.com,2016-04-24,D11,Marketing Specialist,121000.00 USD,E0034,Resigned,29/10/2017,2000-08-17,Female
+E0418,Karen,Walker,karen.walker418@acme-corp.com,06-05-2016,D06,OPERATIONS MANAGER,0.00,E0015,Fired,05-23-2017,06-28-1979,Other
+E0093,Michael,mueller,michael@,2016-01-14,D05,DATA ANALYST,71000,E0035,on leave,,2002-10-04,Other
+E0709,charles,Martinez,n/a,2016-05-02,D05,Marketing Specialist,70500,E0030,ACTIVE,,1981-04-23,Other
+E0517,  Robert ,ahmed,ROBERT.AHMED517@ACME-CORP.COM,2021-02-27,D09,SR DATA ANALYST,140000,E0032,Resigned,12-31-2024,"Oct 9, 1997",f
+E0503,LINDA,Hossain,linda.hossain503@acme-corp.com,2018-03-28,D06,data analyst,87500,E0012,Active,,"Dec 16, 1989",female
+E0700,Priya,Mueller,priya.mueller700@acme-corp.com,2022-05-05,D01,Sales Executive,"$154,000",E0019,active,,24/06/1966,F
+E0097,Hans,brown,hans.brown97@acme-corp.com,2016-06-11,D04,Human Resources Manager,"$154,000",E0027,Active,,1981-06-15,Female
+E0405,MICHAEL,Martin,michael.martin405@acme-corp.com,2022-05-09,D03,Jr. Accountant,"46,500.00",E0022,Active ,,1967-12-24,NULL
+E0094,Priya,TAYLOR,priya.taylor94@acme-corp.com,2020-06-13,D02,Junior Accountant,"42,500.00",E0005,Active,,"Dec 6, 1977",f
+E0787,Karen,Hall,karen.hall787@acme-corp.com,2017-04-27,D04,Sr. Data Analyst,"46,500.00",E0003,Active,,1972-08-23,male
+E0191,David,Moore,david.moore191@acme-corp.com,"Apr 2, 2018",D05,marketing specialist,116500.00 USD,E0014,Active,,1978-09-18,male
+E0716,OLIVIA,Johnson,olivia.johnson716@acme-corp.com,2019-01-24,,marketing specialist,"156,000.00",E0033,Active,,01-11-1983,F
+E0130,Patricia,KHAN,patricia.khan130@acme-corp.com,2023-08-12,D03,hr manager,57500.00 USD,E0006,active,,1979-08-15,m
+E0585,David,Taylor,david.taylor585@acme-corp.com,2015-04-08,D09,software engineer,"$65,500",E0034,Active,,"May 14, 1996",M
+E0781,james,jones,james.jones781@acme-corp.com,10-13-2016,D03,Sales Exec.,"35,500.00",E0007,Active ,,1971-02-17,NULL
+E0048,Elizabeth,  Moore ,elizabeth moore@gmail.com,2022-12-26,D08,Data Analyst,"136,000.00",E0037,active,,1981-08-29,male
+E0736,Michael,  Hossain ,michael.hossain736@acme-corp.com,09-04-2018,D03,Jr. Accountant,"$84,500",E0009,active,,2001-06-03,Female
+E0414,Mary,Jackson,mary.jackson414@acme-corp.com,2020-01-06,D07,software engineer,"82,500.00",E0414,Active,,21/03/1995,f
+E0285,Olivia,Moore,olivia.moore285@acme-corp.com,25/01/2016,D06,hr manager,"159,500.00",E0030,ACTIVE,,1981-09-08,NULL
+E0022,sofia,SCHMIDT,sofia.schmidt22@acme-corp.com,"May 6, 2023",D11,Sales Executive,"82,000.00",,Active,,1990-03-11,Male
+E0120,David,Taylor,david.taylor120@acme-corp.com,"Jun 12, 2024",D11,senior data analyst,-145500,E0010,on leave,,22/03/1981,Other
+E0673,rahim,Garcia,rahim.garcia673@acme-corp.com,2023-10-20,D12,DATA ANALYST,"$56,500",E0037,On Leave,,11-16-1989,Male
+E0180,mary,Hall,mary.hall180@acme-corp.com,2023-09-25,D12,Junior Accountant,"56,000.00",E0036,active,,19/09/1995,f
+E0508,Elizabeth,Davis,elizabeth.davis508@acme-corp.com,2021-11-16,D03,sales executive,"$110,500",E0009,active,,"Dec 28, 1992",f
+E0344,Karen,Williams,karen.williams344@acme-corp.com,2016-06-24,D05,OPERATIONS MANAGER,"-128,500.00",E0009,active,,11-23-1972,f
+E0506,sofia,Jackson,sofia.jackson506@acme-corp.com,2024-07-11,D02,OPERATIONS MANAGER,"$58,500",E0006,active,,1967-02-10,female
+E0554,Susan,williams,susan.williams554@acme-corp.com,2023-03-27,D05,DATA ANALYST,"$128,000",E0028,Active,,"Aug 30, 2000",M
+E0331,mary,Anderson,mary.anderson331@acme-corp.com,13/01/2018,D07,sales executive,79500.00 USD,E0004,Active,,1983-11-25,m
+E0627,Aisha,Johnson,aisha.johnson627@acme-corp.com,2024-09-27,D10,SW Engineer,"$100,500",E0039,active,,1992-06-28,female
+E0604,joseph,Anderson,joseph.anderson604@acme-corp.com,"Sep 4, 2015",D08,marketing specialist,"50,000.00",E0024,ACTIVE,,09-24-2000,Female
+E0541,priya,Williams,priya.williams541@acme-corp.com,2017-07-25,D11,software engineer,142000,E0011,Active,,16/09/1969,
+E0057,Barbara,Schmidt,barbara.schmidt57@acme-corp.com,"Jul 25, 2023",D04,marketing specialist,70000,E0057,Active,,29/07/1981,Other
+E0417,noah,Lee,noah.lee417@acme-corp.com,2021-12-11,D03,HR Manager,"111,500.00",E0013,Active ,,1970-05-04,Other
+E0684,Susan,Taylor,susan.taylor684@acme-corp.com,25/11/2022,D08,Junior Accountant,"64,000.00",E0003,Fired,12-31-2024,1970-07-27,F
+E0696,William,Patel,william.patel696@acme-corp.com,"Jan 17, 2017",D99,ops manager,144500,E0039,ACTIVE,,1967-03-23,Male
+E0453,Linda,Schmidt,linda.schmidt453@acme-corp.com,2016-08-16,D11,Jr. Accountant,"106,500.00",E0004,active,,1967-12-18,
+E0410,Elizabeth,HALL,elizabeth hall@gmail.com,25/09/2019,D09,software engineer,157500,E0027,ACTIVE,,1989-12-04,m
+E0413,sofia,Smith,sofia.smith413@acme-corp.com,25/07/2019,D07,senior data analyst,"41,500.00",E0012,Active,,1993-10-17,f
+E0255,MICHAEL,Young,MICHAEL.YOUNG255@ACME-CORP.COM,"Nov 20, 2020",D05,Junior Accountant,106000,E0004,Active ,,1998-09-26,female
+E0668,John,moore,john.moore668@acme-corp.com,"Sep 27, 2019",D01,Senior Data Analyst,128500.00 USD,E0040,Active,,06-11-1979,Male
+E0681,MARY,ahmed,mary.ahmed681@acme-corp.com,2023-08-04,D01,Software Engineer,"$112,500",E0033,Active ,,1987-02-02,
+E0252,  Richard ,patel,richard.patel252@acme-corp.com,2016-11-28,D06,Sr. Data Analyst,156500,E0010,Active ,,16/03/1978,m
+E0703,Omar,Moore,omar.moore703@acme-corp.com,04-22-2021,D08,Software Engineer,"131,500.00",E0040,ACTIVE,,"Dec 17, 1991",Male
+E0653,Michael,WILSON,michael.wilson653@acme-corp.com,2022-05-30,D99,sales executive,"116,500.00",E0008,ACTIVE,,1997-02-16,Female
+E0349,Patricia,DAVIS,patricia.davis349@acme-corp.com,08/07/2023,D06,Senior Data Analyst,"$63,000",E0021,resigned,"Dec 31, 2024",12/11/1965,NULL
+E0556,  Mary ,HOSSAIN,mary.hossain556@acme-corp.com,"Dec 19, 2015",D08,software engineer,"$137,500",E0015,Active,,2000-09-15,NULL
+E0383,Robert,Hall,robert.hall383@acme-corp.com,2018-06-13,D04,data analyst,"90,000.00",E0035,Active ,,1965-04-07,m
+E0429,jennifer,Ahmed,jennifer.ahmed429@acme-corp.com,06-26-2021,D01,Data Analyst,"$64,000",E0040,On Leave,,1988-06-16,F
+E0560,Liam,MUELLER,liam.mueller560@acme-corp.com,2015-04-27,D07,software engineer,-122000,E0005,Active,,1994-08-28,male
+E0211,JOSEPH,Allen,joseph.allen211@acme-corp.com,2023-03-06,D07,Data Analyst,37500.00 USD,E0021,active,,1999-08-15,Other
+E0141,patricia,  Jackson ,patricia.jackson141@acme-corp.com,"Dec 1, 2020",D02,senior data analyst,157000.00 USD,E0010,Active ,,1967-10-06,M
+E0274,  Noah ,Smith,noah.smith274@acme-corp.com,2024-05-16,D08,OPERATIONS MANAGER,"143,500.00",E0012,Terminated,2024-12-31,01-14-1972,m
+E0762,Rahim,Davis,rahim.davis762@acme-corp.com,2018-09-25,D06,Operations Manager,"$52,000",E0023,Resigned,2021-03-16,1978-02-06,m
+E0300,Robert,Thomas,robert.thomas300@acme-corp.com,2015-05-28,D11,Sales Exec.,97500.00 USD,E0004,ACTIVE,,2001-12-07,
+E0328,aisha,Young,aisha.young328@acme-corp.com,08/09/2023,D04,ops manager,137000,E0018,Resign,"Dec 31, 2024",1966-10-11,female
+E0231,Rahim,Davis,rahim.davis231@acme-corp.com,2020-08-22,D09,Sales Executive,117000.00 USD,E0025,ACTIVE,,1992-10-03,F
+E0747,Elizabeth,  Williams ,elizabeth.williams747@acme-corp.com,2018-10-05,D05,Software Engineer,"77,500.00",E0032,active,,13/11/1987,F
+E0783,OLIVIA,Lee,olivia.lee783@acme-corp.com,2021-07-11,D01,OPERATIONS MANAGER,0,E0008,active,,1993-08-01,m
+E0236,DAVID,wilson,david.wilson236@acme-corp.com,2015-06-21,D11,DATA ANALYST,78500.00 USD,E0017,Active,,1975-09-13,Male
+E0190,Aisha,ahmed,not provided,2016-02-01,D04,Jr. Accountant,147000,E0010,active,,1969-09-27,M
+E0614,Michael,Young,michael.young614@acme-corp.com,2019-10-03,D04,Sales Executive,44000,E0037,active,,1979-07-06,M
+E0033,Barbara,Ahmed,barbara.ahmed33@acme-corp.com,12-30-2020,D02,Human Resources Manager,"$53,000",,Active ,,18/03/1988,female
+E0727,Olivia,Khan,olivia.khan727@acme-corp.com,04-17-2015,D07,SW Engineer,"52,500.00",E0010,Active,,1990-08-29,NULL
+E0639,Barbara,Anderson,barbara.anderson639@acme-corp.com,08/09/2023,D06,Senior Data Analyst,"108,500.00",E0003,Terminated,04/08/2024,1990-11-26,m
+E0603,Emma,Smith,emma.smith603@acme-corp.com,2016-10-20,D02,Marketing Specialist,137500,E0024,Active,,1988-04-10,male
+E0353,Mary,Anderson,n/a,2024-08-11,D10,SR DATA ANALYST,"144,500.00",E0021,Active ,,24/09/2001,male
+E0711,Susan,Jones,susan.jones711@acme-corp.com,2019-06-04,D08,senior data analyst,"$36,500",E0019,Active ,,1900-01-01,
+E0267,Liam,Walker,  liam.walker267@acme-corp.com ,"Aug 2, 2017",D10,Marketing Specialist,"$86,000",E0008,Active ,,14/08/1987,f
+E0202,  Aisha ,  Young ,aisha.young202@acme-corp.com,2016-02-27,D05,Sales Exec.,92500.00 USD,E0004,Terminated,2017-04-11,1982-12-22,Female
+E0271,  Emma ,Allen,emma.allen271@acme-corp.com,2022-05-13,D07,marketing specialist,"$122,000",E0005,Active ,,2002-09-11,Female
+E0260,  Elizabeth ,DAVIS,ELIZABETH.DAVIS260@ACME-CORP.COM,2021-07-06,D04,ops manager,"$52,000",E0011,active,,1982-05-24,F
+E0390,richard,Schmidt,richard.schmidt390@acme-corp.com,2015-09-07,D02,Senior Data Analyst,84500.00 USD,E0037,Active,,2031-05-05,Other
+E0608,JOSEPH,YOUNG,joseph.young608@acme-corp.com,2016-07-17,D05,Software Engineer,138500,E0019,Terminated,2021-04-07,2000-04-21,Other
+E0734,William,Jones,william.jones734@acme-corp.com,2016-12-28,D02,data analyst,117000,E0032,Resigned,2021-02-08,09/09/1997,F
+E0509,Mary,THOMAS,mary.thomas509@acme-corp.com,2017-03-22,D04,sales executive,108500,E0005,Active ,,1975-02-09,male
+E0494,  William ,Patel,william.patel494@acme-corp.com,2021-04-03,D99,Sr. Data Analyst,85000,E0030,Active,,2001-06-20,Male
+E0293,WILLIAM,Schmidt,william.schmidt293@acme-corp.com,2015-02-11,D10,Software Engineer,"129,000.00",E0007,active,,1976-08-21,m
+E0012,Patricia,Anderson,patricia.anderson12@acme-corp.com,25/05/2024,D02,Sr. Data Analyst,36500.00 USD,,active,,1982-08-05,Female
+E0203,LINDA,anderson,linda.anderson203@acme-corp.com,03-23-2019,D06,hr manager,123000,E0023,Resign,2020-06-21,16/07/1977,
+E0707,arjun,Mueller,arjun.mueller707@acme-corp.com,2023-12-19,D07,OPERATIONS MANAGER,"$155,500",E0034,ACTIVE,,08-16-1984,female
+E0473,Michael,Patel,michael.patel473@acme-corp.com,2017-09-04,D01,ops manager,"133,000.00",E0038,Active,,1996-03-13,Female
+E0786,NOAH,patel,noah.patel786@acme-corp.com,2019-12-29,D11,Software Engineer,"$81,500",E0019,Active,,1969-03-11,f
+E0458,Aisha,Anderson,aisha.anderson458@acme-corp.com,2015-09-03,D07,Operations Manager,109500.00 USD,E0009,ACTIVE,,"Oct 26, 1978",Other
+E0452,David,Martin,david.martin452@acme-corp.com,2021-07-04,D01,HR Manager,"45,000.00",E0020,Active ,,1978-01-17,M
+E0501,Noah,Taylor,noah.taylor501@acme-corp.com,13/08/2017,D01,hr manager,63000.00 USD,E0016,Active ,,05-15-1996,Other
+E0156,Linda,Smith,linda.smith156@acme-corp.com,"Sep 11, 2018",D02,Sales Exec.,134000.00 USD,E0038,Fired,2020-11-01,"Jun 29, 1983",Male
+E0122,hans,Thomas,hans.thomas122@acme-corp.com,"Apr 5, 2018",D03,hr manager,59500.00 USD,E0014,active,,1998-07-20,female
+E0419,  Hans ,Taylor,hans.taylor419@acme-corp.com,01/10/2020,D10,software engineer,"101,500.00",E0037,Active,,1992-05-28,f
+E0737,James,khan,james.khan737@acme-corp.com,04/07/2015,D07,SR DATA ANALYST,70500.00 USD,E0005,Active ,,1991-01-16,
+E0633,  John ,Patel,john.patel633@acme-corp.com,"Jun 8, 2021",D03,data analyst,"82,000.00",E0021,active,,1994-03-09,Female
+E0041,LIAM,Allen,liam.allen41@acme-corp.com,2018-08-23,D09,Sales Exec.,"103,000.00",E0025,Active ,,1978-03-31,M
+E0184,Mary,smith,mary.smith184@acme-corp.com,2022-06-16,D09,Marketing Specialist,91000.00 USD,E0035,Active ,,1983-01-30,m
+E0091,SOFIA,Brown,SOFIA.BROWN91@ACME-CORP.COM,2019-01-31,D03,Operations Manager,"156,500.00",E0034,ACTIVE,,1985-05-19,Female
+E0378,Jessica,Allen,jessica.allen378@acme-corp.com,2022-04-25,D09,Sales Exec.,"109,000.00",E0001,active,,09/02/1964,Male
+E0324,Robert,hall,robert.hall324@acme-corp.com,2023-09-02,D10,Software Engineer,"68,000.00",E0037,active,,"Jul 25, 1972",f
+E0384,RAHIM,Jones,rahim.jones384@acme-corp.com,2018-02-12,D08,Sr. Data Analyst,91500,E0011,active,,1972-11-29,
+E0761,Michael,Davis,michael.davis761@acme-corp.com,2024-04-26,D09,HR Manager,78000,E0027,Resigned,12-31-2024,1965-11-24,M
+E0590,Hans,Johnson,hans.johnson590@acme-corp.com,2017-11-23,D05,junior accountant,"$134,000",E0034,ACTIVE,,1964-04-04,Male
+E0718,Karen,Moore,karen.moore718@acme-corp.com,2020-03-24,D10,Operations Manager,82000.00 USD,E0718,Active,,10-03-1999,Female
+E0777,michael,Taylor,MICHAEL.TAYLOR777@ACME-CORP.COM,2019-09-28,,Jr. Accountant,"$134,000",E0026,Resigned,2023-05-18,2000-11-26,M
+E0314,David,Walker,david.walker314@acme-corp.com,05/07/2020,D05,Human Resources Manager,"113,000.00",E0028,On Leave,,09-09-1972,
+E0658,  John ,PATEL,john.patel658@acme-corp.com,"Jan 29, 2018",D07,hr manager,36000,E0026,On Leave,,1983-03-24,Female
+E0759,Rahim,Miller,rahim.miller759@acme-corp.com,2023-10-02,D02,Human Resources Manager,"84,000.00",E0003,Active,,"Jan 31, 1973",male
+E0518,Joseph,Jones,joseph.jones518@acme-corp.com,2015-04-03,D02,Jr. Accountant,141000,E9999,Active ,,10-01-1986,
+E0522,Fatima,Wilson,fatima.wilson522@acme-corp.com,2022-03-16,D04,SW Engineer,"144,000.00",E0007,Active ,,"Nov 9, 1985",Other
+E0179,Susan,Miller,susan.miller179@acme-corp.com,2016-12-29,D04,OPERATIONS MANAGER,"114,500.00",E0025,On Leave,,24/12/1979,female
+E0594,Aisha,rahman,aisha.rahman594@acme-corp.com,2024-06-07,D05,sales executive,-79500.00 USD,E0024,Active ,,1993-07-04,Male
+E0016,Noah,Khan,NOAH.KHAN16@ACME-CORP.COM,"Jun 15, 2019",D05,Operations Manager,"$144,500",,active,,1978-12-29,
+E0632,AISHA,Ahmed,aisha.ahmed632@acme-corp.com,2016-11-22,D01,HR Manager,125500,E0007,Active,,1964-04-10,F
+E0479,John,brown,john.brown479@acme-corp.com,2020-07-11,D06,sales executive,"136,000.00",E0024,active,,25/11/1985,Female
+E0204,sarah,Hall,sarah.hall204@acme-corp.com,2024-07-18,D07,software engineer,"119,000.00",E0019,ACTIVE,,1974-08-07,Female
+E0105,Thomas,Rodriguez,,2019-11-20,D04,Software Engineer,"$142,500",E0013,ACTIVE,,1987-05-22,male
+E0224,Mary,Allen,mary.allen224@acme-corp.com,05-31-2018,D07,Senior Data Analyst,"154,000.00",E0033,ACTIVE,,"Dec 1, 1994",f
+E0741,David,MARTIN,david.martin741@acme-corp.com,"Feb 8, 2016",D12,Sales Exec.,111500.00 USD,E0020,Active,,05/07/1970,Female
+E0606,noah,Johnson,noah.johnson606@acme-corp.com,2020-04-27,D03,Senior Data Analyst,77500.00 USD,E0039,Active,,1981-07-08,Female
+E0469,Sofia,Patel,sofia.patel469@acme-corp.com,2018-03-31,D01,Sr. Data Analyst,138500,E0012,resigned,2020-01-09,1980-05-24,F
+E0683,Patricia,wilson,patricia.wilson683@acme-corp.com,2018-06-21,D02,Marketing Specialist,"91,000.00",E0028,terminated,2021-01-18,"Dec 19, 1979",Other
+E0177,KAREN,Rodriguez,karen.rodriguez177@acme-corp.com,2021-06-25,D07,hr manager,131000.00 USD,E0033,Terminated,2022-11-08,1993-05-12,M
+E0284,  Noah ,Moore,noah.moore284@acme-corp.com,2023-04-29,,Junior Accountant,96000,E0025,active,,1996-01-05,
+E0264,Olivia,Ahmed,  olivia.ahmed264@acme-corp.com ,2020-03-13,D02,hr manager,47000,E0031,Active,,1991-08-31,Other
+E0342,  Jennifer ,Jackson,jennifer.jackson342@acme-corp.com,"Dec 23, 2016",D07,junior accountant,111500,E0033,active,,1991-02-17,F
+E0020,RICHARD,Davis,richard.davis20@acme-corp.com,2015-06-24,D10,marketing specialist,"$135,000",,Resigned,07-13-2018,1995-07-12,Female
+E0746,Sarah,Rahman,sarah.rahman746@acme-corp.com,2020-10-13,D06,junior accountant,134500.00 USD,E0002,Active,,"Aug 22, 1974",NULL
+E0481,Patricia,Moore,patricia.moore481@acme-corp.com,03/05/2015,D10,senior data analyst,152000,E0036,on leave,,"Nov 9, 1998",female
+E0545,Fatima,Rahman,fatima.rahman545@acme-corp.com,2018-03-23,D03,software engineer,"$67,000",E0036,ACTIVE,,1968-01-04,Female
+E0145,Karen,lee,karen.lee145@acme-corp.com,2020-07-01,D08,Data Analyst,87500,E0018,Active,,1964-12-08,Other
+E0512,David,Jones,david.jones512@acme-corp.com,2022-03-14,D07,Data Analyst,144500,E0033,Active,,1996-07-01,
+E0327,Arjun,Allen,arjun.allen327@acme-corp.com,2015-05-16,D99,Jr. Accountant,-61000.00 USD,E0011,active,,1965-04-14,Other
+E0374,Olivia,Brown,olivia.brown374@acme-corp.com,2015-04-19,D09,software engineer,"79,000.00",E0011,Active ,,1987-03-24,Male
+E0363,Noah,Khan,noah.khan363@acme-corp.com,2020-07-02,D08,OPERATIONS MANAGER,"128,500.00",E0006,ACTIVE,,02/06/1976,female
+E0281,Joseph,  Rodriguez ,joseph.rodriguez281@acme-corp.com,08/03/2023,D03,Jr. Accountant,"98,500.00",E0036,ACTIVE,,1994-08-16,Female
+E0049,elizabeth,RODRIGUEZ,elizabeth.rodriguez49@acme-corp.com,"Oct 19, 2018",D04,SW Engineer,98500,E0012,ACTIVE,,16/11/1986,f
+E0062,jennifer,jones,jennifer.jones62@acme-corp.com,2023-12-27,D04,Human Resources Manager,"145,000.00",E0003,Active,,27/10/1964,female
+E0397,RAHIM,Jones,rahim.jones397@acme-corp.com,2024-01-16,D06,data analyst,"$120,500",E0003,Active,,05/11/1995,F
+E0697,James,Ahmed,james.ahmed697@acme-corp.com,13/10/2019,D07,Software Engineer,157500.00 USD,E0013,Active,,1979-06-19,male
+E0584,Susan,Schmidt,susan.schmidt584@acme-corp.com,2022-04-21,D04,SW Engineer,"$54,000",E0032,active,,"Jan 4, 1972",m
+E0302,Michael,Jones,MICHAEL.JONES302@ACME-CORP.COM,2017-12-14,D06,ops manager,105000,E0006,Active ,,1972-04-02,Female
+E0511,Jessica,SMITH,jessica.smith511@acme-corp.com,2016-01-29,D11,Sales Exec.,80000.00 USD,E0024,active,,1986-04-30,Other
+E0216,david,patel,david.patel216@acme-corp.com,2018-12-27,D10,senior data analyst,"119,000.00",E0010,Active,,1900-01-01,m
+E0676,John,Brown,john.brown676@acme-corp.com,17/10/2022,D01,Jr. Accountant,125500,E0007,ACTIVE,,1984-03-02,Female
+E0199,Noah,hall,noah.hall199@acme-corp.com,2023-05-16,D02,Sr. Data Analyst,"120,500.00",E0039,Active,,"Jun 7, 1987",NULL
+E0692,Michael,Walker,michael.walker692@acme-corp.com,2024-06-01,D12,HR Manager,155500.00 USD,E0004,ACTIVE,,1985-02-11,m
+E0695,  James ,Anderson,james.anderson695@acme-corp.com,2023-08-02,D09,DATA ANALYST,95500,E0014,active,,1981-07-11,Male
+E0589,Arjun,  Jackson ,arjun.jackson589@acme-corp.com,2015-12-18,D08,HR Manager,80500.00 USD,E0001,Active ,,"Aug 30, 1971",F
+E0006,robert,Patel,ROBERT.PATEL6@ACME-CORP.COM,2019-08-17,D10,Operations Manager,"$83,500",,resigned,2021-09-30,1994-11-30,NULL
+E0376,  Mary ,Lee,mary.lee376@acme-corp.com,2022-12-30,D06,DATA ANALYST,39500,E0034,Active,,1971-06-24,f
+E0193,Fatima,KHAN,fatima.khan193@acme-corp.com,2020-10-11,D04,data analyst,72500,E0035,ACTIVE,,1973-06-05,Other
+E0455,Barbara,LEE,BARBARA.LEE455@ACME-CORP.COM,"Feb 18, 2021",D08,hr manager,132500,E0021,Active,,1970-05-02,Male
+E0778,James,Moore,james.moore778@acme-corp.com,2020-01-19,D05,DATA ANALYST,47500.00 USD,E0006,active,,"Feb 15, 1974",m
+E0748,Linda,  Johnson ,linda.johnson748@acme-corp.com,2023-12-27,D06,DATA ANALYST,105500,E0013,Active,,1974-02-17,
+E0385,Aisha,MARTIN,aisha.martin385@acme-corp.com,2016-08-10,D03,marketing specialist,47000,E0018,Active,,03-23-1998,Other
+E0735,David,  Moore ,david.moore735@acme-corp.com,05-13-2016,D11,Jr. Accountant,91500.00 USD,E0033,Active,,1984-12-30,male
+E0124,Olivia,Moore,olivia.moore124@acme-corp.com,2024-07-15,D01,Human Resources Manager,"$65,000",E0017,Active,,1993-09-12,Female
+E0733,Sofia,Anderson,sofia.anderson733@acme-corp.com,2021-04-23,D06,Jr. Accountant,78500.00 USD,E0023,active,,1996-07-06,female
+E0750,rahim,Lee,rahim.lee750@acme-corp.com,2018-03-09,D09,OPERATIONS MANAGER,66500,E0026,terminated,09/08/2020,24/11/1992,m
+E0523,Sofia,Jackson,sofia.jackson523@acme-corp.com,2015-03-13,D09,Sr. Data Analyst,67500.00 USD,E0008,Active ,,13/09/1979,
+E0435,Olivia,Miller,olivia.miller435@acme-corp.com,2020-03-24,D08,hr manager,"57,000.00",E0025,active,,1993-10-22,M
+E0008,Jennifer,Davis,jennifer.davis8@acme-corp.com,2023-05-13,D12,Marketing Specialist,"133,000.00",,ACTIVE,,1968-09-17,male
+E0765,JOSEPH,allen,joseph.allen765@acme-corp.com,10-01-2020,D03,Sales Exec.,145000.00 USD,E0033,Resigned,2022-05-06,1991-10-16,M
+E0359,Jennifer,Walker,jennifer.walker359@acme-corp.com,2016-04-09,D01,ops manager,"118,500.00",E0003,Active ,,1984-11-22,Female
+E0792,James,Williams,james.williams792@acme-corp.com,2023-08-14,D02,senior data analyst,"$139,500",E0013,resigned,2024-12-31,03-31-1997,M
+E0075,michael,  Rahman ,michael.rahman75@acme-corp.com,2015-12-08,D08,data analyst,"$145,500",E9999,active,,10-31-1992,
+E0437,Liam,Lee,  liam.lee437@acme-corp.com ,"May 31, 2021",D09,Sales Executive,125000.00 USD,E0040,Active,,1971-03-31,M
+E0334,JAMES,Mueller,james.mueller334@acme-corp.com,"Jan 24, 2022",D02,marketing specialist,"$47,000",E0010,Active,,1973-12-12,Other
+E0206,JAMES,TAYLOR,james.taylor206@acme-corp.com,10-01-2023,D10,Data Analyst,"86,000.00",E0018,Active,,1967-12-20,F
+E0672,  Sofia ,garcia,sofia.garcia672@acme-corp.com,09-04-2016,D12,Human Resources Manager,"92,000.00",E0007,Active ,,1974-04-26,Female
+E0210,Susan,Williams,susan.williams210@acme-corp.com,12-16-2021,D12,software engineer,51000,E0024,active,,1993-01-12,NULL
+E0028,PATRICIA,Jackson,patricia.jackson28@acme-corp.com,"Apr 14, 2016",D09,Junior Accountant,137000.00 USD,,Active,,1984-09-01,Male
+E0566,patricia,Rahman,patricia.rahman566@acme-corp.com,2019-03-03,D06,Sales Exec.,71000.00 USD,E0004,active,,1981-08-12,M
+E0719,EMMA,  Jones ,emma.jones719@acme-corp.com,24/04/2018,D01,Operations Manager,82000,E0031,ACTIVE,,1968-10-02,m
+E0449,David,Patel,david.patel449@acme-corp.com,2015-01-29,D07,Sales Executive,"76,500.00",E0028,Active ,,1967-10-16,Male
+E0368,Arjun,Anderson,,2018-12-31,D07,Human Resources Manager,77000.00 USD,E0014,active,,1976-08-15,M
+E0380,Thomas,BROWN,thomas.brown380@acme-corp.com,2023-09-30,D08,Sales Exec.,"112,500.00",E0023,Active,,19/11/1991,female
+E0702,emma,Williams,emma.williams702@acme-corp.com,2022-01-17,D01,junior accountant,"$135,500",E0024,active,,"Oct 27, 1968",NULL
+E0136,  Omar ,AHMED,omar.ahmed136@acme-corp.com,09-16-2019,D04,hr manager,"38,500.00",E0028,ACTIVE,,1984-10-19,
+E0697,James,Ahmed,james.ahmed697@acme-corp.com,13/10/2019,D07,Software Engineer,157500.00 USD,E0013,Active,,1979-06-19,male
+E0760,Richard,Allen,richard.allen760@acme-corp.com,2019-01-01,D02,junior accountant,138500.00 USD,E0036,Resigned,2020-10-14,1986-02-20,m
+E0035,Robert,Miller,robert.miller35@acme-corp.com,2021-12-28,D01,data analyst,"121,500.00",,Active ,,"Apr 13, 1985",m
+E0034,John,Patel,john.patel34@acme-corp.com,"Jul 30, 2016",D01,Human Resources Manager,"157,000.00",,active,,1989-08-27,female
+E0234,NOAH,Walker,NOAH.WALKER234@ACME-CORP.COM,2022-03-06,D11,hr manager,36500.00 USD,E0040,active,,1992-04-14,m
+E0189,Barbara,Moore,barbara.moore189@acme-corp.com,"Aug 16, 2018",D05,DATA ANALYST,"122,500.00",E0028,Terminated,01-08-2020,1987-05-20,m
+E0752,David,Anderson,david.anderson752@acme-corp.com,2021-11-12,D02,junior accountant,137500,E0010,ACTIVE,,1972-03-01,Male
+E0371,DAVID,Anderson,david.anderson371@acme-corp.com,"Nov 27, 2017",D11,hr manager,99000.00 USD,E0026,Active,,26/07/1987,NULL
+E0597,Arjun,Smith,arjun.smith597@acme-corp.com,17/04/2018,D06,Human Resources Manager,"$157,500",E0017,Active,,1982-11-08,m
+E0705,William,  Young ,william.young705@acme-corp.com,09/09/2022,D05,SW Engineer,152000.00 USD,E0019,Active ,,03-19-1973,m
+E0227,PATRICIA,lee,patricia.lee227@acme-corp.com,2018-04-12,D06,Senior Data Analyst,"54,000.00",E0017,Resigned,2022-06-23,1964-09-21,
+E0313,Olivia,Lee,,"Apr 11, 2017",D07,Senior Data Analyst,"$100,000",E0005,Active,,1995-09-12,F
+E0464,Robert,Wilson,NULL,11-15-2021,D02,marketing specialist,"90,500.00",E0033,ACTIVE,,1969-06-15,Other
+E0572,Fatima,martinez,fatima.martinez572@acme-corp.com,11-28-2021,D06,HR Manager,"85,500.00",E0032,Active,,05-31-1969,f
+E0635,  Priya ,Davis,priya.davis635@acme-corp.com,2024-07-15,D03,Junior Accountant,51000,E0006,On Leave,,1994-02-13,female
+E0038,Linda,Rodriguez,linda.rodriguez38@acme-corp.com,10-16-2019,D03,Junior Accountant,126500,,ACTIVE,,1971-08-03,Other
+E0218,  David ,  Anderson ,david.anderson218@acme-corp.com,2022-09-10,D04,Junior Accountant,"$134,000",E0029,active,,2002-12-15,Female
+E0089,Richard,singh,richard.singh89@acme-corp.com,03-22-2020,D06,Software Engineer,"$146,500",E9999,active,,1988-09-20,male
+E0266,CHARLES,Jackson,charles.jackson266@acme-corp.com,2017-01-25,D99,DATA ANALYST,"$69,000",E0038,Resign,2019-03-23,01/03/1997,
+E0432,Patricia,  Jones ,patricia.jones432@acme-corp.com,2022-09-11,D09,Software Engineer,79000,E0030,active,,1972-08-20,Female
+E0369,David,Rahman,david.rahman369@acme-corp.com,2020-01-08,D03,Senior Data Analyst,90500.00 USD,E0034,ACTIVE,,1968-04-04,f
+E0295,Sarah,JACKSON,sarah.jackson295@acme-corp.com,03-19-2021,D11,Jr. Accountant,60500,E0025,Active,,1965-02-27,Other
+E0504,ELIZABETH,THOMAS,elizabeth.thomas504@acme-corp.com,08-17-2023,D04,Senior Data Analyst,117500.00 USD,E0035,ACTIVE,,30/05/2000,m
+E0609,ARJUN,khan,arjun.khan609@acme-corp.com,"May 7, 2021",D02,Senior Data Analyst,"47,500.00",E0010,Active,,23/11/1967,Male
+E0393,Michael,Hall,michael.hall393@acme-corp.com,2018-12-10,D07,Sales Executive,155000.00 USD,E0027,active,,"Apr 23, 1987",NULL
+E0701,Olivia,Williams,olivia.williams701@acme-corp.com,2015-02-03,D06,marketing specialist,45000,E0013,active,,1983-01-14,NULL
+E0546,NOAH,JONES,noah.jones546@acme-corp.com,2020-02-06,D11,data analyst,"$136,000",E0023,active,,1969-07-27,m
+E0498,Emma,wilson,emma.wilson498@acme-corp.com,07/04/2022,D06,sales executive,"$113,500",E0039,Active ,,1989-11-07,male
+E0591,David,Thomas,david.thomas591@acme-corp.com,2017-02-01,D04,Sr. Data Analyst,44000,E0033,Active,,1975-06-01,M
+E0312,Sofia,YOUNG,sofia.young312@acme-corp.com,2015-01-16,D08,junior accountant,135000,E0011,active,,1995-09-18,M
+E0436,Susan,khan,susan.khan436@acme-corp.com,12-18-2015,D06,Human Resources Manager,98000.00 USD,E0032,active,,1976-12-22,female
+E0290,Emma,Anderson,emma.anderson290@acme-corp.com,27/07/2021,D05,Junior Accountant,132500.00 USD,E0036,Active,,1967-07-18,F
+E0650,David,Williams,david.williams650@acme-corp.com,2023-01-03,D09,Senior Data Analyst,"$74,000",E0036,Active,,16/08/1999,
+E0409,Richard,Moore,richard.moore409@acme-corp.com,2019-09-21,D03,Data Analyst,90500,E0006,On Leave,,07/04/1995,M
+E0135,priya,rodriguez,priya.rodriguez135@acme-corp.com,2019-11-06,D02,SW Engineer,"$157,000",E0019,Terminated,2020-01-19,1982-09-14,male
+E0288,Charles,Schmidt,charles.schmidt288@acme-corp.com,17/09/2024,D08,Software Engineer,"$63,000",E0014,Resigned,12-31-2024,1980-02-06,
+E0595,Charles,Davis,charles.davis595@acme-corp.com,2016-10-20,D01,Data Analyst,89000,E0020,active,,1986-10-20,Female
+E0159,ELIZABETH,Smith,elizabeth.smith159@acme-corp.com,2018-10-19,D04,Sales Exec.,119000.00 USD,E0040,Terminated,04-09-2021,07-23-1995,m
+E0704,PATRICIA,hall,patricia.hall704@acme-corp.com,11-03-2019,D01,DATA ANALYST,"87,000.00",E0040,Active ,,22/12/1993,f
+E0680,elizabeth,Walker,elizabeth.walker680@acme-corp.com,"Feb 14, 2017",D01,Jr. Accountant,"$152,500",E0026,Resigned,2020-09-07,1992-05-05,Female
+E0126,Fatima,Johnson,fatima.johnson126@acme-corp.com,02-24-2019,D01,Jr. Accountant,89000,E0023,Active,,1991-09-08,
+E0757,William,Young,william.young757@acme-corp.com,2024-09-17,D02,junior accountant,"153,000.00",E0027,Terminated,31/12/2024,1981-11-09,Other
+E0014,Robert,Young,robert.young14@acme-corp.com,2023-06-09,D04,Sales Exec.,133000,,Active,,1995-02-17,f
+E0439,  Linda ,Walker,linda.walker439@acme-corp.com,2017-12-15,D04,Senior Data Analyst,48500,E0017,Active ,,02-22-1996,Male
+E0379,emma,Wilson,emma.wilson379@acme-corp.com,2023-05-22,D11,Human Resources Manager,153500,E0029,Active ,,1983-02-23,Female
+E0456,ROBERT,Mueller,robert.mueller456@acme-corp.com,08-03-2018,D01,OPERATIONS MANAGER,"$110,500",E0032,ACTIVE,,1973-10-02,F
+E0539,James,Thomas,james.thomas539@acme-corp.com,14/08/2021,D10,sales executive,"37,000.00",E0006,active,,1990-12-18,M
+E0421,Liam,Thomas,liam.thomas421,2018-08-17,D07,marketing specialist,87000,E0027,Active ,,1982-05-24,Male
+E0005,David,Schmidt,david.schmidt5@acme-corp.com,2022-04-14,D02,SR DATA ANALYST,57000,,Active,,1986-05-28,Other
+E0364,Karen,Miller,karen.miller364@acme-corp.com,2019-10-01,D11,marketing specialist,157000,E0026,Resigned,2020-06-01,"Sep 5, 1999",Male
+E0326,JOSEPH,Hossain,joseph.hossain326@acme-corp.com,2015-10-22,D11,HR Manager,"$111,500",E0024,active,,1986-08-03,Other
+E0599,Karen,lee,karen.lee599@acme-corp.com,10/11/2022,D09,hr manager,"80,000.00",E0031,ACTIVE,,1974-06-23,Female
+E0142,Emma,  Johnson ,emma.johnson142@acme-corp.com,2015-10-17,D09,Marketing Specialist,151500,E0025,Active ,,09-23-2001,
+E0052,Robert,Martinez,robert.martinez52@acme-corp.com,2021-11-23,D06,HR Manager,"$127,000",E0031,Active,,1966-02-05,f
+E0027,  Liam ,Brown,liam.brown27@acme-corp.com,2021-09-21,D02,HR Manager,108000.00 USD,,Active,,1966-06-08,Female
+E0114,Rahim,MUELLER,rahim.mueller114@acme-corp.com,23/04/2021,D11,sales executive,"98,500.00",E0022,active,,1988-10-17,m
+E0756,ROBERT,Wilson,robert.wilson756@acme-corp.com,"Jul 13, 2015",D04,SR DATA ANALYST,"$69,000",E0017,Active,,12/10/1966,male
+E0065,Sofia,Khan,sofia.khan65@acme-corp.com,2023-07-15,D01,junior accountant,54500.00 USD,E0030,Active,,"Jan 1, 1900",Female
+E0448,Thomas,Taylor,thomas.taylor448@acme-corp.com,2018-02-03,D04,Sales Exec.,64500.00 USD,E0027,Active,,1968-12-21,Other
+E0543,Jennifer,Williams,jennifer.williams543@acme-corp.com,2015-04-04,D12,junior accountant,85500,E0040,active,,1996-12-15,male
+E0532,Sofia,  Jones ,NULL,27/09/2024,D12,Sales Exec.,0.00 USD,E0004,Resigned,2024-12-31,08/01/1984,
+E0565,John,Ahmed,john.ahmed565@acme-corp.com,2017-10-12,D06,ops manager,154500.00 USD,E0038,Active,,1986-06-29,F
+E0496,  Emma ,davis,emma.davis496@acme-corp.com,2015-02-21,D03,SW Engineer,"129,500.00",E0004,Active ,,07-12-1996,F
+E0797,Omar,Martin,NULL,2019-07-05,D06,software engineer,"97,500.00",E0033,Fired,2022-06-27,1991-05-16,m
+E0030,  Jennifer ,singh,jennifer.singh30@acme-corp.com,2019-12-05,D03,sales executive,"$93,500",,Resigned,2024-07-04,05/04/1987,M
+E0275,Linda,Allen,linda.allen275@acme-corp.com,2023-12-21,D05,marketing specialist,"$136,500",E0033,Active,,1993-01-21,Female
+E0552,KAREN,TAYLOR,karen.taylor552@acme-corp.com,22/08/2021,D11,Sr. Data Analyst,"$117,500",E0017,Active ,,2000-01-13,
+E0649,Rahim,Hossain,rahim.hossain649@acme-corp.com,2019-08-16,D12,marketing specialist,123000,E0035,Active,,2002-02-28,Male
+E0133,Charles,Thomas,charles.thomas133@acme-corp.com,2015-08-05,D11,marketing specialist,54500,E0016,Active,,09-05-1988,Male
+E0617,Fatima,Martinez,fatima.martinez617@acme-corp.com,2015-12-31,D09,Sales Executive,58000.00 USD,E0039,Active,,1982-04-27,NULL
+E0047,  David ,Hall,david.hall47@acme-corp.com,01-24-2021,D05,sales executive,"72,000.00",E0002,active,,1900-01-01,NULL
+E0440,PATRICIA,walker,patricia.walker440@acme-corp.com,2021-06-24,D01,marketing specialist,"$62,000",E0036,Active ,,1990-01-10,Other
+E0158,  Arjun ,young,arjun.young158@acme-corp.com,2022-09-01,D01,ops manager,"150,000.00",E0015,ACTIVE,,05/08/1971,
+E0207,  Fatima ,Taylor,fatima.taylor207@acme-corp.com,"Sep 23, 2024",D07,HR Manager,"$143,500",E0040,active,,01/07/1968,
+E0520,Richard,Williams,richard.williams520@acme-corp.com,"Dec 2, 2016",D10,marketing specialist,"$150,500",E0005,Active,,1973-09-12,M
+E0171,Charles,Johnson,charles.johnson171@acme-corp.com,2024-06-30,D09,Human Resources Manager,"104,000.00",E0008,Active,,"Oct 5, 1983",m
+E0714,JOHN,Walker,john.walker714@acme-corp.com,2021-12-24,D01,Junior Accountant,120000.00 USD,E0007,Active,,1992-08-03,M
+E0249,Sofia,GARCIA,sofia.garcia249@acme-corp.com,"Feb 9, 2018",D05,ops manager,92000.00 USD,E0008,Active,,1998-07-09,female
+E0004,Noah,singh,noah.singh4@acme-corp.com,06-13-2017,D01,senior data analyst,"$57,000",,Resigned,2020-12-11,1973-07-05,male
+E0306,karen,Young,karen.young306@acme-corp.com,2015-09-23,D08,Junior Accountant,119500,E0033,resigned,13/10/2016,02/09/1977,female
+E0043,Jennifer,Allen,jennifer.allen43@acme-corp.com,"Jul 7, 2015",D12,SW Engineer,113000.00 USD,E0026,Active,,1990-01-01,M
+E0468,sarah,Martin,sarah.martin468@acme-corp.com,2024-05-19,D07,ops manager,83500.00 USD,E0011,Terminated,"Dec 31, 2024",1983-11-27,NULL
+E0107,Olivia,Jackson,olivia.jackson107@acme-corp.com,"Sep 10, 2017",D09,OPERATIONS MANAGER,"$82,500",E0012,Active,,1976-03-21,m
+E0745,Aisha,Taylor,aisha.taylor745@acme-corp.com,2017-06-07,D06,Jr. Accountant,139500.00 USD,E0033,active,,1992-01-16,female
+E0280,Fatima,Jackson,fatima.jackson280@acme-corp.com,2022-05-20,D04,HR Manager,96000.00 USD,E0003,active,,1970-07-21,female
+E0011,elizabeth,Martinez,elizabeth.martinez11@acme-corp.com,2021-08-05,D08,Sales Exec.,"51,500.00",,on-leave,,12-31-1975,Other
+E0358,thomas,Ahmed,thomas.ahmed358@acme-corp.com,05/01/2020,D06,Sales Executive,"$115,000",E0003,Active ,,"Apr 27, 2001",Female
+E0474,Liam,Hall,liam.hall474@acme-corp.com,2015-06-20,D04,HR Manager,"$112,000",E0011,Resigned,2015-12-15,2000-07-05,M
+E0303,Liam,thomas,liam.thomas303@acme-corp.com,2024-01-23,D04,Marketing Specialist,71000.00 USD,E0017,Fired,2024-12-31,1971-07-05,
+E0021,Sarah,MILLER,  sarah.miller21@acme-corp.com ,2024-01-18,D03,data analyst,"137,000.00",,Active ,,1979-03-02,
+E0188,Richard,Garcia,richard.garcia188@acme-corp.com,2018-02-26,D06,Jr. Accountant,102500.00 USD,E0035,Active ,,1983-02-17,Other
+E0338,Fatima,Khan,fatima.khan338@acme-corp.com,2022-08-27,D10,Operations Manager,74500.00 USD,E0005,active,,"Aug 10, 1992",Female
+E0068,Rahim,Wilson,rahim.wilson68@acme-corp.com,2019-06-15,D09,Sales Exec.,155500.00 USD,E0014,Active,,"May 2, 1972",m
+E0166,richard,Hall,richard.hall166@acme-corp.com,"Dec 9, 2022",D12,Data Analyst,104000.00 USD,E0020,Active,,1992-12-26,male
+E0567,  Jessica ,JACKSON,jessica.jackson567@acme-corp.com,2021-06-28,D03,ops manager,80500.00 USD,E0036,Resigned,2024-12-31,1973-02-11,male
+E0357,Priya,MILLER,priya.miller357@acme-corp.com,2024-05-18,D04,HR Manager,80000.00 USD,E0032,Active ,,24/11/1964,Female
+E0031,arjun,Rodriguez,arjun.rodriguez31@acme-corp.com,2016-03-20,D11,Marketing Specialist,149500,,Active,,01-17-1964,NULL
+E0119,Elizabeth,Martin,elizabeth.martin119@acme-corp.com,02/05/2023,D09,Software Engineer,116500.00 USD,E0023,On Leave,,1972-04-18,F
+E0749,Arjun,Lee,arjun.lee749@acme-corp.com,2016-04-07,,ops manager,117500.00 USD,E0031,Active,,01-31-1993,m
+E0278,Rahim,  Smith ,rahim.smith278@acme-corp.com,"Jun 29, 2020",D04,sales executive,49500,E0002,Active,,"Apr 28, 1971",Female
+E0026,sofia,Schmidt,sofia.schmidt26@acme-corp.com,2017-10-03,D07,hr manager,123000.00 USD,,Resigned,"Sep 7, 2022",1984-08-08,Male
+E0444,JAMES,Wilson,james.wilson444@acme-corp.com,2016-03-17,D10,Data Analyst,149500,E0018,active,,26/08/1973,female
+E0096,Thomas,  Martinez ,thomas.martinez96@acme-corp.com,2015-07-30,D12,hr manager,141000.00 USD,E0037,ACTIVE,,1982-07-15,Male
+E0355,thomas,Taylor,thomas.taylor355@acme-corp.com,2019-09-26,D05,Human Resources Manager,"$35,000",E0028,Active ,,1990-12-25,Male
+E0629,Robert,hossain,robert.hossain629@acme-corp.com,05-13-2023,D02,Junior Accountant,"$86,500",E9999,active,,1992-11-13,
+E0372,Mary,Patel,mary.patel372@acme-corp.com,"Dec 4, 2016",D06,Sales Exec.,145000.00 USD,E0032,Active,,1996-08-07,male
+E0484,rahim,Walker,rahim.walker484@acme-corp.com,2023-05-16,D05,Junior Accountant,"$62,000",E0038,Terminated,2024-12-31,01-31-1985,NULL
+E0450,Noah,jones,noah.jones450@acme-corp.com,2016-08-13,D10,Marketing Specialist,"70,000.00",E0019,Active,,1967-09-20,
+E0029,fatima,Ahmed,fatima.ahmed29@acme-corp.com,2023-11-20,D09,SR DATA ANALYST,80500.00 USD,,Active,,1979-10-02,female
+E0194,  Mary ,taylor,mary.taylor194@acme-corp.com,22/12/2018,D07,Software Engineer,"$143,500",E0007,ACTIVE,,1974-10-15,f
+E0108,PATRICIA,Jackson,patricia.jackson108@acme-corp.com,2015-12-23,D07,ops manager,"133,000.00",E0016,Active,,1996-12-02,m
+E0147,Richard,  Martin ,richard.martin147@acme-corp.com,2015-07-01,D03,DATA ANALYST,70500,E0024,Active ,,27/01/1980,NULL
+E0305,Aisha,  Thomas ,aisha.thomas305@acme-corp.com,2020-11-02,D09,junior accountant,"$35,500",E0027,Fired,15/09/2023,1974-03-11,f
+E0061,Omar,SINGH,omar.singh61@acme-corp.com,2022-06-08,D99,data analyst,"-154,000.00",E0031,Resigned,12-31-2024,04-08-1986,female
+E0200,Thomas,Martinez,thomas.martinez200@acme-corp.com,2022-03-12,D12,software engineer,70500,E0030,Active ,,2000-02-06,M
+E0764,John,Schmidt,john.schmidt764@acme-corp.com,2023-05-19,D08,ops manager,"$112,500",E0034,Active ,,1976-06-01,M
+E0286,Susan,Allen,susan.allen286@acme-corp.com,06-25-2015,D11,HR Manager,127000.00 USD,E0014,Active,,25/01/1974,f
+E0671,William,Rodriguez,william.rodriguez671@acme-corp.com,2022-07-20,D09,Senior Data Analyst,49500.00 USD,E0021,Fired,2022-04-19,"Aug 23, 1967",female
+E0182,Richard,Williams,richard.williams182@acme-corp.com,2024-01-08,D12,Sales Exec.,52000.00 USD,E0027,resigned,31/12/2024,1968-04-30,female
+E0796,Hans,Schmidt,HANS.SCHMIDT796@ACME-CORP.COM,"Jul 12, 2018",D08,Sales Executive,"80,500.00",E0003,On Leave,,05-07-1970,F
+E0066,JESSICA,Williams,jessica.williams66@acme-corp.com,"Sep 3, 2022",D06,Software Engineer,90500,E0028,Active ,,1992-01-21,Male
+E0144,Jessica,Mueller,jessica.mueller144@acme-corp.com,08/03/2015,D06,marketing specialist,90000.00 USD,E0017,Active ,,"Sep 6, 1988",Male
+E0656,joseph,Jackson,n/a,2018-01-06,D05,ops manager,63500,E0015,Resigned,2022-09-18,1965-10-25,Male
+E0113,  Liam ,Hall,liam.hall113@acme-corp.com,"Jan 29, 2022",D07,SW Engineer,"$55,500",E0036,Terminated,31/01/2023,2000-06-18,Male
+E0090,  Hans ,Garcia,hans.garcia90@acme-corp.com,10-15-2020,D09,Marketing Specialist,"88,500.00",E0023,ACTIVE,,1997-12-08,Female
+E0080,Olivia,Hossain,OLIVIA.HOSSAIN80@ACME-CORP.COM,2017-01-04,D01,sales executive,51500,E0014,Resigned,2022-06-22,1985-08-09,Other
+E0662,Liam,  Johnson ,liam.johnson662@acme-corp.com,2015-01-11,D10,HR Manager,"151,500.00",E0025,Active ,,1979-10-25,F
+E0724,Elizabeth,  Young ,elizabeth.young724@acme-corp.com,31/08/2016,D08,junior accountant,140500.00 USD,E0019,active,,1978-11-16,Female
+E0240,  Sofia ,THOMAS,sofia.thomas240@acme-corp.com,2017-11-27,D12,senior data analyst,0,E0031,Active ,,1968-06-04,f
+E0382,Mary,schmidt,mary.schmidt382@acme-corp.com,"Apr 15, 2019",D02,Sales Exec.,"$55,500",E0013,Active,,1992-10-05,F
+E0018,Patricia,GARCIA,patricia.garcia18@acme-corp.com,01-21-2018,D06,software engineer,110500.00 USD,,Active,,"Dec 21, 1968",F
+E0596,FATIMA,Young,fatima.young596@acme-corp.com,2018-08-02,D07,Senior Data Analyst,92000,E0002,Active,,"Feb 28, 1989",Other
+E0529,Emma,Jackson,emma.jackson529@acme-corp.com,2018-12-25,D07,Jr. Accountant,64000,E0529,active,,1993-04-25,M
+E0768,  Emma ,Rodriguez,emma.rodriguez768@acme-corp.com,"Dec 13, 2018",D11,hr manager,"$65,500",E0019,Active ,,1995-12-06,Female
+E0534,Thomas,khan,THOMAS.KHAN534@ACME-CORP.COM,2019-01-10,D08,hr manager,119000.00 USD,E0015,ACTIVE,,2001-08-06,male
+E0510,William,Lee,william.lee510@acme-corp.com,"May 29, 2019",D09,ops manager,"$88,000",E0033,active,,1991-04-16,m
+E0232,Liam,Patel,liam.patel232@acme-corp.com,2024-08-31,D04,Human Resources Manager,129500,E0015,Resigned,2024-12-31,1990-10-15,Male
+E0626,Fatima,Martin,fatima.martin626@acme-corp.com,2019-05-08,D03,Sales Exec.,"130,500.00",E0015,Active,,05-14-2001,Male
+E0442,Elizabeth,Brown,elizabeth.brown442@acme-corp.com,2017-10-29,D02,SW Engineer,134500,E0011,ACTIVE,,2002-01-05,Female
+E0167,William,JACKSON,william.jackson167@acme-corp.com,03-10-2022,D04,software engineer,52000.00 USD,E0027,terminated,2024-12-31,18/10/1969,female
+E0699,patricia,Garcia,patricia.garcia699@acme-corp.com,2018-12-12,D04,Software Engineer,"64,500.00",E0021,Active,,1980-07-24,
+E0082,Emma,Schmidt,emma.schmidt82@acme-corp.com,12/02/2022,D04,Software Engineer,82000,E0025,ACTIVE,,1985-08-08,f
+E0607,Aisha,garcia,aisha.garcia607@acme-corp.com,2017-10-16,D12,Sr. Data Analyst,"$133,500",E0011,active,,1976-12-25,female
+E0551,Jennifer,Davis,jennifer.davis551@acme-corp.com,"May 20, 2023",D02,senior data analyst,"$77,500",E0001,Active ,,09-14-1976,
+E0574,Jennifer,Khan,jennifer.khan574@acme-corp.com,13/01/2019,D07,Marketing Specialist,136000.00 USD,E0022,active,,1988-03-23,female
+E0351,Karen,Taylor,karen.taylor351@acme-corp.com,2018-12-05,D07,ops manager,114500,E0027,Resign,2023-06-04,1985-02-24,
+E0431,Sarah,Martinez,sarah.martinez431@acme-corp.com,2021-10-26,D06,HR Manager,135500.00 USD,E0015,active,,1995-02-27,Female
+E0201,Rahim,  Rodriguez ,rahim.rodriguez201@acme-corp.com,2022-03-01,D99,DATA ANALYST,130500,E0011,Fired,2024-12-31,1975-08-11,f
+E0101,THOMAS,Schmidt,not provided,2016-09-24,D09,OPERATIONS MANAGER,"126,500.00",E0027,Resigned,2017-11-19,"Dec 29, 1971",F
+E0430,susan,williams,susan.williams430@acme-corp.com,"Aug 15, 2017",D04,SR DATA ANALYST,"$112,000",E0027,terminated,2017-07-26,1983-05-10,F
+E0325,Rahim,Young,rahim.young325@acme-corp.com,2020-07-27,D08,junior accountant,47500.00 USD,E0040,on leave,,1997-11-27,male
+E0686,Jessica,Jones,jessica.jones686@acme-corp.com,01-10-2018,D08,Data Analyst,"144,500.00",E0011,Active,,1992-01-22,male
+E0420,Jessica,Rodriguez,jessica.rodriguez420@acme-corp.com,2020-12-25,D03,Jr. Accountant,"$83,000",E0010,Active,,"Mar 21, 1977",f
+E0089,Richard,singh,richard.singh89@acme-corp.com,03-22-2020,D06,Software Engineer,"$146,500",E9999,active,,1988-09-20,male
+E0616,arjun,  Moore ,arjun.moore616@acme-corp.com,2016-01-13,D08,hr manager,135500,E0017,active,,1999-09-03,m
+E0486,William,Brown,william.brown486@acme-corp.com,2022-09-11,D12,software engineer,129500.00 USD,E0014,Active ,,1968-08-24,male
+E0791,Michael,Patel,michael.patel791@acme-corp.com,2016-05-04,D01,Sales Executive,75000.00 USD,E0022,ACTIVE,,06-20-1985,Female
+E0605,Jennifer,rodriguez,jennifer.rodriguez605@acme-corp.com,2022-05-23,D04,ops manager,125000.00 USD,E0021,Terminated,2024-10-14,"Apr 8, 1998",NULL
+E0579,Richard,Hossain,richard.hossain579@acme-corp.com,03-16-2023,D02,marketing specialist,71500.00 USD,E0026,on-leave,,1996-11-21,Male
+E0402,Michael,Khan,michael.khan402@acme-corp.com,2018-07-24,D01,ops manager,59000.00 USD,E0039,Active,,"Apr 18, 1996",Female
+E0600,Jessica,Khan,jessica.khan600@acme-corp.com,2022-04-28,D03,SR DATA ANALYST,"$129,000",E0020,Active,,1970-10-10,
+E0123,Olivia,  Martinez ,olivia.martinez123@acme-corp.com,2023-09-28,D03,software engineer,"$100,500",E0025,active,,"Oct 1, 1970",male
+E0040,  Elizabeth ,Smith,elizabeth.smith40@acme-corp.com,"Aug 5, 2018",D12,marketing specialist,"47,000.00",,Active,,"Sep 20, 1993",M
+E0446,Emma,  Hossain ,emma.hossain446@acme-corp.com,30/06/2020,D09,Marketing Specialist,159500.00 USD,E0039,Terminated,2022-05-25,05-27-1972,F
+E0319,Noah,Thomas,noah.thomas319@acme-corp.com,03-25-2016,D10,software engineer,"$51,000",E0028,Active,,1997-03-11,
+E0389,Mary,Martinez,mary.martinez389@acme-corp.com,2018-08-13,D08,junior accountant,"143,500.00",E0003,Active,,1968-07-25,Other
+E0116,Fatima,Martin,fatima.martin116@acme-corp.com,"Jul 10, 2015",D10,Jr. Accountant,136000.00 USD,E0035,Active,,1983-07-07,female
+E0162,Jennifer,YOUNG,jennifer.young162@acme-corp.com,2020-11-30,D09,hr manager,"$42,500",E0037,Resign,"Sep 3, 2022",1995-05-28,Female
+E0505,Patricia,Ahmed,patricia.ahmed505@acme-corp.com,"May 20, 2015",D12,ops manager,115000.00 USD,E0032,Active,,2000-08-13,male
+E0669,Joseph,rodriguez,joseph.rodriguez669@acme-corp.com,07-20-2016,D02,hr manager,"$152,000",E0001,ACTIVE,,1964-06-03,Male
+E0717,Omar,Allen,omar.allen717@acme-corp.com,2018-04-18,D03,OPERATIONS MANAGER,"$113,000",E0035,ACTIVE,,2001-10-16,Female
+E0395,Mary,Miller,mary.miller395@acme-corp.com,2022-07-21,D10,Software Engineer,115500,E0026,ACTIVE,,1999-01-02,F
+E0571,  Priya ,Hall,priya.hall571@acme-corp.com,2023-10-02,D08,Data Analyst,157500,E0040,active,,1978-11-26,f
+E0601,noah,  Rodriguez ,noah.rodriguez601@acme-corp.com,2018-10-11,D03,Jr. Accountant,"$144,000",E0012,active,,1995-07-31,M
+E0543,Jennifer,Williams,jennifer.williams543@acme-corp.com,2015-04-04,D12,junior accountant,85500,E0040,active,,1996-12-15,male
+E0186,Jessica,Jones,jessica.jones186@acme-corp.com,2017-08-16,D05,sales executive,"97,000.00",E0031,Active,,1984-05-19,F
+E0332,Fatima,taylor,n/a,2018-11-21,D07,SW Engineer,"$142,000",E0025,Resigned,2023-01-04,1990-02-23,Male
+E0095,David,Mueller,david.mueller95@acme-corp.com,2019-08-19,D10,sales executive,157500,E0004,On Leave,,"Mar 14, 1987",m
+E0404,Linda,RAHMAN,linda.rahman404@acme-corp.com,2022-04-26,D01,senior data analyst,94500,E0007,Fired,2024-12-31,1973-02-06,male
+E0223,Barbara,Rodriguez,barbara.rodriguez223@acme-corp.com,"Feb 7, 2023",D10,hr manager,114000.00 USD,E0033,Active ,,1999-05-07,female
+E0491,Noah,Moore,NOAH.MOORE491@ACME-CORP.COM,2019-04-27,D11,Software Engineer,62500.00 USD,E0002,Active,,1980-01-28,male
+E0659,  Susan ,HALL,susan.hall659@acme-corp.com,2023-11-09,,hr manager,143000,E0024,Active ,,"Sep 17, 1993",female
+E0269,Fatima,moore,fatima.moore269@acme-corp.com,11-04-2021,D10,software engineer,85500.00 USD,E0007,ACTIVE,,01-01-1900,Male
+E0568,Noah,Jackson,noah.jackson568@acme-corp.com,2021-07-29,D01,Operations Manager,65000.00 USD,E0018,Active,,07-22-1980,female
+E0465,Priya,Allen,priya.allen465@acme-corp.com,2024-02-11,D07,Sales Exec.,126500,E0001,Active,,"Apr 12, 2000",NULL
+E0272,noah,Davis,noah.davis272@acme-corp.com,2017-05-17,D07,Sr. Data Analyst,55000,E0023,Active ,,"May 10, 1973",Female
+E0085,Charles,Miller,charles.miller85@acme-corp.com,21/07/2024,D05,hr manager,110000.00 USD,E0004,Active ,,1989-08-22,Other
+E0215,Charles,Wilson,charles.wilson215@acme-corp.com,28/05/2023,D12,Jr. Accountant,158000.00 USD,E0006,ACTIVE,,10-15-1978,Other
+E0789,Charles,Walker,CHARLES.WALKER789@ACME-CORP.COM,2022-02-02,D10,sales executive,"72,000.00",E0021,active,,1971-02-01,Female
+E0581,Richard,  Brown ,richard.brown581@acme-corp.com,2019-12-30,D09,HR Manager,71500,E0039,Active,,1993-03-13,male
+E0233,Olivia,miller,olivia.miller233@acme-corp.com,2015-10-03,D08,Sales Executive,"155,000.00",E0024,Resigned,2018-03-12,12-08-1967,female
+E0308,linda,Taylor,linda.taylor308@acme-corp.com,2020-07-17,D05,software engineer,"140,500.00",E0038,active,,1970-08-09,Female
+E0621,  Rahim ,Jones,rahim.jones621@acme-corp.com,2020-04-09,D09,SW Engineer,"$49,500",E0023,Resign,2023-07-22,1969-01-09,Female
+E0175,  Patricia ,  Taylor ,patricia.taylor175@acme-corp.com,2020-09-25,D10,Jr. Accountant,134000,E0012,Active,,1970-12-07,f
+E0530,Joseph,martinez,joseph.martinez530@acme-corp.com,2022-08-14,D05,software engineer,116500,E0033,ACTIVE,,1969-05-05,NULL
+E0065,Sofia,Khan,sofia.khan65@acme-corp.com,2023-07-15,D01,junior accountant,54500.00 USD,E0030,Active,,"Jan 1, 1900",Female
+E0688,Michael,Wilson,michael.wilson688@acme-corp.com,2016-12-04,D01,Operations Manager,104000.00 USD,E0028,ACTIVE,,"Jun 28, 1980",F
+E0665,Elizabeth,martinez,elizabeth.martinez665@acme-corp.com,24/10/2016,D11,data analyst,"107,500.00",E0008,active,,23/11/1964,F
+E0401,mary,ahmed,mary.ahmed401@acme-corp.com,11-07-2020,D06,Junior Accountant,"$116,000",E0029,active,,12/07/1990,male
+E0618,Sofia,Ahmed,sofia.ahmed618@acme-corp.com,2024-01-09,D04,Jr. Accountant,"$139,500",E0039,Active,,1968-09-22,Other
+E0103,Patricia,Rahman,patricia.rahman103@acme-corp.com,2016-03-28,D09,Operations Manager,117500,E0005,ACTIVE,,"Mar 30, 1983",M
+E0524,Thomas,Hossain,thomas.hossain524@acme-corp.com,2019-05-17,D08,hr manager,"91,500.00",E0024,ACTIVE,,1992-03-06,F
+E0053,Priya,smith,priya.smith53@acme-corp.com,2018-04-28,D09,software engineer,49500.00 USD,E0009,Active,,1986-06-30,Female
+E0056,Olivia,rahman,OLIVIA.RAHMAN56@ACME-CORP.COM,2017-04-10,D03,Marketing Specialist,72500.00 USD,E0010,Active,,02-24-1982,Other
+E0149,David,Allen,david.allen149@acme-corp.com,2018-01-07,D02,Marketing Specialist,120500,E0020,Active,,23/09/1975,Female
+E0370,SUSAN,Wilson,susan.wilson370@acme-corp.com,2022-01-24,D12,Data Analyst,"77,500.00",E0019,Active,,10-07-1980,F
+E0708,Patricia,Walker,  patricia.walker708@acme-corp.com ,2019-03-28,D10,DATA ANALYST,141000,E0012,Resign,26/01/2022,1999-12-25,female
+E0148,John,Smith,john.smith148@acme-corp.com,2017-07-02,D02,Data Analyst,"$117,500",E0039,Active,,03-21-1994,NULL
+E0098,LINDA,Garcia,linda.garcia98@acme-corp.com,2024-02-02,D02,Jr. Accountant,"80,500.00",E0027,active,,"May 21, 1989",female
+E0731,Liam,Patel,liam.patel731@acme-corp.com,"Dec 31, 2015",D06,Human Resources Manager,78500.00 USD,E0026,active,,"Feb 26, 1990",male
+E0112,Noah,Smith,noah.smith112@acme-corp.com,2018-01-29,D06,Junior Accountant,"51,000.00",E0001,Active,,09/08/1977,m
+E0256,Michael,  Hossain ,NULL,2021-11-04,D11,data analyst,92000,E0023,Active ,,1965-09-27,Female
+E0723,JAMES,Ahmed,james.ahmed723@acme-corp.com,2021-07-13,D06,OPERATIONS MANAGER,120500.00 USD,E0013,Active,,10-28-1995,Other
+E0164,Jessica,Taylor,jessica.taylor164@acme-corp.com,2018-02-03,D08,ops manager,88500,E0021,On Leave,,1989-06-24,
+E0538,Olivia,Schmidt,olivia.schmidt538@acme-corp.com,2019-05-12,D01,Data Analyst,"46,500.00",E0016,ACTIVE,,1974-01-05,f
+E0106,sarah,  Johnson ,sarah.johnson106@acme-corp.com,2022-08-17,D07,HR Manager,"$123,000",E0014,active,,01/01/1900,m
+E0575,Susan,Jackson,,2020-03-29,D07,Jr. Accountant,"$113,000",E0022,active,,17/01/1964,Female
+E0573,Karen,MARTINEZ,karen.martinez573@acme-corp.com,2021-12-12,D99,DATA ANALYST,53500,E0040,ACTIVE,,1978-01-31,Other
+E0651,James,  Jackson ,james.jackson651@acme-corp.com,2021-05-05,D11,HR Manager,104500,E0040,Active,,"Jan 20, 1988",male
+E0740,Robert,DAVIS,robert.davis740@acme-corp.com,2024-04-12,D12,Marketing Specialist,"149,000.00",E0026,Active,,12-19-1966,female
+E0165,  Joseph ,martin,joseph.martin165@acme-corp.com,10-17-2021,D03,junior accountant,53500.00 USD,E0014,ACTIVE,,1987-06-20,M
+E0587,Karen,TAYLOR,,2017-06-10,D02,SW Engineer,112000.00 USD,E0016,Active ,,"Feb 27, 1992",Female
+E0598,ROBERT,hall,robert.hall598@acme-corp.com,2020-10-30,D03,Operations Manager,"$105,500",E0035,active,,1984-10-21,Female
+E0555,Noah,Davis,noah.davis555@acme-corp.com,2022-08-27,D11,SW Engineer,"131,500.00",E9999,Active,,1980-11-12,m
+E0173,  Fatima ,Davis,  fatima.davis173@acme-corp.com ,"Aug 21, 2019",D02,software engineer,"$96,000",E0013,Active,,31/05/1965,M
+E0298,Arjun,Patel,arjun.patel298@acme-corp.com,"Jun 8, 2018",D01,Human Resources Manager,"$66,500",E0029,Active,,1971-02-02,Other
+E0015,Barbara,Lee,barbara.lee15@acme-corp.com,27/02/2018,D01,Marketing Specialist,"$45,500",,terminated,"Jan 28, 2022",1993-04-10,f
+E0099,Jennifer,Young,jennifer.young99@acme-corp.com,2019-09-03,D04,Sales Exec.,122000,E0021,Active,,1974-01-04,Male
+E0640,  David ,BROWN,david.brown640@acme-corp.com,2021-01-24,D09,software engineer,"$140,500",E0019,Resigned,2024-12-31,05-08-1997,f
+E0454,Olivia,Thomas,olivia.thomas454@acme-corp.com,2023-04-27,D12,Sales Exec.,"105,500.00",E0013,Active,,1991-11-24,male
+E0646,Noah,Mueller,noah.mueller646@acme-corp.com,2016-05-07,D10,junior accountant,95000,E0034,Active,,1968-08-29,male
+E0531,Aisha,Brown,aisha.brown531@acme-corp.com,2020-11-30,D06,Sales Exec.,"134,500.00",E0013,ACTIVE,,1984-09-12,m
+E0146,David,Lee,david.lee146@acme-corp.com,2016-08-23,D09,Human Resources Manager,"$73,500",E0028,Active,,04-20-1999,
+E0261,KAREN,smith,karen.smith261@acme-corp.com,2023-06-29,D12,Marketing Specialist,110000,E0016,ACTIVE,,"Feb 13, 1971",m
+E0174,NOAH,Patel,noah.patel174@acme-corp.com,2018-08-08,D11,Junior Accountant,62500,E0026,Active,,2000-11-09,
+E0434,Linda,Anderson,linda.anderson434@acme-corp.com,09-06-2024,D08,Human Resources Manager,"$122,500",E0009,Active ,,1979-07-06,
+E0315,Elizabeth,Anderson,ELIZABETH.ANDERSON315@ACME-CORP.COM,2020-01-02,D05,Sales Exec.,"103,500.00",E0019,Active ,,1988-08-27,
+E0411,Michael,schmidt,  michael.schmidt411@acme-corp.com ,07-10-2019,D05,Operations Manager,51000.00 USD,E0002,active,,"Jan 15, 1992",Female
+E0137,Thomas,Hall,thomas.hall137@acme-corp.com,2021-12-30,D08,Junior Accountant,89000,E0016,ACTIVE,,1985-07-15,female
+E0045,jessica,Smith,jessica.smith45@acme-corp.com,2016-05-26,D09,Data Analyst,91500,E0036,resigned,2016-08-22,1967-11-12,M
+E0443,Charles,Khan,charles.khan443@acme-corp.com,2018-04-26,D06,HR Manager,"$145,000",E0031,Active ,,"Nov 23, 1972",male
+E0301,Susan,Taylor,NULL,2015-09-24,D10,DATA ANALYST,105000,E0003,Resign,2020-04-17,"May 29, 1990",NULL
+E0776,Rahim,martin,rahim.martin776@acme-corp.com,09-07-2024,D12,junior accountant,153000.00 USD,E0040,active,,1989-04-01,M
+E0525,Michael,Brown,michael.brown525@acme-corp.com,2016-07-23,D07,Marketing Specialist,152500.00 USD,E0019,on-leave,,1967-01-25,Female
+E0253,JENNIFER,Lee,jennifer.lee253@acme-corp.com,08/01/2018,D11,Sr. Data Analyst,"63,500.00",E0004,ACTIVE,,21/11/1995,female
+E0110,Robert,Taylor,robert.taylor110@acme-corp.com,04/09/2024,D11,marketing specialist,"109,000.00",E0006,active,,1981-07-18,M
+E0268,Priya,  Ahmed ,priya.ahmed268@acme-corp.com,"Sep 20, 2023",D01,Sr. Data Analyst,122000,E0035,Active ,,12-04-1967,M
+E0780,Patricia,Smith,patricia.smith780@acme-corp.com,03/07/2022,D07,Junior Accountant,112500,E0031,Active,,1970-03-19,Female
+E0366,Arjun,taylor,n/a,2017-03-15,D05,junior accountant,"48,500.00",E0017,Active,,1969-07-16,female
+E0235,Omar,Khan,omar.khan235@acme-corp.com,2015-08-12,D07,Human Resources Manager,"$102,500",E0009,ACTIVE,,"Sep 14, 1968",male
+E0638,  Mary ,DAVIS,mary.davis638@acme-corp.com,02/04/2023,D06,Data Analyst,"$-124,500",E0011,Active,,02-18-1975,NULL
+E0024,Aisha,Rodriguez,aisha.rodriguez24@acme-corp.com,2018-08-25,D03,Marketing Specialist,65000.00 USD,,Active,,1999-02-10,m
+E0356,  Mary ,Lee,mary.lee356@acme-corp.com,2024-01-07,D02,Data Analyst,"$68,500",E0356,active,,08-15-1992,male
+E0628,Michael,Anderson,NULL,2019-07-29,D04,SW Engineer,42500,E0011,Active ,,11-09-1975,Male
+E0682,Thomas,Moore,thomas.moore682@acme-corp.com,08/03/2022,D03,Jr. Accountant,"117,000.00",E0029,ACTIVE,,11-07-1981,F
+E0377,PATRICIA,Walker,patricia.walker377@acme-corp.com,2023-02-18,D12,Human Resources Manager,"138,500.00",E0012,active,,2002-07-02,Male
+E0689,karen,mueller,karen.mueller689@acme-corp.com,2018-07-16,D02,data analyst,59500,E0021,Active,,1969-07-05,NULL
+E0209,JOSEPH,LEE,joseph.lee209@acme-corp.com,2023-01-26,D11,Jr. Accountant,96000,E0013,Active,,"Jun 23, 1995",M
+E0715,Liam,Davis,liam.davis715@acme-corp.com,2015-07-29,D03,ops manager,"$111,000",E0037,Active,,1978-01-03,male
+E0730,Richard,Davis,richard.davis730,2024-03-11,D02,DATA ANALYST,"$152,500",E0014,Active ,,07-15-1984,F
+E0009,Priya,Ahmed,priya.ahmed9@acme-corp.com,2021-09-03,D10,marketing specialist,147000,,Active,,1965-10-12,NULL
+E0071,AISHA,taylor,aisha.taylor71@acme-corp.com,2023-02-21,D12,data analyst,"76,500.00",E0027,active,,1999-07-07,female
+E0346,noah,Young,noah.young346@acme-corp.com,2023-09-27,D07,Jr. Accountant,139000.00 USD,E0016,Resigned,"Dec 31, 2024",1987-04-05,Other
+E0790,Thomas,  Jackson ,thomas.jackson790@acme-corp.com,2018-07-13,D03,Sales Executive,0.00 USD,E0031,ACTIVE,,1980-02-16,male
+E0274,  Noah ,Smith,noah.smith274@acme-corp.com,2024-05-16,D08,OPERATIONS MANAGER,"143,500.00",E0012,Terminated,2024-12-31,01-14-1972,m
+E0223,Barbara,Rodriguez,barbara.rodriguez223@acme-corp.com,"Feb 7, 2023",D10,hr manager,114000.00 USD,E0033,Active ,,1999-05-07,female
+E0125,Liam,  Martin ,liam.martin125@acme-corp.com,2020-11-22,D03,ops manager,143000.00 USD,E0021,Active,,1978-04-30,
+E0265,Patricia,Martinez,patricia.martinez265@acme-corp.com,12-05-2023,D01,software engineer,"$117,500",E0017,Active,,"Jan 25, 1968",Male
+E0432,Patricia,  Jones ,patricia.jones432@acme-corp.com,2022-09-11,D09,Software Engineer,79000,E0030,active,,1972-08-20,Female
+E0623,JENNIFER,Jackson,jennifer.jackson623@acme-corp.com,2021-04-09,D08,software engineer,"98,000.00",E0006,Active,,1999-03-31,M
+E0654,Hans,LEE,hans.lee654@acme-corp.com,2021-04-16,D08,senior data analyst,"$70,500",E0039,Active,,1995-12-25,Male
+E0017,Arjun,Allen,arjun.allen17@acme-corp.com,"Mar 21, 2018",D04,Human Resources Manager,"$135,000",,Fired,2018-07-08,1967-02-25,NULL
+E0317,Aisha,KHAN,aisha.khan317@acme-corp.com,2022-12-25,D10,DATA ANALYST,116500.00 USD,E9999,active,,1984-03-18,Male
+E0270,Joseph,YOUNG,joseph.young270@acme-corp.com,2023-08-03,D12,SW Engineer,41500,E0032,Active,,1974-08-17,female
+E0340,Emma,Mueller,emma.mueller340@acme-corp.com,2017-03-27,D10,Operations Manager,"$39,500",E0021,Active,,"Jan 21, 1976",F
+E0476,John,ANDERSON,john.anderson476@acme-corp.com,04-08-2015,D02,software engineer,"$116,000",E0020,active,,1994-08-26,female
+E0102,Michael,Moore,michael.moore102@acme-corp.com,2015-11-19,D02,Sales Exec.,"73,000.00",E0001,ACTIVE,,"Jul 23, 1995",m
+E0181,Richard,Schmidt,richard.schmidt181@acme-corp.com,2015-11-24,D09,SW Engineer,0.00,E0039,Active,,1996-10-09,Other
+E0553,james,Rodriguez,james.rodriguez553@acme-corp.com,2016-09-16,D02,OPERATIONS MANAGER,117500,E0024,Active,,1989-07-26,M
+E0615,Jessica,Williams,not provided,03-04-2019,D09,Sr. Data Analyst,"$36,500",E0026,Active,,1988-10-22,Other
+E0088,  Thomas ,rahman,thomas.rahman88@acme-corp.com,2019-11-01,D07,OPERATIONS MANAGER,"60,000.00",E0014,Active ,,21/11/1976,female
+E0619,Noah,thomas,noah.thomas619@acme-corp.com,11/02/2015,D02,HR Manager,39000.00 USD,E0006,Active ,,"Dec 7, 1966",Female
+E0693,ARJUN,Singh,arjun.singh693@acme-corp.com,08-03-2021,D07,Jr. Accountant,136000,E0020,Resigned,2024-12-31,01-01-1900,Other
+E0205,richard,Mueller,richard.mueller205@acme-corp.com,"Nov 4, 2020",D12,Senior Data Analyst,"41,000.00",E0033,Terminated,2022-12-04,1968-01-24,M
+E0343,ROBERT,LEE,robert.lee343@acme-corp.com,10/06/2024,D06,Data Analyst,"128,500.00",E0039,Active,,30/08/1987,m
+E0121,  John ,Mueller,john.mueller121@acme-corp.com,2020-11-08,D09,Sales Executive,100000.00 USD,E0035,Resigned,2024-12-31,1997-10-08,f
+E0212,Jessica,Allen,jessica.allen212@acme-corp.com,2017-12-22,D99,Software Engineer,129000,E0040,active,,"Feb 9, 1996",male
+E0769,JENNIFER,Ahmed,jennifer.ahmed769@acme-corp.com,"Jun 14, 2022",D07,SR DATA ANALYST,"128,500.00",E0021,On Leave,,1975-05-20,F
+E0580,Susan,Moore,susan.moore580@acme-corp.com,"Sep 3, 2019",D09,senior data analyst,130500,E0018,active,,1972-08-06,female
+E0196,Liam,JOHNSON,liam.johnson196@acme-corp.com,06-03-2018,D09,junior accountant,96500,E0037,Active,,"Sep 10, 1978",f
+E0262,Aisha,JOHNSON,aisha.johnson262@acme-corp.com,2017-11-16,D07,Software Engineer,"44,500.00",E0022,Active ,,1977-08-13,M
+E0766,Thomas,Davis,  thomas.davis766@acme-corp.com ,2021-04-04,D11,Sales Executive,"$132,500",E0025,active,,1972-09-23,male
+E0003,Susan,  Schmidt ,susan.schmidt3@acme-corp.com,03-29-2024,D06,Data Analyst,"107,500.00",,ACTIVE,,1972-10-29,female
+E0664,elizabeth,Jackson,elizabeth.jackson664@acme-corp.com,15/11/2016,D06,Jr. Accountant,"127,500.00",E0012,Terminated,2020-04-11,"Oct 2, 1992",male
+E0677,Charles,ANDERSON,charles.anderson677@acme-corp.com,08/06/2018,D04,DATA ANALYST,"$-138,500",E0007,Terminated,01-12-2019,2002-07-13,m
+E0742,emma,RODRIGUEZ,emma.rodriguez742@acme-corp.com,2021-03-28,D05,Operations Manager,"136,000.00",E0010,Terminated,2022-12-26,1997-08-30,female
+E0631,mary,Smith,mary.smith631@acme-corp.com,2016-07-05,D11,Data Analyst,144000.00 USD,E0002,ACTIVE,,1999-09-26,male
+E0163,fatima,Moore,fatima.moore163@acme-corp.com,2021-03-17,D03,Sr. Data Analyst,"113,000.00",E0030,Active,,1964-03-31,female
+E0118,aisha,SMITH,aisha.smith118@acme-corp.com,2018-05-15,D10,HR Manager,"$120,500",E0118,ACTIVE,,1978-08-16,NULL
+E0751,  Jennifer ,Martinez,jennifer.martinez751@acme-corp.com,2024-01-07,D01,Sales Exec.,"$48,000",E0016,Active ,,1992-04-10,NULL
+E0251,richard,Young,richard.young251@acme-corp.com,2023-12-06,D06,HR Manager,"$40,000",E0038,Active ,,1969-07-24,Other
+E0562,Rahim,Moore,rahim.moore562@acme-corp.com,24/09/2018,D03,data analyst,"$111,000",E0013,Active,,11/06/1993,f
+E0336,Omar,  Ahmed ,omar.ahmed336@acme-corp.com,"Mar 12, 2016",D04,SW Engineer,110500.00 USD,E0014,on-leave,,"Jan 23, 1996",f
+E0728,JAMES,Rodriguez,james.rodriguez728@acme-corp.com,2022-03-13,D11,data analyst,90500,E0019,active,,1986-05-15,m
+E0438,Karen,Wilson,karen.wilson438@acme-corp.com,"May 4, 2019",D10,Human Resources Manager,43500,E0021,active,,1971-08-17,female
+E0309,Liam,Martin,liam.martin309@acme-corp.com,01/10/2023,D08,junior accountant,139500,E0007,active,,1979-03-10,M
+E0461,MICHAEL,HOSSAIN,MICHAEL.HOSSAIN461@ACME-CORP.COM,2018-11-30,D07,senior data analyst,80500.00 USD,E0021,Active,,1900-01-01,M
+E0537,Charles,Hall,charles.hall537@acme-corp.com,2016-07-21,D10,Junior Accountant,"$121,500",E0005,active,,2000-03-18,F
+E0685,Michael,Taylor,michael.taylor685@acme-corp.com,2018-05-07,D08,junior accountant,"55,500.00",E0018,active,,26/01/1990,male
+E0548,Robert,Rahman,robert.rahman548@acme-corp.com,2022-01-31,D02,Sr. Data Analyst,135500,E0022,Active,,1976-08-17,
+E0230,olivia,smith,olivia.smith230@acme-corp.com,2020-10-19,D12,SW Engineer,146000.00 USD,E0024,Active ,,10-27-1966,NULL
+E0321,Thomas,Allen,thomas.allen321@acme-corp.com,12-06-2018,D05,DATA ANALYST,139500,E0023,resigned,2020-10-12,1974-10-10,m
+E0663,David,Lee,david.lee663@acme-corp.com,2023-06-07,D06,SW Engineer,50500.00 USD,E0028,Resign,2024-02-08,1982-04-07,F
+E0239,Aisha,Patel,aisha.patel239@acme-corp.com,27/05/2018,D04,SW Engineer,75500,E0016,Active,,1998-01-17,Male
+E0667,James,Schmidt,JAMES.SCHMIDT667@ACME-CORP.COM,2017-06-26,D09,Marketing Specialist,"$99,500",E0009,ACTIVE,,1966-09-19,M
+E0694,THOMAS,  Rodriguez ,thomas.rodriguez694@acme-corp.com,"Apr 2, 2021",D07,HR Manager,"48,500.00",E0008,Resign,24/05/2022,"Jan 1, 1900",M
+E0083,Rahim,Thomas,NULL,20/05/2015,D10,Software Engineer,83500,E0025,Active ,,05/04/1983,M
+E0674,Barbara,Smith,  barbara.smith674@acme-corp.com ,2019-07-23,D08,Sales Executive,123500.00 USD,E0024,Active,,1968-02-15,NULL
+E0373,Liam,lee,liam.lee373@acme-corp.com,2021-01-05,D05,Sales Exec.,158000.00 USD,E0014,Active,,"Oct 14, 1993",
+E0226,Jennifer,Rodriguez,jennifer.rodriguez226@acme-corp.com,2021-04-29,D12,data analyst,54000.00 USD,E0013,active,,14/04/1997,Other
+E0763,Jessica,Jackson,jessica.jackson763@acme-corp.com,23/01/2022,D11,SW Engineer,39000,E0012,Active,,1989-07-18,
+E0134,priya,MILLER,priya.miller134@acme-corp.com,2017-06-12,D12,sales executive,"$134,000",E0005,Active,,1987-07-21,
+E0793,Sarah,Schmidt,sarah.schmidt793@acme-corp.com,2022-11-30,D06,DATA ANALYST,40500,E0007,active,,2001-01-11,female
+E0086,Richard,Anderson,richard.anderson86@acme-corp.com,2016-06-13,D10,Sales Executive,"$156,000",E0021,Active,,"Oct 18, 1975",NULL
+E0032,Joseph,Rodriguez,joseph.rodriguez32@acme-corp.com,2023-05-16,D08,Software Engineer,"$151,000",,active,,1992-04-05,Male
+E0467,Rahim,Thomas,rahim.thomas467@acme-corp.com,13/07/2023,D02,hr manager,"61,500.00",E0015,Fired,2024-12-31,03-10-1993,F
+E0161,OMAR,Lee,n/a,"May 11, 2016",D12,ops manager,"$52,500",E0001,active,,1969-01-04,
+E0542,JOSEPH,smith,joseph.smith542@acme-corp.com,2015-02-28,D06,sales executive,102500,E0026,Active ,,05-05-2031,F
+E0582,David,jackson,david.jackson582@acme-corp.com,2018-10-14,D08,HR Manager,100500.00 USD,E0025,Resigned,2019-08-18,1998-09-30,Other
+E0078,Hans,Wilson,hans.wilson78@acme-corp.com,2023-02-04,D04,Sales Exec.,107000,E0015,Active ,,"Feb 14, 1994",Other
+E0493,Noah,davis,noah.davis493@acme-corp.com,04-18-2017,D02,Jr. Accountant,"$35,000",E0039,Active,,1980-04-23,female
+E0213,William,Rahman,william.rahman213@acme-corp.com,"Nov 3, 2020",D02,SW Engineer,44500,E0039,Active,,2000-11-20,Female
+E0023,Jessica,Allen,n/a,2022-11-19,D08,Data Analyst,48500,,Active ,,1969-09-21,NULL
+E0060,Jennifer,Walker,jennifer.walker60@acme-corp.com,2020-03-31,D05,data analyst,"$86,000",E0017,active,,"Dec 24, 1973",f
+E0044,EMMA,Martinez,emma.martinez44@acme-corp.com,12-07-2018,D05,HR Manager,49500.00 USD,E0030,Active,,1997-02-07,Other
+E0059,Barbara,Wilson,barbara.wilson59@acme-corp.com,2021-04-11,D07,sales executive,"150,000.00",E0007,Resign,"Dec 31, 2024",1984-01-06,female
+E0400,Sofia,  Smith ,sofia.smith400@acme-corp.com,08/05/2018,D06,Senior Data Analyst,97000,E0030,Active ,,1983-02-24,m
+E0795,Priya,Patel,priya.patel795@acme-corp.com,2016-06-24,D07,sales executive,67000.00 USD,E0020,Active ,,1972-09-25,F
+E0774,James,Brown,james.brown774@acme-corp.com,2020-10-24,D01,SR DATA ANALYST,"$35,000",E0031,ACTIVE,,15/10/1981,Other
+E0311,mary,Mueller,mary.mueller311@acme-corp.com,2015-12-21,D01,sales executive,107500.00 USD,E0006,resigned,2017-02-04,1980-10-23,m
+E0352,Patricia,Martinez,patricia.martinez352@acme-corp.com,10-27-2018,D01,Sales Executive,"42,500.00",E0022,Resigned,"Dec 8, 2019",1985-11-20,Other
+E0785,Joseph,smith,joseph.smith785@acme-corp.com,2017-12-26,D11,DATA ANALYST,124500.00 USD,E0033,Active ,,1990-01-05,NULL
+E0612,Omar,Thomas,omar.thomas612@acme-corp.com,2023-02-03,D05,Sales Exec.,"121,000.00",E0020,Active,,1992-01-04,female
+E0577,  Fatima ,Wilson,fatima.wilson577@acme-corp.com,2016-06-16,D02,hr manager,119000,E0029,Active ,,1983-03-02,m
+E0214,Liam,Lee,liam.lee214@acme-corp.com,29/10/2015,D01,ops manager,"91,500.00",E0010,Active,,06-02-1994,female
+E0755,omar,davis,omar.davis755@acme-corp.com,27/05/2023,D01,DATA ANALYST,"126,000.00",E0018,Active,,1900-01-01,m
+E0318,Emma,Davis,emma.davis318@acme-corp.com,2024-02-09,D99,Software Engineer,47500,E0028,Active,,1996-11-10,Female
+E0222,William,Jackson,william.jackson222@acme-corp.com,2021-09-27,D04,Sales Exec.,"49,000.00",E0020,active,,12-14-1989,
+E0472,Omar,Hossain,omar.hossain472@acme-corp.com,"Jan 31, 2021",D11,Sales Exec.,135000.00 USD,E0035,Resigned,2024-12-31,1998-09-21,male
+E0245,David,Miller,david.miller245@acme-corp.com,02-20-2015,D08,SW Engineer,"$38,000",E0033,ACTIVE,,1968-06-15,Other
+E0425,robert,Ahmed,robert.ahmed425@acme-corp.com,2016-10-07,D99,SW Engineer,101500.00 USD,E0012,ACTIVE,,1978-05-14,F
+E0586,Charles,Lee,charles.lee586@acme-corp.com,2020-03-10,D11,Human Resources Manager,"$154,000",E0014,on-leave,,2002-01-10,M
+E0784,Joseph,Allen,joseph.allen784@acme-corp.com,2016-06-29,D12,Data Analyst,"58,500.00",E0018,ACTIVE,,25/06/1972,NULL
+E0172,JOHN,Khan,john.khan172@acme-corp.com,"Jul 22, 2019",D05,Marketing Specialist,85000,E0013,Active,,04-06-1990,Male
+E0131,Karen,Mueller,karen.mueller131@acme-corp.com,2015-11-16,D05,junior accountant,123500,E0005,ACTIVE,,1989-02-09,F
+E0500,Sarah,Schmidt,sarah.schmidt500@acme-corp.com,09-23-2022,D09,Software Engineer,"$58,500",E0006,active,,1974-10-10,Male
+E0050,Fatima,Anderson,fatima.anderson50@acme-corp.com,2017-01-27,D12,Junior Accountant,75500.00 USD,E0020,Active,,22/06/1970,M
+E0670,Thomas,taylor,thomas.taylor670@acme-corp.com,2020-01-12,D12,Software Engineer,"$95,000",E0015,ACTIVE,,"Nov 2, 1981",f
+E0497,Elizabeth,  Jackson ,elizabeth.jackson497@acme-corp.com,2021-08-07,D06,data analyst,145000.00 USD,E9999,Active,,"Jul 30, 1997",f
+E0726,WILLIAM,  Moore ,william.moore726@acme-corp.com,09-07-2019,D07,junior accountant,143000.00 USD,E0022,on-leave,,07-19-1965,F
+E0092,Elizabeth,  Brown ,elizabeth.brown92@acme-corp.com,"Feb 3, 2021",D07,ops manager,"124,000.00",E0040,active,,1993-06-19,m
+E0412,William,Martinez,william.martinez412@acme-corp.com,2020-07-10,D06,hr manager,"$132,500",E0032,ACTIVE,,18/08/1982,male
+E0634,Charles,Anderson,charles.anderson634@acme-corp.com,2017-08-30,D09,junior accountant,44500.00 USD,E0001,ACTIVE,,"Jun 20, 1992",M
+E0282,james,Thomas,james.thomas282@acme-corp.com,"Apr 4, 2022",D08,ops manager,158000.00 USD,E0021,terminated,07-16-2023,1997-08-29,Male
+E0561,Richard,Patel,richard.patel561@acme-corp.com,29/02/2020,D03,ops manager,"159,000.00",E0038,On Leave,,1994-07-20,f
+E0507,Robert,Rahman,robert.rahman507@acme-corp.com,2018-06-27,D12,data analyst,"122,000.00",E0028,Fired,10-24-2022,01-14-1989,
+E0197,barbara,ahmed,barbara.ahmed197@acme-corp.com,2019-11-03,D03,junior accountant,88500.00 USD,E0035,Active,,2001-10-30,Male
+E0475,Charles,young,charles.young475@acme-corp.com,2023-08-06,D12,Operations Manager,59500,E0013,ACTIVE,,02-10-1964,m
+E0100,jennifer,Allen,jennifer.allen100@acme-corp.com,2019-02-17,D04,Software Engineer,156500,E0013,terminated,"Mar 12, 2020","Apr 23, 2002",f
+E0536,  Sarah ,Rodriguez,sarah.rodriguez536@acme-corp.com,2016-11-01,D11,marketing specialist,158500.00 USD,E0009,ACTIVE,,"Jul 25, 1984",Female
+E0327,Arjun,Allen,arjun.allen327@acme-corp.com,2015-05-16,D99,Jr. Accountant,-61000.00 USD,E0011,active,,1965-04-14,Other
+E0495,Patricia,Singh,patricia.singh495@acme-corp.com,"Apr 15, 2015",D04,Software Engineer,71500.00 USD,E0014,active,,1979-02-12,female
+E0176,olivia,Brown,olivia.brown176@acme-corp.com,2017-02-14,D09,Sales Executive,99500,E0013,resigned,2017-06-19,2002-03-17,m
+E0644,  Rahim ,Hossain,rahim.hossain644@acme-corp.com,23/03/2020,,data analyst,"138,500.00",E0022,Active ,,1976-04-24,m
+E0744,Linda,young,linda.young744@acme-corp.com,03-06-2020,D03,hr manager,"$87,500",E0030,ACTIVE,,1967-09-30,m
+E0593,  James ,Smith,james.smith593@acme-corp.com,2020-10-23,,senior data analyst,"$90,500",E0004,active,,05-15-2000,M
+E0547,John,Anderson,john.anderson547@acme-corp.com,03-31-2023,D11,Marketing Specialist,"48,000.00",E0031,ACTIVE,,1989-12-30,Other
+E0722,James,SCHMIDT,james.schmidt722@acme-corp.com,2020-09-28,D01,ops manager,124000.00 USD,E0009,ACTIVE,,12-20-1990,female
+E0516,Omar,Wilson,omar.wilson516@acme-corp.com,09/08/2020,D04,junior accountant,"123,000.00",E0033,ACTIVE,,1983-01-23,f
+E0183,Karen,Williams,karen.williams183@acme-corp.com,2023-08-12,D12,Human Resources Manager,142000,E0015,ACTIVE,,2001-09-25,F
+E0079,Fatima,Taylor,fatima.taylor79@acme-corp.com,2016-02-17,D03,Junior Accountant,56000.00 USD,E0014,Active,,2002-06-22,Other
+E0078,Hans,Wilson,hans.wilson78@acme-corp.com,2023-02-04,D04,Sales Exec.,107000,E0015,Active ,,"Feb 14, 1994",Other
+E0198,  Elizabeth ,Schmidt,elizabeth.schmidt198@acme-corp.com,2021-10-17,D06,software engineer,105500,E0033,Active,,1976-03-14,female
+E0077,  Olivia ,Patel,NULL,2017-05-17,D10,SR DATA ANALYST,139500.00 USD,E0011,Active ,,27/01/1972,F
+E0087,Mary,Singh,mary.singh87@acme-corp.com,"Sep 3, 2020",,junior accountant,"145,000.00",E0029,Active ,,1994-02-15,Male
+E0296,Hans,Khan,hans.khan296@acme-corp.com,2019-04-15,D06,Jr. Accountant,"$67,000",E0010,Resigned,03-17-2023,1988-03-29,male
+E0786,NOAH,patel,noah.patel786@acme-corp.com,2019-12-29,D11,Software Engineer,"$81,500",E0019,Active,,1969-03-11,f
+E0403,James,Thomas,james.thomas403@acme-corp.com,01/02/2016,,junior accountant,44500.00 USD,E0008,Active,,22/05/1996,f
+E0064,emma,Walker,emma.walker64@acme-corp.com,11-02-2019,D11,junior accountant,"124,000.00",E0032,Active,,1984-04-30,m
+E0283,PRIYA,martin,priya.martin283@acme-corp.com,2018-01-07,,marketing specialist,83000.00 USD,E0006,active,,1996-05-29,F
+E0185,Sofia,mueller,sofia.mueller185@acme-corp.com,2016-06-18,D02,Software Engineer,132500.00 USD,E0028,Active ,,1966-12-17,female
+E0576,barbara,JONES,barbara.jones576@acme-corp.com,2021-12-19,D07,Sales Executive,85500.00 USD,E0023,Active,,1982-09-12,male
+E0025,Noah,Ahmed,noah.ahmed25@acme-corp.com,2015-03-30,D09,senior data analyst,"125,000.00",,Active ,,25/04/1974,Female
+E0637,sofia,Moore,sofia.moore637@acme-corp.com,2021-11-25,D07,DATA ANALYST,"150,500.00",E0016,resigned,2024-02-08,1998-04-03,F
+E0754,noah,Walker,noah.walker754@acme-corp.com,2015-08-06,D02,Jr. Accountant,"$72,500",E0005,Active ,,10-08-1991,female
+E0798,Linda,LEE,linda.lee798@acme-corp.com,"Jan 24, 2023",D09,Software Engineer,88000.00 USD,E0012,Active,,1998-11-24,NULL
+E0129,Emma,  Singh ,,04/06/2022,D05,HR Manager,140000.00 USD,E0017,active,,1984-03-21,m
+E0002,Arjun,Martinez,arjun.martinez2@acme-corp.com,2016-06-22,D06,HR Manager,121000.00 USD,,Active,,1997-09-14,Female
+E0152,Emma,Anderson,emma.anderson152@acme-corp.com,2023-11-23,D10,SW Engineer,"$151,000",E0019,Terminated,"Dec 31, 2024",1996-01-27,Male
+E0367,John,Anderson,john.anderson367@acme-corp.com,09-10-2024,D05,Human Resources Manager,"148,500.00",E0007,ACTIVE,,1969-11-09,F
+E0407,Priya,Hossain,priya.hossain407@acme-corp.com,2021-07-18,D08,sales executive,35000.00 USD,E0031,Active,,1979-09-24,
+E0394,Linda,Miller,linda.miller394@acme-corp.com,2021-01-18,,ops manager,"$50,000",E0039,active,,"Oct 28, 1979",F
+E0168,Mary,JOHNSON,mary.johnson168@acme-corp.com,2023-10-31,D03,Software Engineer,104500.00 USD,E0039,Active,,10-22-1999,M
+E0160,OMAR,MILLER,OMAR.MILLER160@ACME-CORP.COM,2019-11-02,D08,senior data analyst,123000.00 USD,E0021,Active,,1972-12-08,M
+E0225,  Karen ,Ahmed,karen.ahmed225@acme-corp.com,2023-02-14,D12,Operations Manager,110500,E0030,Active,,1973-11-30,f
+E0625,Charles,Johnson,charles.johnson625@acme-corp.com,20/01/2023,D01,sales executive,52500.00 USD,E0020,terminated,2024-12-31,1965-03-15,Other
+E0026,sofia,Schmidt,sofia.schmidt26@acme-corp.com,2017-10-03,D07,hr manager,123000.00 USD,,Resigned,"Sep 7, 2022",1984-08-08,Male
+E0687,Sarah,Garcia,sarah.garcia687@acme-corp.com,2016-09-29,D03,DATA ANALYST,75500.00 USD,E0030,Active,,2002-03-06,m
+E0675,Karen,Ahmed,karen.ahmed675@acme-corp.com,"Aug 12, 2018",D12,Sales Executive,"$132,500",E0007,Active ,,27/03/1977,male
+E0559,Michael,Ahmed,michael.ahmed559@acme-corp.com,04/03/2019,D01,ops manager,126500,E0022,Active,,"Nov 1, 2002",Female
+E0799,Thomas,Rodriguez,thomas.rodriguez799@acme-corp.com,2023-08-10,D06,marketing specialist,50000,E0013,Active,,1972-10-31,Other
+E0169,Sofia,Miller,sofia.miller169@acme-corp.com,2022-01-21,D02,data analyst,65500.00 USD,E0020,Active,,1969-09-04,Male
+E0478,SARAH,  Rodriguez ,n/a,2021-04-25,D05,ops manager,85000.00 USD,E0032,Active,,1983-10-10,m
+E0492,elizabeth,walker,ELIZABETH.WALKER492@ACME-CORP.COM,2023-01-29,D08,sales executive,142500,E0012,Terminated,2024-07-23,"Jul 9, 1992",m
+E0263,mary,Schmidt,mary.schmidt263@acme-corp.com,2015-06-19,,SW Engineer,151500,E0001,Active ,,1979-07-15,f
+E0772,Thomas,lee,thomas.lee772@acme-corp.com,"Aug 29, 2017",D06,Junior Accountant,"$68,500",E0003,active,,07-24-1979,f
+E0592,Aisha,Mueller,aisha.mueller592@acme-corp.com,09-30-2024,D08,SR DATA ANALYST,95000,E0036,active,,"Jul 20, 1972",Male
+E0104,Emma,Rodriguez,emma.rodriguez104@acme-corp.com,2016-04-17,D02,Sales Exec.,"126,000.00",E0031,On Leave,,1994-01-15,F
+E0036,Omar,Allen,omar.allen36@acme-corp.com,2019-02-08,D04,Marketing Specialist,"$150,500",,Active,,1975-12-04,
+E0480,  Hans ,Williams,hans.williams480@acme-corp.com,26/01/2017,D07,Data Analyst,152000.00 USD,E0039,Active,,1965-10-10,Male
+E0154,Priya,Thomas,priya.thomas154@acme-corp.com,2021-10-17,D10,Junior Accountant,154500,E0002,Resigned,"Dec 31, 2024",1978-11-01,female
+E0007,Omar,Lee,omar.lee7@acme-corp.com,"May 20, 2023",D11,HR Manager,"50,500.00",,active,,1976-06-02,
+E0073,john,Rodriguez,john.rodriguez73@acme-corp.com,06-19-2015,D12,Data Analyst,72500.00 USD,E0022,ACTIVE,,06-28-1975,female
+E0054,Charles,Rodriguez,charles.rodriguez54@acme-corp.com,2021-01-13,D06,Marketing Specialist,0,E0023,Active,,1979-04-20,NULL
+E0387,Joseph,Jackson,joseph.jackson387@acme-corp.com,13/07/2022,D06,junior accountant,"57,000.00",E0021,on leave,,1976-11-24,m
+E0074,James,Martinez,james.martinez74@acme-corp.com,2020-07-04,D05,DATA ANALYST,"$62,500",E0031,active,,1966-04-04,Female
+E0490,jessica,Mueller,jessica.mueller490@acme-corp.com,2016-10-07,D03,data analyst,"$-36,000",E0035,Resigned,2019-08-03,12/07/1996,NULL
+E0399,  Jessica ,Rahman,jessica.rahman399@acme-corp.com,2019-03-02,D01,hr manager,"$99,500",E0039,Active ,,1976-10-28,f
+E0645,Fatima,PATEL,fatima.patel645@acme-corp.com,2022-08-08,D09,sales executive,73500,E0009,active,,1996-10-12,Male
+E0641,OLIVIA,WALKER,olivia.walker641@acme-corp.com,2021-03-11,D03,Human Resources Manager,"-80,000.00",E0012,Active,,1990-11-01,Female
+E0471,sofia,Jackson,sofia.jackson471@acme-corp.com,2020-10-11,D11,software engineer,124000,E0022,active,,05-28-1991,NULL
+E0485,Jessica,Ahmed,jessica.ahmed485@acme-corp.com,2023-05-01,D06,SR DATA ANALYST,73500.00 USD,E0019,Active,,02-18-1966,NULL
+E0348,Emma,Thomas,emma.thomas348@acme-corp.com,01/11/2015,D10,DATA ANALYST,"136,500.00",E0022,on leave,,1991-01-13,m
+E0219,SOFIA,Davis,sofia.davis219@acme-corp.com,2021-03-31,D99,data analyst,151000,E0012,ACTIVE,,1992-08-08,M
+E0289,richard,Smith,richard.smith289@acme-corp.com,2017-02-08,D06,Senior Data Analyst,128500,E0037,Active,,"Aug 5, 1996",f
+E0362,DAVID,  Schmidt ,david.schmidt362@acme-corp.com,27/12/2023,D10,Operations Manager,"$141,000",E0033,Active,,2002-07-09,male
+E0386,Priya,Miller,priya.miller386@acme-corp.com,2019-02-20,D04,Marketing Specialist,157000,E0036,Active,,1988-11-05,M
+E0515,  Jennifer ,Taylor,jennifer.taylor515@acme-corp.com,2023-09-17,D12,Software Engineer,"82,500.00",E0004,ACTIVE,,07-09-1979,male
+E0187,  Michael ,Taylor,michael.taylor187@acme-corp.com,"Jul 29, 2023",D12,hr manager,135500.00 USD,E0036,on-leave,,1966-09-22,Other
+E0569,Thomas,Rodriguez,thomas.rodriguez569@acme-corp.com,27/11/2021,D10,Operations Manager,"62,000.00",E0035,Active,,1996-06-30,Other
+E0477,Jessica,Davis,jessica.davis477@acme-corp.com,2024-08-19,D10,Jr. Accountant,103500,E0005,Fired,2024-06-20,2001-02-04,NULL
+E0502,Karen,Martinez,karen.martinez502@acme-corp.com,2015-06-23,D10,Data Analyst,76500,E0009,terminated,2017-05-07,1989-04-10,Female
+E0426,JAMES,Martin,james.martin426@acme-corp.com,2019-07-28,D05,Software Engineer,86500,E0030,active,,1984-01-07,m
+E0535,William,KHAN,william.khan535@acme-corp.com,2020-07-29,D06,SW Engineer,138000.00 USD,E0008,Active,,1977-06-22,f
+E0513,Omar,Johnson,omar.johnson513@acme-corp.com,2024-07-27,D03,hr manager,51000.00 USD,E0035,Terminated,"Dec 31, 2024",1977-06-17,male
+E0488,priya,WILLIAMS,priya.williams488@acme-corp.com,2021-08-12,D06,software engineer,125000,E0039,ACTIVE,,05-05-1988,NULL
+E0360,Priya,Allen,priya.allen360@acme-corp.com,2018-11-27,D06,senior data analyst,119000.00 USD,E0003,Active,,"May 5, 1974",female
+E0217,Hans,Davis,hans.davis217@acme-corp.com,2022-05-10,D01,Operations Manager,"$96,000",E0033,Resigned,2024-12-31,1965-06-02,
+E0770,Mary,Smith,mary.smith770@acme-corp.com,28/11/2020,D09,data analyst,"$41,500",E0004,Active,,1968-04-11,Other
+E0457,Joseph,  Ahmed ,joseph.ahmed457@acme-corp.com,2022-09-14,D06,Operations Manager,"96,500.00",E0025,Resigned,2023-06-22,1996-04-21,NULL
+E0388,  Sarah ,Patel,sarah.patel388@acme-corp.com,2015-06-02,D01,sales executive,"$112,000",E0033,Active,,1996-07-07,f
+E0221,Barbara,Martin,barbara.martin221@acme-corp.com,2022-11-23,D05,DATA ANALYST,"$140,500",E0023,ACTIVE,,2001-05-16,male
+E0613,Aisha,Rodriguez,aisha.rodriguez613@acme-corp.com,11-19-2019,D10,Jr. Accountant,"128,000.00",E0035,active,,"Apr 14, 1975",m
+E0767,Charles,Smith,charles.smith767@acme-corp.com,24/03/2018,D07,junior accountant,"$62,500",E0006,ACTIVE,,1971-05-02,Female
+E0739,Fatima,MARTINEZ,fatima.martinez739@acme-corp.com,2022-12-21,D06,Data Analyst,"$156,500",E0027,on-leave,,1994-12-29,F
+E0578,Elizabeth,Walker,elizabeth.walker578@acme-corp.com,2019-11-20,D11,OPERATIONS MANAGER,103500.00 USD,E0001,resigned,2022-07-17,06-27-1975,NULL
+E0550,Rahim,Schmidt,rahim.schmidt550@acme-corp.com,2022-11-09,D02,junior accountant,"$95,000",E0009,Fired,"Dec 31, 2024",02-26-1980,F
+E0291,John,Martin,john.martin291@acme-corp.com,2018-09-28,D09,Sales Executive,66000.00 USD,E0005,active,,"Jan 29, 1993",NULL
+E0679,Charles,Mueller,charles.mueller679@acme-corp.com,02-25-2022,D04,Sales Executive,"$65,000",E0033,Active ,,"Jul 16, 1970",m
+E0243,JESSICA,BROWN,jessica.brown243@acme-corp.com,2022-02-23,D09,HR Manager,63000,E0001,Active ,,1900-01-01,M
+E0157,  Michael ,Garcia,michael.garcia157@acme-corp.com,2015-12-26,D10,HR Manager,"80,000.00",E0003,Terminated,2020-05-08,2001-11-19,M
+E0463,Susan,Garcia,susan.garcia463@acme-corp.com,17/07/2023,D01,software engineer,122000.00 USD,E0013,Terminated,2024-12-31,1996-11-18,
+E0753,SARAH,Davis,sarah.davis753@acme-corp.com,2024-03-10,D03,Human Resources Manager,"$104,500",E0002,Active ,,1991-04-25,f
+E0428,Sofia,Johnson,sofia.johnson428@acme-corp.com,2015-05-12,D12,Junior Accountant,54000,E0009,Resigned,21/02/2017,1979-06-25,NULL
+E0710,Olivia,Williams,olivia.williams710@acme-corp.com,07-08-2024,D08,senior data analyst,43500.00 USD,E0001,Active,,1975-11-20,F
+E0322,thomas,WALKER,thomas.walker322@acme-corp.com,05-21-2024,D09,Senior Data Analyst,"$128,500",E9999,active,,1997-07-04,M
+E0250,  Thomas ,SCHMIDT,thomas.schmidt250@acme-corp.com,2019-07-02,D10,Jr. Accountant,0.00,E9999,active,,1975-01-27,M
+E0712,liam,singh,liam.singh712@acme-corp.com,"May 16, 2024",D07,Human Resources Manager,"$66,500",E0002,Active,,1984-10-13,M
+E0294,Mary,ALLEN,mary.allen294@acme-corp.com,"Apr 16, 2015",D06,Junior Accountant,105000,E0010,Active ,,1995-06-09,female
+E0069,Karen,Rahman,karen.rahman69@acme-corp.com,2019-09-10,D08,Marketing Specialist,156000.00 USD,E0024,terminated,"Sep 8, 2022",1989-09-20,male
+E0019,Hans,patel,hans.patel19@acme-corp.com,2022-01-06,D07,marketing specialist,"$60,000",,active,,"Mar 24, 1993",Other
+E0001,JENNIFER,Young,jennifer.young1@acme-corp.com,2016-08-27,D08,DATA ANALYST,"76,000.00",,Resigned,05-23-2016,11/11/1984,m
+E0276,Fatima,jones,fatima.jones276@acme-corp.com,2024-01-01,D06,Software Engineer,"$81,500",E0276,active,,"May 27, 1987",F
+E0657,Joseph,Anderson,joseph.anderson657@acme-corp.com,12/08/2023,D07,sales executive,69000.00 USD,E0010,Active ,,"Feb 15, 1987",
+E0794,Sofia,  Ahmed ,sofia.ahmed794@acme-corp.com,2021-03-18,D06,Data Analyst,38500.00 USD,E0015,Fired,07-25-2021,06-19-2000,NULL
+E0528,elizabeth,THOMAS,elizabeth.thomas528@acme-corp.com,14/02/2022,D02,Sales Executive,"-77,500.00",E0009,active,,1982-06-04,male
+E0691,arjun,Brown,arjun.brown691@acme-corp.com,2017-07-10,D03,Marketing Specialist,35500.00 USD,E0039,ACTIVE,,1982-09-02,m
+E0054,Charles,Rodriguez,charles.rodriguez54@acme-corp.com,2021-01-13,D06,Marketing Specialist,0,E0023,Active,,1979-04-20,NULL
+E0248,Hans,Lee,HANS.LEE248@ACME-CORP.COM,2022-02-14,D09,OPERATIONS MANAGER,"133,000.00",E0029,Active ,,21/03/1994,male
+E0655,Omar,Patel,omar.patel655@acme-corp.com,2020-08-08,D07,Sr. Data Analyst,"$-89,000",E0006,active,,18/02/1980,male
+E0354,Olivia,Mueller,olivia.mueller354@acme-corp.com,2022-02-17,D03,senior data analyst,"96,000.00",E0022,Active,,1985-03-27,Other
+E0392,PRIYA,mueller,priya.mueller392@acme-corp.com,2023-04-24,D08,Marketing Specialist,"$107,000",E0002,Active ,,1964-07-03,Other
+E0307,Fatima,Thomas,fatima.thomas307@acme-corp.com,2022-06-05,D04,HR Manager,"$150,000",E0017,Active ,,1982-05-09,M
+E0396,Charles,Thomas,charles.thomas396@acme-corp.com,02-15-2017,D07,Sales Executive,110000,E9999,ACTIVE,,1964-01-27,f
+E0564,BARBARA,Martinez,barbara.martinez564@acme-corp.com,2024-03-05,D05,OPERATIONS MANAGER,"159,000.00",E0028,Resigned,2024-12-31,1979-05-07,
+E0544,Arjun,Williams,arjun.williams544@acme-corp.com,2016-05-04,D06,data analyst,"$95,500",E0544,Active,,1994-11-15,Other
+E0117,jennifer,  Young ,jennifer.young117@acme-corp.com,2015-10-24,D12,Sales Exec.,"89,500.00",E0004,Active ,,1974-05-24,Female
+E0128,Sarah,Young,sarah.young128@acme-corp.com,2022-04-11,D06,OPERATIONS MANAGER,"$151,500",E0007,ACTIVE,,1974-06-01,Other
+E0228,David,schmidt,david.schmidt228@acme-corp.com,2024-05-26,D05,Marketing Specialist,"$101,000",E0029,active,,1981-05-14,Female
+E0416,JOHN,SCHMIDT,john.schmidt416@acme-corp.com,2015-02-21,D11,marketing specialist,52000.00 USD,E0005,Terminated,2014-11-21,1987-03-19,
+E0445,Elizabeth,Moore,elizabeth.moore445@acme-corp.com,"Oct 3, 2016",D01,SR DATA ANALYST,139000,E0036,Resigned,2018-05-29,1966-07-06,Male
+E0194,  Mary ,taylor,mary.taylor194@acme-corp.com,22/12/2018,D07,Software Engineer,"$143,500",E0007,ACTIVE,,1974-10-15,f
+E0636,Olivia,Schmidt,olivia.schmidt636@acme-corp.com,2020-03-15,D04,OPERATIONS MANAGER,"$146,500",E0001,active,,"Mar 23, 1979",NULL
+E0563,fatima,Allen,fatima.allen563@acme-corp.com,2020-01-17,D10,HR Manager,"$49,500",E0030,Active,,2002-02-15,male
+E0155,Rahim,Wilson,rahim.wilson155@acme-corp.com,2017-06-11,,hr manager,"99,500.00",E0034,Terminated,05-29-2017,13/08/1998,m
+E0347,noah,JACKSON,noah.jackson347@acme-corp.com,07/05/2016,D03,marketing specialist,88000,E0032,Active ,,14/01/1998,female
+E0220,Charles,Walker,charles.walker220@acme-corp.com,2015-03-16,D05,SR DATA ANALYST,107000.00 USD,E0031,Active ,,1994-06-14,female
+E0063,john,Garcia,john.garcia63@acme-corp.com,2021-01-30,D02,software engineer,37000.00 USD,E0039,ACTIVE,,"Jan 22, 1966",male
+E0316,Thomas,Rodriguez,thomas.rodriguez316@acme-corp.com,2023-03-01,D11,DATA ANALYST,101000.00 USD,E0008,Resigned,"Sep 25, 2023",1978-10-24,NULL
+E0127,Michael,Walker,michael.walker127@acme-corp.com,2018-03-29,D07,OPERATIONS MANAGER,55500.00 USD,E0005,Resign,2022-08-23,10/04/1977,male
+E0521,rahim,Johnson,rahim.johnson521@acme-corp.com,2023-02-02,D04,marketing specialist,"39,500.00",E0028,Active,,1994-04-09,Female
+E0345,  Sarah ,PATEL,SARAH.PATEL345@ACME-CORP.COM,2020-12-10,D99,Marketing Specialist,"115,500.00",E0033,Active,,10-06-1997,Male
+E0743,Mary,Allen,mary.allen743@acme-corp.com,2022-02-26,D02,DATA ANALYST,154500.00 USD,E0003,Terminated,2024-01-07,1976-01-05,Female
+E0459,John,  Allen ,john.allen459@acme-corp.com,2017-08-11,D05,SR DATA ANALYST,$0,E0011,Resigned,18/01/2018,1980-10-04,
+E0138,Elizabeth,schmidt,elizabeth.schmidt138@acme-corp.com,2021-02-28,D09,software engineer,121500.00 USD,E0037,ACTIVE,,2000-06-30,
+E0721,Elizabeth,WALKER,elizabeth.walker721@acme-corp.com,11-20-2017,D03,SW Engineer,"$39,500",E0027,Resigned,2022-06-06,1968-05-25,
+E0192,  Thomas ,Ahmed,thomas.ahmed192@acme-corp.com,2022-11-06,D09,Senior Data Analyst,"59,000.00",E0026,ACTIVE,,1980-10-27,m
+E0666,Omar,ANDERSON,omar.anderson666@acme-corp.com,2022-01-11,D01,Operations Manager,112000.00 USD,E0005,ACTIVE,,1986-05-15,
+E0254,richard,Williams,richard.williams254@acme-corp.com,2023-06-21,D10,Sales Executive,"$98,000",E0025,Resign,2024-12-31,1964-10-10,f
+E0558,olivia,Rodriguez,olivia.rodriguez558@acme-corp.com,2017-05-14,D05,Senior Data Analyst,41000,E0013,active,,1900-01-01,female
+E0279,  Jessica ,Ahmed,jessica.ahmed279@acme-corp.com,03/01/2015,D05,hr manager,85500,E0034,Resigned,2019-05-08,"Sep 1, 1988",NULL
+E0588,Aisha,Thomas,n/a,2022-11-15,D08,HR Manager,"$92,000",E0017,terminated,2024-12-31,09-27-1986,female
+E0549,James,Rahman,james.rahman549@acme-corp.com,12-16-2022,D01,Sales Executive,"55,500.00",E0029,Active,,1981-05-15,F
+E0470,Jessica,singh,jessica.singh470@acme-corp.com,2019-10-16,D10,SR DATA ANALYST,"118,500.00",E0013,Active,,11-23-1970,Female
+E0540,Susan,Schmidt,susan.schmidt540@acme-corp.com,2024-09-18,D99,SW Engineer,143000,E0003,Active,,1977-01-29,
+E0527,James,Wilson,james.wilson527@acme-corp.com,2023-12-02,D09,junior accountant,"$37,500",E0035,active,,24/07/2000,female
+E0788,David,Singh,david.singh788@acme-corp.com,01-20-2024,D12,Junior Accountant,"149,000.00",E0002,Active,,12-20-1978,M
+E0531,Aisha,Brown,aisha.brown531@acme-corp.com,2020-11-30,D06,Sales Exec.,"134,500.00",E0013,ACTIVE,,1984-09-12,m
+E0526,BARBARA,ahmed,barbara.ahmed526@acme-corp.com,21/03/2021,D09,OPERATIONS MANAGER,154500,E0021,ACTIVE,,10-18-1977,M
+E0424,john,  Lee ,john.lee424@acme-corp.com,14/11/2017,D08,Jr. Accountant,"$96,500",E0039,Active,,1991-01-16,f
+E0070,Aisha,Mueller,aisha.mueller70@acme-corp.com,2018-09-16,D06,Sales Executive,"144,500.00",E0007,on leave,,30/03/1970,
+E0323,  Mary ,anderson,mary.anderson323@acme-corp.com,"May 25, 2016",D10,Sales Executive,"$100,000",E0001,active,,26/11/1975,f
+E0139,Emma,Davis,emma.davis139@acme-corp.com,06-06-2016,D10,Sales Executive,77500.00 USD,E0039,resigned,2019-07-25,1991-11-27,Male
+E0661,Jessica,Hossain,jessica.hossain661@acme-corp.com,2021-09-28,D08,HR Manager,111500,E0033,Active ,,1965-12-09,m
+E0422,patricia,MILLER,patricia.miller422@acme-corp.com,2023-02-17,D09,Sales Executive,98000,E0017,Active ,,06-15-2002,m
+E0058,Noah,AHMED,noah.ahmed58@acme-corp.com,2016-02-18,D12,Sr. Data Analyst,73500,E0016,active,,1981-08-22,m
+E0299,Rahim,Moore,rahim.moore299@acme-corp.com,01/03/2023,D99,junior accountant,159500,E0012,active,,1981-01-16,m
+E0630,Susan,  Anderson ,susan.anderson630@acme-corp.com,12-28-2021,D02,ops manager,137500,E0029,ACTIVE,,"Dec 13, 1973",female
+E0111,Richard,jackson,richard.jackson111@acme-corp.com,2020-12-25,D12,hr manager,132500.00 USD,E0020,Active,,1964-02-26,NULL
+E0037,james,Jones,james.jones37@acme-corp.com,07-12-2019,D09,marketing specialist,61000,,ACTIVE,,08-03-1987,Other
+E0660,Aisha,rodriguez,aisha.rodriguez660@acme-corp.com,2023-04-22,D99,Senior Data Analyst,"$75,500",E0009,active,,1973-06-06,m
+E0109,Hans,Hossain,hans.hossain109@acme-corp.com,2021-12-07,D10,Sales Exec.,"133,000.00",E0007,ACTIVE,,1967-02-10,NULL
+E0451,Noah,Taylor,noah.taylor451@acme-corp.com,2020-01-15,D01,Senior Data Analyst,112500,E0003,ACTIVE,,1970-02-14,m
+E0611,sarah,  Taylor ,sarah.taylor611@acme-corp.com,2020-12-21,,Marketing Specialist,"$145,000",E0006,Active,,2000-10-18,Male
+E0482,Sofia,Singh,sofia.singh482@acme-corp.com,2022-01-05,D01,senior data analyst,"$118,500",E0020,Active ,,"Feb 2, 1992",Other
+E0441,Karen,Smith,karen.smith441@acme-corp.com,2023-04-15,D06,Data Analyst,135500.00 USD,E0004,on-leave,,1997-02-19,male
+E0738,sofia,Lee,sofia.lee738@acme-corp.com,31/08/2019,D06,Marketing Specialist,53000,E0039,Active,,1996-08-05,female
+E0391,Rahim,Walker,rahim.walker391@acme-corp.com,2017-06-13,D06,Sales Exec.,45500.00 USD,E0018,active,,06/10/2002,F
+E0487,Noah,Brown,noah.brown487@acme-corp.com,2018-08-06,D03,Operations Manager,"35,000.00",E0011,Active,,1981-11-17,female
+E0732,Elizabeth,Miller,elizabeth.miller732@acme-corp.com,12-04-2023,D05,OPERATIONS MANAGER,"124,000.00",E0019,Active,,"Jun 8, 1966",Other
+E0310,Jessica,Jones,jessica.jones310@acme-corp.com,2024-02-01,D05,Human Resources Manager,"$136,000",E0034,ACTIVE,,1998-01-25,Other
+E0039,Michael,Wilson,michael.wilson39@acme-corp.com,2020-02-07,D08,SR DATA ANALYST,"134,000.00",,Active ,,10-17-1975,female
+E0365,JOHN,Moore,john.moore365@acme-corp.com,2017-12-16,D11,Human Resources Manager,40000.00 USD,E0012,Active ,,1971-12-17,Male
+E0242,Michael,JONES,michael.jones242@acme-corp.com,2020-08-03,D12,Operations Manager,128000,E0001,active,,01-04-1968,M
+E0557,Sarah,Jones,sarah.jones557@acme-corp.com,2016-01-24,D12,Sales Exec.,"118,500.00",E0035,Resigned,"Jun 12, 2017",1999-01-01,m
+E0489,RAHIM,Rahman,rahim.rahman489@acme-corp.com,2019-09-19,D03,Sales Exec.,"57,000.00",E0003,Terminated,2024-11-29,"Feb 12, 1991",NULL
+E0178,Jessica,Williams,jessica.williams178@acme-corp.com,"Feb 16, 2018",D04,Software Engineer,47000,E0023,Active,,1983-10-21,M
+E0602,Thomas,young,thomas.young602@acme-corp.com,2017-08-03,D07,sales executive,55000.00 USD,E0009,active,,1977-07-27,Female
+E0519,Susan,Mueller,susan.mueller519@acme-corp.com,10-07-2018,D08,senior data analyst,107000,E0029,Resign,2020-08-25,1992-12-23,female
+E0533,Arjun,Taylor,arjun.taylor533@acme-corp.com,2016-07-20,D11,Marketing Specialist,"$155,000",E0022,active,,1986-12-20,Male
+E0170,Linda,Miller,linda.miller170@acme-corp.com,2015-03-14,D08,Sales Exec.,"144,500.00",E0022,Active,,"May 4, 1975",M
+E0335,Liam,Brown,liam.brown335@acme-corp.com,2016-03-05,D08,senior data analyst,157500,E0033,active,,1977-03-28,f
+E0350,Jessica,Williams,jessica.williams350@acme-corp.com,2020-10-29,,Junior Accountant,65500,E0001,Active,,1980-08-14,M
+E0713,  Sarah ,Thomas,sarah.thomas713@acme-corp.com,2015-02-18,D06,Software Engineer,122500.00 USD,E0014,ACTIVE,,1965-05-02,m
+E0330,thomas,Davis,thomas.davis330@acme-corp.com,14/01/2020,D02,marketing specialist,"73,000.00",E0002,ACTIVE,,07-27-1990,F
+E0081,Noah,  Williams ,noah.williams81@acme-corp.com,2016-04-23,D09,SW Engineer,145000.00 USD,E0037,Fired,2018-11-12,02-20-1992,f
+E0514,aisha,Singh,aisha.singh514@acme-corp.com,2023-03-12,D08,hr manager,75500.00 USD,E0029,Active,,1967-12-06,Other
+E0150,Charles,Smith,charles.smith150@acme-corp.com,2023-08-11,D12,Software Engineer,"$43,500",E0016,Active,,22/07/1988,f
+E0647,Arjun,Jackson,arjun.jackson647@acme-corp.com,2019-07-05,D01,DATA ANALYST,41000.00 USD,E0007,Terminated,2023-12-11,1991-08-11,F
+E0229,  Sarah ,SINGH,sarah.singh229@acme-corp.com,05/08/2023,D12,HR Manager,"$109,000",E0027,ACTIVE,,1988-10-23,f

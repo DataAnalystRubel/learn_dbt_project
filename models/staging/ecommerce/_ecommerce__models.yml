@@ -1,0 +1,64 @@
+version: 2
+models:
+  - name: stg_ecommerce__customers
+    description: "Cleaned + de-duplicated customers (one row per customer_id)."
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+      - name: country
+        data_tests:
+          - accepted_values:
+              values: ['United States', 'United Kingdom', 'Canada', 'Germany', 'India', 'Australia', 'Bangladesh', 'United Arab Emirates', 'Unknown']
+      - name: gender
+        data_tests:
+          - accepted_values: {values: ['Male', 'Female', 'Other', 'Unknown']}
+
+  - name: stg_ecommerce__products
+    columns:
+      - name: product_id
+        data_tests: [unique, not_null]
+      - name: category
+        data_tests:
+          - accepted_values:
+              values: ['Electronics', 'Home & Kitchen', 'Clothing', 'Sports & Outdoors', 'Beauty', 'Books', 'Toys', 'Uncategorized']
+
+  - name: stg_ecommerce__orders
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: order_status
+        data_tests:
+          - accepted_values:
+              values: ['Completed', 'Shipped', 'Processing', 'Cancelled', 'Returned', 'Unknown']
+      - name: customer_id
+        description: "~2% orphan / NULL customers are expected in raw data -> warn, not fail."
+        data_tests:
+          - relationships:
+              to: ref('stg_ecommerce__customers')
+              field: customer_id
+              config: {severity: warn}
+
+  - name: stg_ecommerce__order_items
+    columns:
+      - name: order_item_id
+        data_tests: [unique, not_null]
+      - name: order_id
+        data_tests:
+          - relationships:
+              to: ref('stg_ecommerce__orders')
+              field: order_id
+              config: {severity: warn}
+      - name: product_id
+        data_tests:
+          - relationships:
+              to: ref('stg_ecommerce__products')
+              field: product_id
+              config: {severity: warn}
+
+  - name: stg_ecommerce__payments
+    columns:
+      - name: payment_id
+        data_tests: [unique, not_null]
+      - name: payment_status
+        data_tests:
+          - accepted_values: {values: ['Paid', 'Failed', 'Refunded', 'Pending', 'Unknown']}

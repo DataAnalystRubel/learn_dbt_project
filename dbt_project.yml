@@ -1,0 +1,44 @@
+name: 'learn_dbt_project'
+version: '1.0.0'
+config-version: 2
+profile: 'learn_dbt_project'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  raw_catalog: dbt_catalog      # Unity Catalog names cannot contain spaces -> "dbt catalog" becomes dbt_catalog
+  raw_schema: raw_schema
+
+seeds:
+  learn_dbt_project:
+    +schema: seeds
+    +file_format: delta
+    +column_types:
+      raw_value: string
+      standard_value: string
+
+snapshots:
+  learn_dbt_project:
+    +target_schema: snapshots
+
+models:
+  learn_dbt_project:
+    +file_format: delta
+    staging:
+      +schema: staging
+      +materialized: view
+    intermediate:
+      +schema: intermediate
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table
+      facts:
+        # Delta compaction after each build (small-file problem) - OPTIMIZE only works on tables
+        +post-hook: "OPTIMIZE {{ this }}"

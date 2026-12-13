@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: raw_sales
+    database: "{{ var('raw_catalog') }}"
+    schema: "{{ var('raw_schema') }}"
+    tables:
+      - name: sales_reps
+      - name: sales_transactions
+      - name: sales_targets

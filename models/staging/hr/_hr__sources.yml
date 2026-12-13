@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: raw_hr
+    database: "{{ var('raw_catalog') }}"
+    schema: "{{ var('raw_schema') }}"
+    tables:
+      - name: hr_departments
+      - name: hr_employees
+      - name: hr_attendance

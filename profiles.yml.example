@@ -1,0 +1,13 @@
+# Copy to ~/.dbt/profiles.yml  (NEVER commit real tokens)
+# Needs:  pip install dbt-databricks
+learn_dbt_project:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      catalog: dbt_catalog                          # Unity Catalog name (no spaces allowed)
+      schema: dbt_dev                               # default schema; layers override via +schema
+      host: "{{ env_var('DATABRICKS_HOST') }}"      # e.g. dbc-xxxx.cloud.databricks.com (no https://)
+      http_path: "{{ env_var('DATABRICKS_HTTP_PATH') }}"   # SQL Warehouse > Connection details
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"    # User settings > Developer > Access tokens
+      threads: 4

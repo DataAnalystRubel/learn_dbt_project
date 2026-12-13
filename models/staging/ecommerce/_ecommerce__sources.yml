@@ -1,0 +1,12 @@
+version: 2
+sources:
+  - name: raw_ecommerce
+    database: "{{ var('raw_catalog') }}"   # Unity Catalog catalog
+    schema: "{{ var('raw_schema') }}"
+    description: "Raw (all-STRING, untouched) ecommerce tables landed from CSV."
+    tables:
+      - name: ecommerce_customers
+      - name: ecommerce_products
+      - name: ecommerce_orders
+      - name: ecommerce_order_items
+      - name: ecommerce_payments

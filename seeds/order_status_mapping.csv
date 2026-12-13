@@ -1,0 +1,12 @@
+raw_value,standard_value
+completed,Completed
+complete,Completed
+delivered,Completed
+shipped,Shipped
+in transit,Shipped
+processing,Processing
+pending shipment,Processing
+canceled,Cancelled
+cancelled,Cancelled
+returned,Returned
+return,Returned

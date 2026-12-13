@@ -1,0 +1,62 @@
+rep_id,rep_name,region,email,hire_date,manager_name
+R001,John Thomas,ASIA-PACIFIC,john.thomas1@acme-corp.com,2019-04-06,Robert Allen
+R002,Robert Patel,NA,NULL,2020-12-05,Rahim Mueller
+R003,Patricia Patel,North America,patricia.patel3@acme-corp.com,2018-12-03,John Williams
+R004,William Mueller,APAC,william.mueller4@acme-corp.com,2022-06-26,Patricia Davis
+R005,Karen Hall,ASIA-PACIFIC,karen.hall5@acme-corp.com,2022-04-24,Elizabeth Davis
+R006,Priya Martin,Europe,priya.martin6@acme-corp.com,2016-07-29,Rahim Wilson
+R007,Omar Taylor,North America,OMAR.TAYLOR7@ACME-CORP.COM,2023-02-04,David Hall
+R008,Robert Young,EMEA,robert.young8@acme-corp.com,2021-10-14,Fatima Jones
+R009,Omar Smith,LATAM,omar.smith9@acme-corp.com,2016-07-01,Liam Anderson
+R010,James Brown,EMEA,james.brown10@acme-corp.com,29/12/2022,NULL
+R011,David Hall,EMEA,david.hall11@acme-corp.com,2020-01-25,Susan Khan
+R012,Noah Williams,NORTH AMERICA,noah.williams12@acme-corp.com,2017-03-15,Susan Rodriguez
+R013,Sofia Smith,North America,sofia.smith13@acme-corp.com,01/11/2020,Richard Johnson
+R014,Priya Martin,NORTH AMERICA,priya.martin14@acme-corp.com,"May 28, 2019",Liam Martinez
+R015,Michael Khan,apac,michael.khan15@acme-corp.com,29/10/2016,Rahim Smith
+R016,Emma Hall,LATAM,emma.hall16@acme-corp.com,"Jul 9, 2019",Joseph Singh
+R017,Olivia Lee,North America,olivia.lee17@acme-corp.com,2021-01-30,Elizabeth Ahmed
+R018,Richard Martinez,NA,richard.martinez18@acme-corp.com,"Jul 25, 2016",Charles Walker
+R019,Susan Ahmed,Europe,susan.ahmed19@acme-corp.com,2020-04-03,Liam Rahman
+R020,  susan   MARTINEZ ,LATAM,susan.martinez20@acme-corp.com,2017-12-03,Jennifer Schmidt
+R021,James Mueller,APAC,james.mueller21@acme-corp.com,2021-07-18,Richard Khan
+R022,Barbara Mueller,North America,barbara.mueller22@acme-corp.com,2019-02-18,Barbara Davis
+R023,  arjun   SINGH ,"Europe, Middle East & Africa",arjun.singh23@acme-corp.com,2020-05-23,Emma Martin
+R024,Susan Allen,North America,SUSAN.ALLEN24@ACME-CORP.COM,2016-02-07,Noah Lee
+R025,Omar Rodriguez,LATAM,omar.rodriguez25@acme-corp.com,"Oct 12, 2018",Joseph Garcia
+R026,John Martin,apac,john.martin26@acme-corp.com,2021-06-09,Karen Schmidt
+R027,Fatima Martin,North America,fatima.martin27@acme-corp.com,2021-05-01,Omar Moore
+R028,Robert Miller,ASIA-PACIFIC,robert.miller28@acme-corp.com,"Sep 13, 2023",John Martin
+R029,Michael Miller,emea,michael.miller29@acme-corp.com,30/08/2018,Priya Schmidt
+R030,Richard Walker,LATAM,richard.walker30@acme-corp.com,2021-12-16,Charles Miller
+R031,Liam Hossain,EMEA,liam.hossain31@acme-corp.com,2020-07-07,Mary Garcia
+R032,  jennifer   HALL ,North America,jennifer.hall32@acme-corp.com,2017-01-31,NULL
+R033,  susan   WALKER ,APAC,susan.walker33@acme-corp.com,2018-02-13,Olivia Patel
+R034,Jennifer Martinez,EMEA,NULL,2022-05-03,Patricia Jackson
+R035,  liam   AHMED ,North America,liam.ahmed35@acme-corp.com,2023-03-01,Jennifer Khan
+R036,Robert Lee,EMEA,robert.lee36@acme-corp.com,2022-12-29,
+R037,Priya Rahman,LATAM,  priya.rahman37@acme-corp.com ,2020-04-09,Jennifer Patel
+R038,Hans Miller,NA,hans.miller38@acme-corp.com,18/04/2017,Sarah Allen
+R039,Sofia Anderson,APAC,sofia.anderson39@acme-corp.com,2016-09-28,Omar Thomas
+R040,  arjun   SCHMIDT ,LATAM,arjun.schmidt40@acme-corp.com,2018-11-18,Patricia Young
+R041,Aisha Khan,North America,  aisha.khan41@acme-corp.com ,26/05/2018,Patricia Jones
+R042,David Davis,APAC,david.davis42@acme-corp.com,2017-10-04,Priya Smith
+R043,Sarah Jackson,North America,sarah.jackson43,2022-02-22,Rahim Young
+R044,Omar Jackson,APAC,omar.jackson44@acme-corp.com,2023-04-12,Emma Allen
+R045,Patricia Thomas,North America,patricia.thomas45@acme-corp.com,2019-12-03,
+R046,Hans Hall,LATAM,hans.hall46@acme-corp.com,2021-08-27,Sarah Miller
+R047,  linda   WILSON ,North America,linda.wilson47@acme-corp.com,27/04/2017,Hans Martin
+R048,  robert   JONES ,"Europe, Middle East & Africa",robert.jones48@acme-corp.com,2023-09-17,Susan Smith
+R049,Fatima Young,LATAM,fatima.young49@acme-corp.com,2017-04-26,Karen Walker
+R050,Jennifer Walker,emea,jennifer.walker50@acme-corp.com,2016-01-25,James Wilson
+R051,Rahim Allen,Europe,rahim.allen51@acme-corp.com,09/08/2016,Joseph Young
+R052,Olivia Brown,"Europe, Middle East & Africa",olivia.brown52@acme-corp.com,2016-01-30,Linda Hossain
+R053,Priya Khan,apac,priya.khan53@acme-corp.com,24/08/2022,David Hossain
+R054,Linda Mueller,LATAM,linda.mueller54@acme-corp.com,06-01-2019,Thomas Allen
+R055,Karen Jackson,LATAM,karen.jackson55@acme-corp.com,2016-11-10,Jennifer Hall
+R056,Olivia Lee,North America,olivia.lee56@acme-corp.com,2019-06-12,Robert Lee
+R057,  karen   SINGH ,ASIA-PACIFIC,karen.singh57@acme-corp.com,2016-09-17,Aisha Schmidt
+R058,  thomas   BROWN ,EMEA,n/a,2023-02-03,William Singh
+R059,Barbara Rodriguez,APAC,barbara.rodriguez59@acme-corp.com,2019-02-20,Susan Williams
+R060,Noah Jackson,NA,noah.jackson60@acme-corp.com,2017-05-30,Mary Wilson
+R006,Priya Martin,Europe,priya.martin6@acme-corp.com,2016-07-29,Rahim Wilson

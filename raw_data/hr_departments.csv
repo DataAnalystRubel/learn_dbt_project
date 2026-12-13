@@ -1,0 +1,14 @@
+department_id,department_name,location,manager_id,annual_budget
+D01,Finance,New York,E0040,"$329,000"
+D02,Human Resources,London,E0037,864000
+D03,Information Technology,Dhaka,E0035,347000
+D04,Sales,Chicago,E0002,"$448,000"
+D05,Marketing,Berlin,E0032,"316,000"
+D06,Operations,Toronto,NULL,"820,000"
+D07,Customer Support,Mumbai,E0023,525000
+D08,Legal,London,E0020,602000
+D09,Procurement,Dubai,E0040,"$341,000"
+D10,Research & Development,Sydney,E0025,621000
+D11,Data & Analytics,Dhaka,E0040,"568,000"
+D12,Logistics,,E0021,"$320,000"
+D03,Information Technology,Dhaka,E0035,347000

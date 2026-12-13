@@ -1,0 +1,309 @@
+product_id,product_name,category,brand,unit_price,cost_price,stock_qty,created_at
+P0192,Soylent Home Item 192,Home & Kitchen,hooli,831.09,596.64,279,02/11/2022
+P0052,Vandelay Beauty Item 52,Beauty,Wonka,281.03,218.89,437,06-01-2023
+P0150,Globex Beauty Item 150,Beauty,Initech,$882.86,535.62,395,2023-05-17
+P0199,Hooli Toys Item 199,Toys & Games,Globex,$672.27,363.57,225,04-03-2020
+P0216,Wayne Beauty Item 216,BEAUTY,Acme,35.23,21.34,33,2022-07-27
+P0180,Hooli Home Item 180,Home & Kitchen,wayne,624.68,461.80,290,2020-10-28
+P0300,Soylent Toys Item 300,Toys,Soylent,$891.03,453.36,250,2023-06-27
+P0156,Umbrella Books Item 156,Books,Hooli,297.98,155.09,207,2020-02-01
+P0132,GLOBEX TOYS ITEM 132,Toy,umbrella,740.82,342.26,476,2022-08-22
+P0190,Stark Books Item 190,books,Soylent,688.56 USD,507.27,366,2020-05-11
+P0254,Vandelay Books Item 254,Books,acme,506.43,296.80,405,21/02/2021
+P0235,Initech Toys Item 235,Toys,NULL,656.97,499.51,346,2019-03-01
+P0264,Umbrella Books Item 264,books,Umbrella,786.60 USD,409.20,473,2019-12-20
+P0088,Globex Books Item 88,Books,Initech,419.85,189.37,399,2019-02-07
+P0178,Soylent Toys Item 178,toys,Umbrella,689.70,480.23,366,2022-08-02
+P0240,WAYNE HOME ITEM 240,Home & Kitchen,Wonka,791.25,539.85,64,2022-05-29
+P0059,Vandelay Home Item 59,HOME & KITCHEN,Initech,USD 272.78,184.00,141,23/10/2022
+P0095,Initech Toys Item 95,Toys & Games,Stark,651.36,380.79,242,2021-11-18
+P0015,Soylent Beauty Item 15,Beauty,globex,543.03,234.87 USD,463,2023-11-17
+P0099,Wonka Electronics Item 99,Electronics,Hooli,USD 535.83,228.21,183,2021-01-10
+P0039,Initech Toys Item 39,TOYS,acme,820.49,336.97,48,2023-02-01
+P0241,Initech Home Item 241,Home & Kitchen,Wonka,686.39 USD,541.66,53,04/07/2023
+P0263,Soylent Home Item 263,Home & Kitchen,wayne,25.91,20.44,335,2021-05-03
+P0275,Initech Electronics Item 275,Electronic,Hooli,USD 561.33,407.37,278,2021-03-21
+P0092,initech clothing item 92,clothing,Stark,569.39,280.41,354,2019-03-08
+P0131,Globex Clothing Item 131,Clothing,Initech,520.10,252.86,17,2020-02-24
+P0062,umbrella beauty item 62,BEAUTY,Wayne,403.94,288.68,486,2022-02-23
+P0260,Acme Books Item 260,Books,hooli,846.09,342.05,440,2022-11-20
+P0087,Globex Sports Item 87,Sports and Outdoors,Stark,62.75,USD 40.13,200,25/06/2021
+P0063,Wonka Sports Item 63,Sports & Outdoors,vandelay,$-427.83,275.46,409,2022-03-22
+P0035,Acme Electronics Item 35,ELECTRONICS,,94.28,50.78,244,2019-04-10
+P0050,Wonka Beauty Item 50,Beauty,NULL,511.94,335.38 USD,437,2019-02-23
+P0208,Initech Toys Item 208,Toys,Stark,USD 488.30,345.84,many,"Mar 31, 2021"
+P0234,SOYLENT CLOTHING ITEM 234,Clothes,Soylent,USD 440.72,282.92,189,2021-05-19
+P0043,Initech Books Item 43,Books,umbrella,415.70,254.10,289,2019-03-03
+P0145,Soylent Toys Item 145,Toys,umbrella,770.09,468.84,60,2023-05-31
+P0021,Vandelay Beauty Item 21,Beauty,Stark,$646.40,USD 409.11,495,2019-05-04
+P0068,  Acme Books Item 68 ,Books,Vandelay,256.31 USD,144.45 USD,157,2019-10-13
+P0274,Vandelay Home Item 274,home&kitchen,Stark,381.56,288.25,111,2020-01-13
+P0201,Soylent Books Item 201,Books,Stark,491.75,199.67,468,17/05/2020
+P0107,Hooli Beauty Item 107,Beauty,stark,488.90,$350.07,192,2023-08-16
+P0163,Hooli Clothing Item 163,Clothes,Hooli,142.55,57.33,197,2019-05-23
+P0286,Umbrella Electronics Item 286,Electronics,Acme,725.02,348.77,126,2020-12-20
+P0003,Globex Clothing Item 3,Clothes,wonka,324.16,157.10,28,2021-09-04
+P0151,Stark Electronics Item 151,Elec,initech,360.77,251.39,11,05/09/2021
+P0175,Soylent Toys Item 175,Toys,initech,$262.40,175.95,327,2020-01-14
+P0266,INITECH BOOKS ITEM 266,Books,hooli,897.63 USD,594.78,101,2022-07-10
+P0139,Initech Electronics Item 139,Electronic,NULL,USD 696.34,533.23,254,"Oct 30, 2019"
+P0037,Umbrella Beauty Item 37,Beauty & Care,soylent,201.75,147.19,172,2020-06-02
+P0211,Hooli Toys Item 211,Toy,wayne,698.99,426.07,254,2022-12-29
+P0047,Umbrella Electronics Item 47,Electronics,Hooli,460.10,357.73,83,2022-03-08
+P0062,umbrella beauty item 62,BEAUTY,Wayne,403.94,288.68,486,2022-02-23
+P0276,Stark Toys Item 276,Toys,soylent,615.68,344.81,84,2019-01-26
+P0210,Stark Clothing Item 210,CLOTHING,Globex,159.20,115.83,105,30/06/2022
+P0205,Soylent Clothing Item 205,Clothing,Wonka,233.01,143.21,363,2020-12-05
+P0130,Vandelay Electronics Item 130,Electronics,Umbrella,821.00,627.26,107,2019-12-17
+P0104,Wayne Sports Item 104,Sports & Outdoors,Stark,759.89,401.14,362,2021-11-17
+P0128,vandelay electronics item 128,Electronics,initech,94.28 USD,60.58 USD,31,2022-10-16
+P0187,STARK CLOTHING ITEM 187,Clothing,Initech,721.08,496.59,122,2023-11-11
+P0113,Vandelay Sports Item 113,Sports & Outdoors,Acme,47.87,23.73,370,2022-02-10
+P0226,Acme Electronics Item 226,ELECTRONICS,Soylent,143.24,75.57,218,2023-02-20
+P0268,SOYLENT TOYS ITEM 268,Toys & Games,globex,USD 898.37,463.87,388,07/10/2019
+P0014,Stark Beauty Item 14,Beauty,initech,$700.13,360.63,16,2022-10-16
+P0168,Vandelay Sports Item 168,Sports & Outdoors,Stark,$856.18,374.32,35,2023-07-30
+P0219,  Initech Sports Item 219 ,Sports & Outdoors,Initech,319.75,159.48,363,08-07-2019
+P0261,Wonka Sports Item 261,Sports & Outdoors,Vandelay,58.74,25.08,163,"Aug 14, 2022"
+P0189,Globex Toys Item 189,Toy,Initech,797.46,555.55,71,2020-03-23
+P0265,Hooli Sports Item 265,Sports & Outdoors,Initech,121.92,71.55 USD,146,05-23-2022
+P0152,Soylent Books Item 152,Books,Hooli,571.28,358.75 USD,121,08/12/2022
+P0036,Soylent Electronics Item 36,Elec,wayne,674.26,494.22,65,16/03/2023
+P0129,Acme Sports Item 129,Sports and Outdoors,Vandelay,431.78,298.06,417,2019-06-23
+P0251,Initech Toys Item 251,toys,Wayne,USD 764.38,434.08,8,2021-10-02
+P0237,Acme Clothing Item 237,Clothing,Globex,USD 621.12,USD 397.55,265,"Jun 28, 2019"
+P0042,VANDELAY TOYS ITEM 42,Toys,Stark,311.40,129.37,104,2019-11-27
+P0154,Vandelay Clothing Item 154,Clothing,wonka,216.52,138.65,338,2020-05-25
+P0258,SOYLENT TOYS ITEM 258,Toys,NULL,USD 102.65,74.34,223,2021-12-07
+P0272,umbrella sports item 272,Sports and Outdoors,Initech,118.21,72.73,193,2019-05-01
+P0123,  Umbrella Home Item 123 ,Home & Kitchen,Initech,212.86,USD 155.05,264,03-22-2021
+P0064,Umbrella Toys Item 64,Toys,umbrella,146.72,92.97,88,21/03/2021
+P0230,soylent electronics item 230,ELECTRONICS,Hooli,103.38,70.21,167,2021-10-07
+P0075,Initech Books Item 75,Books,Initech,526.51,344.54,410,2020-07-05
+P0012,Stark Home Item 12,Home & Kitchen,Stark,714.92,476.52,170,2023-11-10
+P0284,  Stark Beauty Item 284 ,Beauty,hooli,267.42,167.17,373,11-05-2019
+P0082,Hooli Toys Item 82,Toys,,772.81,$600.56,317,"Feb 2, 2020"
+P0288,acme electronics item 288,Electronics,stark,$-618.81,310.68 USD,415,2019-01-07
+P0006,Stark Toys Item 6,Toys,globex,628.92,273.25,322,2019-02-09
+P0147,VANDELAY CLOTHING ITEM 147,CLOTHING,soylent,831.55,579.82,45,02-12-2022
+P0196,Soylent Toys Item 196,Toys,Soylent,692.64,292.10,483,"Dec 28, 2021"
+P0223,Initech Home Item 223,Home & Kitchen,Vandelay,801.54,640.51,77,"Dec 18, 2019"
+P0213,Soylent Home Item 213,home&kitchen,soylent,USD 306.62,147.64,199,2019-09-04
+P0171,Acme Electronics Item 171,Electronics,Umbrella,536.84,251.71,145,2019-03-10
+P0227,Umbrella Home Item 227,Home & Kitchen,Stark,62.56,30.67 USD,13,2021-02-27
+P0231,Acme Clothing Item 231,Clothing,Initech,429.50 USD,314.77,248,05-25-2021
+P0188,wonka toys item 188,Toys,initech,885.50,658.20,426,16/12/2020
+P0066,Hooli Books Item 66,Books,Hooli,$701.68,481.91,444,"Sep 28, 2023"
+P0236,wonka toys item 236,toys,umbrella,$144.55,98.51,212,2020-06-29
+P0170,Wayne Sports Item 170,Sports & Outdoors,Soylent,639.57,440.28,173,2020-06-14
+P0027,WONKA HOME ITEM 27,Home Kitchen,Initech,377.80,227.55,432,09-26-2022
+P0184,  Initech Books Item 184 ,BOOKS,Vandelay,251.68,131.45,181,16/11/2019
+P0142,Stark Beauty Item 142,Beauty & Care,Hooli,512.42,241.03,17,2022-01-05
+P0257,Wonka Books Item 257,Books,umbrella,529.61,250.57,202,2020-08-02
+P0055,Vandelay Toys Item 55,Toys,soylent,8.23,3.69 USD,129,2019-11-19
+P0086,wonka sports item 86,Sports and Outdoors,Globex,583.70,393.80 USD,147,2021-07-13
+P0078,GLOBEX SPORTS ITEM 78,Sports & Outdoors,Umbrella,368.46,212.43,36,"May 17, 2022"
+P0177,globex toys item 177,Toy,Soylent,439.69,243.80,469,2022-05-09
+P0085,  Acme Sports Item 85 ,Sports & Outdoors,stark,446.77,198.29,177,2021-09-16
+P0224,acme sports item 224,Sports & Outdoor,globex,$744.25,359.01,240,16/12/2019
+P0244,Wonka Clothing Item 244,clothing,Initech,$93.03,37.53,303,2020-03-18
+P0243,Wayne Sports Item 243,Sports & Outdoors,Acme,804.22,545.71,70,2021-06-03
+P0051,Wayne Electronics Item 51,Electronics,acme,$324.76,227.03,239,2021-07-08
+P0065,Acme Clothing Item 65,Clothing,,40.00,30.06,230,"Oct 31, 2022"
+P0296,Hooli Home Item 296,Home & Kitchen,Soylent,492.90,364.33,267,2021-01-03
+P0225,Wonka Electronics Item 225,Electronics,Wonka,592.57 USD,253.88,357,2023-04-04
+P0194,Wonka Beauty Item 194,Beauty,Stark,229.93 USD,USD 172.66,458,2023-06-17
+P0245,Hooli Sports Item 245,Sports & Outdoors,Vandelay,420.36,USD 171.09,45,16/08/2019
+P0089,initech electronics item 89,Electronics,globex,465.18,365.57,271,2022-07-21
+P0133,Wonka Clothing Item 133,Clothes,Globex,465.16,326.37,79,11/02/2022
+P0041,Acme Books Item 41,books,Wonka,233.95,$162.85,75,2021-09-17
+P0248,Globex Toys Item 248,Toys,Wayne,133.82,82.33,320,"Jul 30, 2021"
+P0164,Globex Beauty Item 164,BEAUTY,Initech,499.94,205.98,287,2023-09-08
+P0252,Initech Home Item 252,Home & Kitchen,Soylent,552.01,333.72,416,2023-12-28
+P0081,Wonka Home Item 81,Home Kitchen,Wayne,647.84,334.16,107,2020-12-30
+P0112,Wayne Sports Item 112,Sports & Outdoors,umbrella,50.57,34.80,364,02-15-2022
+P0182,Umbrella Sports Item 182,Sports & Outdoor,Vandelay,375.91,295.16,21,2021-12-16
+P0190,Stark Books Item 190,books,Soylent,688.56 USD,507.27,366,2020-05-11
+P0200,soylent electronics item 200,Electronics,vandelay,870.55,376.05 USD,415,2022-11-12
+P0146,Wonka Beauty Item 146,BEAUTY,Initech,$771.28,$494.02,428,09/02/2022
+P0215,Initech Home Item 215,Home & Kitchen,Initech,$32.25,12.93,197,2020-01-20
+P0191,Vandelay Books Item 191,Books,Vandelay,359.39 USD,228.23,387,2022-10-02
+P0134,Umbrella Sports Item 134,Sports & Outdoors,Wonka,-98.00,52.98,472,2021-01-06
+P0160,Hooli Toys Item 160,Toys,hooli,USD 872.96,526.96 USD,36,2022-08-01
+P0153,wonka books item 153,Books,Wonka,$140.53,$62.34,482,05/01/2021
+P0239,Stark Sports Item 239,Sports & Outdoors,Vandelay,197.38,122.85,431,2022-07-13
+P0202,Globex Electronics Item 202,Electronics,Hooli,686.52,347.45,427,2023-04-08
+P0207,Wonka Clothing Item 207,Clothing,Initech,612.06,484.87,174,"Oct 30, 2023"
+P0126,Wayne Clothing Item 126,Clothing,initech,454.17,204.37,171,2019-02-26
+P0136,Globex Sports Item 136,Sports & Outdoors,umbrella,276.43,206.91,416,2021-06-01
+P0069,Acme Electronics Item 69,Elec,Soylent,N/A,331.70,248,11-05-2020
+P0218,Wonka Books Item 218,Books,Vandelay,58.08,33.08,68,2023-08-29
+P0049,WONKA CLOTHING ITEM 49,Clothing,Umbrella,773.89,318.06,107,08-20-2022
+P0025,Wayne Toys Item 25,TOYS,Umbrella,$22.47,12.59,303,"Mar 3, 2020"
+P0247,acme home item 247,home&kitchen,umbrella,NULL,243.52,245,04/04/2020
+P0290,Hooli Clothing Item 290,Clothes,Globex,$295.01,194.61,500,2020-01-11
+P0004,Wonka Sports Item 4,Sports & Outdoors,globex,743.37,354.32,261,2019-06-01
+P0008,  Soylent Clothing Item 8 ,Clothing,acme,496.10,349.13,392,2023-05-06
+P0080,Wayne Beauty Item 80,Beauty,Vandelay,304.93,USD 148.74,239,2022-08-02
+P0034,initech toys item 34,Toys & Games,Umbrella,USD 231.37,118.41,285,2023-12-09
+P0045,Initech Toys Item 45,Toys,acme,243.31,109.77,349,"Dec 7, 2023"
+P0102,  Wayne Sports Item 102 ,Sports & Outdoors,initech,$598.60,336.48,237,2019-10-28
+P0001,HOOLI ELECTRONICS ITEM 1,Electronics,Soylent,735.68,535.92,37,2022-09-15
+P0108,Acme Sports Item 108,Sports & Outdoors,Soylent,349.64,179.87,102,2023-01-23
+P0026,Stark Beauty Item 26,Beauty,Hooli,496.34,355.12,34,2023-07-08
+P0253,Wonka Clothing Item 253,Apparel,umbrella,USD 5.11,2.26,462,01-21-2020
+P0158,umbrella beauty item 158,Beauty,Globex,385.46,306.88 USD,191,2020-09-26
+P0040,umbrella toys item 40,Toys,Soylent,681.15,370.48,448,2022-03-26
+P0076,acme electronics item 76,Electronics,Wonka,232.40,93.43,476,2021-06-08
+P0255,Wayne Home Item 255,Home & Kitchen,Initech,812.97,341.66,242,2021-03-21
+P0198,Initech Beauty Item 198,Beauty,Soylent,$289.76,$142.76,275,2019-10-11
+P0256,Wonka Electronics Item 256,ELECTRONICS,Umbrella,604.15 USD,315.94,281,2020-05-15
+P0172,Wonka Electronics Item 172,Electronics,Soylent,847.91,384.27,470,2021-11-29
+P0289,WONKA SPORTS ITEM 289,Sports & Outdoors,vandelay,86.48,USD 47.40,NULL,25/08/2023
+P0105,Hooli Home Item 105,HOME & KITCHEN,Umbrella,708.39 USD,362.90,131,2019-06-19
+P0176,Umbrella Beauty Item 176,beauty,Globex,204.57,144.20,143,2021-05-06
+P0193,INITECH BOOKS ITEM 193,books,Acme,478.57,359.12,370,2022-06-05
+P0292,stark books item 292,Books,umbrella,25.62,17.44,73,2023-06-06
+P0019,Wonka Toys Item 19,Toys & Games,Initech,760.15 USD,USD 586.16,17,2019-09-24
+P0028,  Initech Toys Item 28 ,toys,hooli,434.20,256.78,61,2019-07-03
+P0023,Vandelay Sports Item 23,Sports & Outdoor,umbrella,635.67,USD 259.44,299,2020-02-26
+P0138,Globex Electronics Item 138,Electronics,Acme,265.57,106.37,175,"Apr 18, 2020"
+P0122,Umbrella Electronics Item 122,Elec,Wonka,851.82,USD 343.10,229,2020-07-17
+P0091,Stark Clothing Item 91,CLOTHING,wonka,USD 237.20,180.39,114,2019-10-29
+P0206,globex toys item 206,TOYS,Stark,129.88,$63.13,499,"Nov 1, 2023"
+P0159,Vandelay Sports Item 159,Sports & Outdoors,Hooli,139.34,66.85,204,2019-10-14
+P0149,Acme Books Item 149,books,Soylent,207.02 USD,93.74,346,2022-06-08
+P0229,umbrella beauty item 229,Beauty,Hooli,$602.50,405.62,81,2021-02-23
+P0070,SOYLENT ELECTRONICS ITEM 70,Electronics,Initech,538.79,306.72,182,2021-02-27
+P0291,Umbrella Clothing Item 291,Clothing,Wayne,643.11,337.60,NULL,"Jan 31, 2021"
+P0083,Soylent Toys Item 83,Toys,Wayne,556.22,258.07,102,2023-11-15
+P0093,acme electronics item 93,electronics,Wonka,619.54,412.79,34,2019-01-31
+P0267,Hooli Toys Item 267,toys,Umbrella,526.27,254.93,95,22/12/2022
+P0270,VANDELAY BOOKS ITEM 270,BOOKS,umbrella,895.13 USD,$417.82,377,2019-04-01
+P0060,Umbrella Home Item 60,Home & Kitchen,Wayne,N/A,206.87,265,"Nov 7, 2020"
+P0116,  Acme Electronics Item 116 ,Electronics,soylent,-821.52,653.50,102,12-20-2023
+P0016,Wonka Sports Item 16,Sports & Outdoors,Hooli,627.74,417.51,271,07/12/2020
+P0071,ACME HOME ITEM 71,Home & Kitchen,Umbrella,401.22,253.56,315,2020-10-28
+P0097,Initech Beauty Item 97,Beauty,Initech,$741.30,$366.62,69,2021-03-03
+P0298,  Acme Beauty Item 298 ,Beauty & Care,Hooli,373.97,USD 211.32,398,2021-07-16
+P0090,  Acme Beauty Item 90 ,Beauty,Stark,$797.18,438.17,85,07/05/2021
+P0278,Stark Electronics Item 278,Electronics,acme,,32.43,52,2021-06-10
+P0179,Vandelay Electronics Item 179,Electronics,Umbrella,557.20,361.07,36,2022-09-08
+P0138,Globex Electronics Item 138,Electronics,Acme,265.57,106.37,175,"Apr 18, 2020"
+P0029,Initech Home Item 29,Home & Kitchen,Globex,,$501.39,58,"Aug 20, 2019"
+P0119,Stark Sports Item 119,Sports & Outdoors,acme,18.79,12.46,40,"Apr 27, 2023"
+P0117,Globex Beauty Item 117,Beauty,umbrella,674.26,403.91,407,12-25-2020
+P0125,Globex Clothing Item 125,Clothing,wayne,514.18,228.72,454,2020-01-03
+P0271,  Umbrella Toys Item 271 ,Toys,NULL,686.09,430.15,461,"Jan 17, 2020"
+P0009,Stark Books Item 9,Book,Hooli,$-292.83,187.89,276,04-24-2023
+P0242,Wonka Toys Item 242,TOYS,Umbrella,$822.14,465.24,92,2022-03-14
+P0031,Hooli Beauty Item 31,Beauty & Care,Globex,245.69,132.37,38,"Jun 10, 2020"
+P0141,Initech Clothing Item 141,clothing,globex,170.11 USD,70.05,381,2023-09-08
+P0053,  Hooli Home Item 53 ,Home & Kitchen,Globex,$339.95,263.45,361,05/09/2020
+P0165,Globex Home Item 165,Home and Kitchen,Globex,$497.42,216.67,134,2020-11-25
+P0285,  Umbrella Books Item 285 ,books,Globex,153.67,108.30,60,2021-11-24
+P0166,Soylent Toys Item 166,Toys,Vandelay,764.49,357.06,170,08-01-2022
+P0056,  Wonka Toys Item 56 ,Toys,globex,430.33,260.54,111,2021-02-26
+P0162,UMBRELLA BOOKS ITEM 162,Books,umbrella,361.31 USD,253.89,135,2020-02-18
+P0167,acme toys item 167,Toys,,814.18 USD,374.83,132,2020-04-07
+P0057,  Vandelay Books Item 57 ,Books,Vandelay,$-350.07,202.08,348,2021-01-18
+P0033,Initech Electronics Item 33,Electronics,Soylent,766.55,"$1,073.17",469,2022-02-13
+P0061,Vandelay Books Item 61,Books,Hooli,126.02,72.36,342,2022-12-22
+P0294,SOYLENT BOOKS ITEM 294,Books,Soylent,676.12,USD 478.02,442,2023-07-08
+P0121,Umbrella Books Item 121,Books,initech,599.41,285.77,27,2021-10-08
+P0100,Initech Books Item 100,Books,globex,$837.41,370.26,206,05-09-2022
+P0020,INITECH CLOTHING ITEM 20,Clothing,Wayne,515.12,288.97,423,"Sep 22, 2019"
+P0186,  Acme Sports Item 186 ,sports,Wayne,492.47,388.94,42,"Jun 27, 2021"
+P0204,wayne books item 204,Books,,886.72,661.03,32,2023-05-27
+P0044,Globex Clothing Item 44,Clothing,Umbrella,$753.77,592.58,199,2021-05-31
+P0281,Wayne Books Item 281,books,Vandelay,USD 602.92,376.24,259,19/05/2019
+P0209,Hooli Sports Item 209,Sports & Outdoors,Vandelay,775.60,479.39,477,22/04/2023
+P0197,acme electronics item 197,Electronics,Acme,36.01,23.84,122,2022-03-21
+P0161,Wonka Books Item 161,Books,Acme,868.50,639.76,444,2021-12-25
+P0058,soylent home item 58,Home & Kitchen,Stark,351.62,269.73 USD,147,2020-10-02
+P0124,stark electronics item 124,Electronics,Globex,482.38,268.43,388,26/08/2020
+P0109,Hooli Books Item 109,Books,Umbrella,64.90,40.53,30,06-30-2020
+P0238,wonka toys item 238,Toys,Stark,783.60,518.22,334,2021-03-13
+P0114,umbrella home item 114,Home & Kitchen,wonka,240.56 USD,173.44,294,2020-09-22
+P0228,  Wayne Toys Item 228 ,Toys,Wonka,USD 623.33,453.34,406,"Oct 11, 2019"
+P0221,Acme Home Item 221,Home & Kitchen,,USD 168.43,71.35,71,08-12-2019
+P0217,UMBRELLA BEAUTY ITEM 217,Beauty & Care,globex,125.57,94.95,454,2019-09-29
+P0024,Wonka Electronics Item 24,Elec,Globex,671.44,411.01,218,2022-02-13
+P0212,Acme Toys Item 212,TOYS,Hooli,598.39,439.15,271,2022-01-13
+P0144,Hooli Home Item 144,Home & Kitchen,Umbrella,67.80,28.77,497,2023-08-23
+P0220,Umbrella Sports Item 220,Sports & Outdoors,initech,595.40,400.95,140,2021-08-08
+P0299,Hooli Electronics Item 299,Electronics,Umbrella,USD 160.72,100.90,289,2021-10-31
+P0282,Acme Toys Item 282,toys,Umbrella,565.30,445.21,424,07-21-2023
+P0259,Acme Home Item 259,HOME & KITCHEN,soylent,$402.16,189.90,317,2019-09-28
+P0046,Vandelay Clothing Item 46,Clothing,Hooli,199.07,129.78,15,2019-12-21
+P0030,Wonka Home Item 30,Home & Kitchen,globex,53.12,37.41,366,2019-02-12
+P0174,Umbrella Books Item 174,Books,umbrella,274.78,198.53,439,2021-11-17
+P0110,  Initech Electronics Item 110 ,ELECTRONICS,Acme,835.32,638.47,122,"Apr 10, 2023"
+P0287,Vandelay Books Item 287,Books,wonka,308.35,133.20,15,2020-01-12
+P0002,Hooli Clothing Item 2,Clothing,stark,543.34,388.00,323,2021-09-05
+P0018,Wayne Clothing Item 18,Clothes,soylent,633.89 USD,340.79,356,2023-10-09
+P0094,vandelay electronics item 94,Electronics,Umbrella,$755.38,340.34,352,"May 3, 2019"
+P0271,  Umbrella Toys Item 271 ,Toys,NULL,686.09,430.15,461,"Jan 17, 2020"
+P0295,WAYNE HOME ITEM 295,home&kitchen,Soylent,302.17,128.92,437,08-31-2022
+P0222,Umbrella Home Item 222,Home & Kitchen,Hooli,199.67,81.69,456,2022-12-12
+P0293,Acme Toys Item 293,Toys,Wonka,506.97,366.04,247,2019-12-16
+P0072,Stark Home Item 72,Home & Kitchen,Wayne,525.22,302.21,489,12/12/2021
+P0007,Soylent Electronics Item 7,Electronics,Globex,499.43,277.77,416,2019-08-11
+P0297,Initech Sports Item 297,Sports & Outdoors,wonka,551.55,374.27,many,2020-10-31
+P0127,Stark Beauty Item 127,BEAUTY,stark,USD 279.42,391.19 USD,119,"Nov 24, 2022"
+P0038,Soylent Clothing Item 38,Clothing,Hooli,27.92,16.60,366,07-30-2020
+P0074,Hooli Books Item 74,Books,Soylent,292.39,172.26,414,2020-08-24
+P0280,Initech Clothing Item 280,clothing,soylent,65.43,43.59,421,2019-06-02
+P0118,soylent toys item 118,Toys,Soylent,233.93,184.52,269,03-15-2019
+P0277,Soylent Home Item 277,Home & Kitchen,Umbrella,99.94,63.67,173,22/08/2021
+P0233,Globex Toys Item 233,TOYS,Wayne,33.30,14.63 USD,175,08-18-2019
+P0080,Wayne Beauty Item 80,Beauty,Vandelay,304.93,USD 148.74,239,2022-08-02
+P0032,Globex Toys Item 32,Toys,Soylent,729.43,499.63,117,08-28-2019
+P0181,Vandelay Books Item 181,books,Acme,614.60 USD,425.56,94,2021-05-09
+P0148,Initech Beauty Item 148,Beauty,Wayne,64.63,USD 27.15,151,2021-12-27
+P0157,Globex Beauty Item 157,Beauty,Soylent,524.05,393.63,410,"Nov 7, 2021"
+P0054,Wonka Home Item 54,Home & Kitchen,initech,182.34,$125.06,161,"Dec 9, 2021"
+P0232,acme clothing item 232,clothing,Stark,820.91,512.11,92,2022-02-02
+P0005,Globex Sports Item 5,Sports & Outdoor,Umbrella,330.85,180.65,423,"Apr 13, 2023"
+P0111,  Stark Clothing Item 111 ,Clothing,Umbrella,USD 727.11,400.23,64,2021-09-28
+P0098,umbrella home item 98,HOME & KITCHEN,Initech,532.35 USD,420.15,284,2020-02-09
+P0240,WAYNE HOME ITEM 240,Home & Kitchen,Wonka,791.25,539.85,64,2022-05-29
+P0101,Initech Beauty Item 101,Beauty,Soylent,10.66,$4.54,33,2020-07-31
+P0250,ACME CLOTHING ITEM 250,Clothes,Umbrella,179.90,137.43,231,2020-05-25
+P0169,Stark Electronics Item 169,electronics,Hooli,846.38,USD 383.78,267,2020-02-22
+P0135,Wonka Toys Item 135,Toys,acme,272.71,212.47,457,"Nov 23, 2019"
+P0106,  Vandelay Sports Item 106 ,Sports & Outdoors,Soylent,704.44,495.63,207,2022-06-19
+P0067,  Soylent Toys Item 67 ,Toys,Wonka,735.26,507.21,254,2022-01-05
+P0246,  Stark Electronics Item 246 ,Electronics,Acme,752.09 USD,479.95,107,31/08/2020
+P0013,Initech Clothing Item 13,Clothing,Initech,412.04,169.35,many,2021-06-26
+P0262,Soylent Beauty Item 262,Beauty & Care,Stark,USD 678.62,USD 499.87,424,"Sep 6, 2020"
+P0079,  Wonka Clothing Item 79 ,Clothing,NULL,42.20,20.22,93,2019-07-14
+P0017,Umbrella Books Item 17,Book,wayne,833.23,411.67,211,2022-11-12
+P0269,umbrella home item 269,Home and Kitchen,Hooli,823.73,635.76,117,2021-06-16
+P0249,Wonka Electronics Item 249,Elec,globex,685.56,959.78,166,2021-02-15
+P0203,Umbrella Books Item 203,BOOKS,Acme,24.10 USD,13.27,414,07-30-2023
+P0183,Umbrella Electronics Item 183,Electronics,Soylent,743.39,304.79,114,2019-07-14
+P0120,umbrella books item 120,Books,Initech,567.77,$397.15,329,2022-10-01
+P0096,UMBRELLA CLOTHING ITEM 96,Clothing,soylent,812.24,445.86,257,2019-11-13
+P0077,Wayne Books Item 77,Books,Vandelay,164.71,129.69,277,2020-06-19
+P0214,Hooli Beauty Item 214,Beauty,Soylent,368.66 USD,177.01,28,"Jan 29, 2019"
+P0048,SOYLENT ELECTRONICS ITEM 48,Electronics,Hooli,864.07,630.56,187,24/03/2021
+P0115,Soylent Electronics Item 115,Electronics,Vandelay,375.68,249.09,440,"Apr 11, 2021"
+P0155,Wonka Home Item 155,Home & Kitchen,initech,403.18,304.33,277,"Sep 7, 2023"
+P0143,UMBRELLA BOOKS ITEM 143,Books,vandelay,284.83,163.29,237,2019-07-24
+P0011,Acme Toys Item 11,Toys,initech,513.45,244.87,169,2020-07-13
+P0273,  Globex Clothing Item 273 ,Clothing,stark,-166.42,66.74,261,"Jun 11, 2021"
+P0010,Wayne Sports Item 10,Sports & Outdoors,,81.28,41.29 USD,330,2020-12-15
+P0022,WONKA HOME ITEM 22,Home and Kitchen,Globex,341.83,136.99,467,2022-04-03
+P0073,vandelay beauty item 73,Beauty,Wayne,USD 521.21,353.56,258,2023-08-14
+P0173,Soylent Sports Item 173,Sports & Outdoors,Wayne,USD 214.80,138.00,242,2022-05-31
+P0283,ACME BOOKS ITEM 283,books,soylent,650.38,438.42,366,2022-11-26
+P0140,Acme Electronics Item 140,Electronics,Acme,604.28,419.53,272,2023-11-13
+P0137,Acme Books Item 137,Books,Wonka,293.24,$201.10,97,2020-11-30
+P0129,Acme Sports Item 129,Sports and Outdoors,Vandelay,431.78,298.06,417,2019-06-23
+P0195,wonka sports item 195,Sports & Outdoors,Wonka,12.31,8.23,313,2021-07-14
+P0103,WAYNE BOOKS ITEM 103,Books,Soylent,625.28,413.59,104,2023-07-31
+P0279,Initech Beauty Item 279,Beauty,Wonka,38.07,29.84,472,2023-08-29
+P0084,Initech Beauty Item 84,Beauty,Vandelay,484.50,207.79,356,11/07/2020
+P0015,Soylent Beauty Item 15,Beauty,globex,543.03,234.87 USD,463,2023-11-17
+P0185,Umbrella Home Item 185,home&kitchen,Wayne,438.31 USD,222.55 USD,498,2022-02-07

@@ -1,0 +1,20 @@
+version: 2
+models:
+  - name: stg_sales__reps
+    columns:
+      - name: rep_id
+        data_tests: [unique, not_null]
+      - name: region
+        data_tests:
+          - accepted_values: {values: ['North America', 'EMEA', 'APAC', 'LATAM', 'Unknown']}
+  - name: stg_sales__transactions
+    columns:
+      - name: txn_id
+        data_tests: [unique, not_null]
+      - name: channel
+        data_tests:
+          - accepted_values: {values: ['Online', 'Retail', 'Partner', 'Unknown']}
+  - name: stg_sales__targets
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns: [rep_id, target_year, target_quarter]
