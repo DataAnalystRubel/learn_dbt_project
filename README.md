@@ -116,3 +116,8 @@ Prove it with `analyses/raw\\\_data\\\_quality\\\_profile.sql` (`dbt compile`, t
 
 <img src="docs/lineage.png" alt="dbt lineage" width="900">
 
+## Orchestration
+
+- Environments: Development (`dbt_dev_*` schemas) and Production (`marts`, `staging`, ...)
+- Job: `daily_build` runs `dbt build` on Production (96 nodes: 92 pass, 4 intentional warns)
+- Custom `generate_schema_name` macro keeps dev and prod data separate
