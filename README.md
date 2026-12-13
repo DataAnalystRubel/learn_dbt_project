@@ -106,9 +106,10 @@ Prove it with `analyses/raw\\\_data\\\_quality\\\_profile.sql` (`dbt compile`, t
 
 
 
-\## Data Lineage
 
+---
 
+## Data Lineage
 
-!\[dbt lineage](docs/lineage.png)
+<img src="docs/lineage.png" alt="dbt lineage" width="900">
 
